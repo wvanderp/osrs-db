@@ -61,4 +61,16 @@ export function reformatJson(json: string): string {
   return result;
 }
 
+/**
+ * Formats an array as JSON with one compact record per line.
+ * Used for the largest data files: it keeps them well below GitHub's 100 MiB file
+ * limit, and a changed record shows up as a single changed line.
+ *
+ * @param records - The records to serialize
+ * @returns JSON string with one record per line
+ */
+export function formatJsonRecords(records: unknown[]): string {
+  return `[\n${records.map((record) => JSON.stringify(record)).join(",\n")}\n]\n`;
+}
+
 export default formatJson;

@@ -1,0 +1,16 @@
+// Used by buildRunelite.sh when a build attempt fails. Maven Central regularly answers
+// GitHub's shared runners with "429 Too Many Requests"; this looks in Google's mirror of
+// Maven Central first. Anything it lacks still comes from the normal repositories.
+def mirrorUrl = "https://maven-central.storage-download.googleapis.com/maven2/"
+
+beforeSettings { settings ->
+    settings.pluginManagement.repositories {
+        maven { url = mirrorUrl }
+        gradlePluginPortal()
+    }
+}
+
+allprojects {
+    buildscript.repositories { maven { url = mirrorUrl } }
+    repositories { maven { url = mirrorUrl } }
+}

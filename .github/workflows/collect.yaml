@@ -19,8 +19,6 @@ jobs:
     steps:
       - name: ⬇️ Checkout repository
         uses: actions/checkout@v7.0.1
-        with:
-          lfs: true
       - name: 🟢 Set up Node.js
         uses: actions/setup-node@v7.1.0
         with:
@@ -36,6 +34,10 @@ jobs:
         run: chmod -R +x common tools/**/*.sh
       - name: ▶️ Run all tools
         run: npm run collect
+      # "lint data" always checks main, so pull requests lint their own fresh data here
+      - name: 🔍 Lint collected data
+        if: github.event_name == 'pull_request'
+        run: npm run lint:data
       - name: 🚀✨ Commit & Push Data Changes
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: EndBug/add-and-commit@v11.1.1

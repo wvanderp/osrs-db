@@ -1,3 +1,2 @@
 # Ensure consistent LF line endings for all text files
 * text=auto eol=lf
-data/* filter=lfs diff=lfs merge=lfs -text

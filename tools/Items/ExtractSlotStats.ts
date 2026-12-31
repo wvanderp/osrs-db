@@ -3,6 +3,8 @@ import fs from "fs";
 import { JSDOM } from "jsdom";
 import path from "path";
 import formatJson from "../../common/formatJson";
+import { cyan, yellow } from "../../common/colors";
+import resolveWikiIDs from "./resolveWikiIDs";
 
 const itemsFilePath = path.resolve(__dirname, "../../data/items.g.json");
 const titleToIDFilePath = path.resolve(__dirname, "./data/titleToID.json");
@@ -135,7 +137,7 @@ function findID(name: string): number | null {
   return id ?? decorativeID ?? idFromTitle ?? null;
 }
 
-function writeTitleToID(titleToID: Record<string, number | null>) {
+function writeTitleToID(titleToID: Record<string, number | string | null>) {
   // sort the object by key
   const sorted = Object.keys(titleToID)
     .sort()
@@ -144,7 +146,7 @@ function writeTitleToID(titleToID: Record<string, number | null>) {
         acc[key] = titleToID[key];
         return acc;
       },
-      {} as Record<string, number | null>,
+      {} as Record<string, number | string | null>,
     );
 
   fs.writeFileSync(titleToIDFilePath, formatJson(sorted));
@@ -400,6 +402,47 @@ function rewriteNameCandidates(name: string): string[] {
   return [...candidates];
 }
 
+/**
+ * Fill in IDs that could not be found by name, using the ID on the item's wiki page.
+ * An ID that is missing from the cache or already belongs to another title stays null,
+ * so that the linters still report it for a manual decision.
+ */
+async function resolveMissingIDs() {
+  const prefix = cyan("[ExtractSlotStats]");
+  const titleToID = JSON.parse(
+    fs.readFileSync(titleToIDFilePath, "utf-8"),
+  ) as Record<string, number | string | null>;
+
+  const missing = Object.keys(titleToID).filter((title) => titleToID[title] === null);
+  if (missing.length === 0) return;
+
+  console.log(prefix, `Looking up ${missing.length} unknown titles on the wiki`);
+  const wikiIDs = await resolveWikiIDs(missing);
+  const cacheIDs = new Set(items.map((item) => item.id));
+  const usedIDs = new Set<unknown>([
+    ...Object.values(titleToID),
+    ...slotStats.map((stats) => stats.id),
+  ]);
+
+  for (const [title, id] of wikiIDs) {
+    if (!cacheIDs.has(id) || usedIDs.has(id)) {
+      const reason = usedIDs.has(id) ? "already used by another title" : "not in the cache";
+      console.warn(prefix, yellow(`Ignoring wiki ID ${id} for ${title}: ${reason}`));
+      continue;
+    }
+    console.log(prefix, `Resolved ${title} to ${id}`);
+    titleToID[title] = id;
+    usedIDs.add(id);
+    for (const stats of slotStats) {
+      if (stats.id === null && stats.name.toLowerCase() === title.toLowerCase()) {
+        stats.id = id;
+      }
+    }
+  }
+
+  writeTitleToID(titleToID);
+}
+
 export default async function extractSlotStats() {
   for (const [url, slot] of slotPages) {
     console.log(`Extracting slot: ${slot}`);
@@ -481,6 +524,8 @@ export default async function extractSlotStats() {
       });
     }
   }
+
+  await resolveMissingIDs();
 
   // Deduplicate results: the wiki tables sometimes repeat rows; keep first occurrence
   const byId = new Map<number, SlotStats>();

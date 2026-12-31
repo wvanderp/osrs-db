@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:3a60b918532377e0f5e26dd70456fceed0b12c3f865c1a505b670e6c1e4a2062
-size 362
+[
+  "Attack",       "Cooking",      "Crafting",     "Defence",      "Firemaking",   "Fishing",      "Hitpoints",
+  "Magic",        "Mining",       "Prayer",       "Ranged",       "Runecrafting", "Smithing",     "Strength",
+  "Woodcutting",  "Agility",      "Construction", "Farming",      "Fletching",    "Herblore",     "Hunter",
+  "Slayer",       "Thieving"
+]

@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import formatJson from "./formatJson";
+import { formatJsonRecords } from "./formatJson";
 
 async function concatenateJsonFiles(name: string) {
   const dataDir = path.join(__dirname, "../data");
@@ -22,7 +22,7 @@ async function concatenateJsonFiles(name: string) {
   // @ts-expect-error
   allItems.sort((a, b) => a.id - b.id);
 
-  fs.writeFileSync(outputFilePath, formatJson(allItems));
+  fs.writeFileSync(outputFilePath, formatJsonRecords(allItems));
 }
 
 const name = process.argv[2];
@@ -39,4 +39,5 @@ concatenateJsonFiles(name)
   })
   .catch((err) => {
     console.error("Error concatenating JSON files:", err);
+    process.exit(1);
   });
