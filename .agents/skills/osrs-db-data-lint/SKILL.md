@@ -16,10 +16,10 @@ Trace failures to their source:
   ```bash
   npx tsx -e 'import extract from "./tools/Items/ExtractSlotStats"; extract()'
   ```
-  This fetches all wiki equipment tables, updates the title map, deduplicates IDs, and writes `data/slotStats.g.json`. Inspect new null placeholders after each run. Keep explicit overrides ahead of inferred name lookups. Other producers are wired through each tool's `run()` method; inspect them before running a broader collection.
+  This fetches all wiki equipment tables, updates the title map, deduplicates IDs, and writes `data/slotStats.g.json`. Titles that cannot be matched by name are looked up on their wiki page by `tools/Items/resolveWikiIDs.ts`; whatever is still null afterwards needs a manual decision. Keep explicit overrides ahead of inferred name lookups. Other producers are wired through each tool's `run()` method; inspect them before running a broader collection.
 
 Wiki raw page content is available at `https://oldschool.runescape.wiki/w/<Title>?action=raw`; match `versionN` to `idN` rather than assuming the first ID is the desired variant. If a client receives 403, try `curl -L` or another available read-only fetch method. Report a real source-access blocker rather than guessing IDs.
 
 After repairs, rerun the full data linter until all diagnostics are resolved and it exits zero. Run `npm run lint` for TypeScript changes. For linter behavior changes, verify invalid schema data and duplicate IDs produce a nonzero exit without a success message, using temporary fixtures without leaving tracked data modified.
 
-Review the diff, including generated data. Large data files use Git LFS, so ordinary `git diff` can show only pointers; compare parsed JSON with the original LFS object when assessing actual content. Use the repository formatter to avoid unrelated JSON churn. Report what changed, checks run, and any unresolved issue. Do not commit, publish, or push unless requested.
+Review the diff, including generated data. `items`, `npcs` and `objects` hold one record per line, so `git diff` shows each changed record as one line. Commits up to `d646c3e` (2026-12-30) stored `data/` in Git LFS and show only pointers. Use the repository formatter (`common/formatJson.ts`) to avoid unrelated JSON churn. Report what changed, checks run, and any unresolved issue. Do not commit, publish, or push unless requested.

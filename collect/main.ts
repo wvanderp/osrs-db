@@ -1,4 +1,5 @@
 import Tool, { tools } from "./Tool";
+import checkDataFileSizes from "../common/checkDataFileSizes";
 
 
 // Helper to get all needs for a tool (flattened)
@@ -96,6 +97,7 @@ async function runToolsInOrder() {
     }
     throw new Error("One or more tools failed.");
   }
+  checkDataFileSizes();
 }
 
 // Run the tools

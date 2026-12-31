@@ -4,6 +4,8 @@ All notable changes to this tool will be documented in this file.
 
 ## Unreleased
 
+- 2026-12-31 — @wvanderp — Added: look up titles that cannot be matched by name on their wiki page, so new equipment no longer leaves null IDs that fail the data lint.
+- 2026-12-31 — @wvanderp — Changed: `items.g.json` is written with one record per line. The data is unchanged.
 - Accept RuneLite's stackability mode `2` and holding whitelist, and regenerate the item JSON schema.
 - Resolve missing title IDs and casing duplicates, preserve exact title overrides, and regenerate equipment slot stats from the wiki tables.
 - Recognize the verified Keris partisan of amascut combat-context aliases and make slot-stat validation failures set a failing exit status.

@@ -64,16 +64,19 @@ sed -i '/^networkTimeout=/d' gradle/wrapper/gradle-wrapper.properties
 printf '\nnetworkTimeout=120000\n' >> gradle/wrapper/gradle-wrapper.properties
 
 # Allow slow distribution downloads and retry transient download/build failures.
+# Retries use a Maven Central mirror, because Maven Central rate-limits CI runners.
+GRADLE_ARGS=()
 for attempt in 1 2 3; do
-  if ./gradlew :cache:shadowJar -x test --dependency-verification=off; then
+  if ./gradlew "${GRADLE_ARGS[@]}" :cache:shadowJar -x test --dependency-verification=off; then
     break
   fi
   if [ "$attempt" -eq 3 ]; then
     echo "RuneLite build failed after 3 attempts." >&2
     exit 1
   fi
-  echo "RuneLite build failed; retrying in $((attempt * 5)) seconds..." >&2
-  sleep "$((attempt * 5))"
+  echo "RuneLite build failed; retrying with a Maven mirror in $((attempt * 15)) seconds..." >&2
+  GRADLE_ARGS=(--init-script ../common/mavenMirror.init.gradle)
+  sleep "$((attempt * 15))"
 done
 
 # Copy jar to root directory

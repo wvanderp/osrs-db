@@ -26,6 +26,9 @@ const EXCLUDE_PATTERNS = [
   "**/package.json",
   "**/package-lock.json",
   "**/tsconfig*.json",
+  // Written with one record per line by common/concatenateJsonFiles.ts to stay below GitHub's file size limit
+  "data/{items,npcs,objects}.g.json",
+  "build/data/{items,npcs,objects}.g.json",
 ];
 
 async function main() {
