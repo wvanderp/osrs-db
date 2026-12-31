@@ -6,7 +6,24 @@
     "properties"          : {
       "name"              : {"type": "string", "minLength": 1},
       "level"             : {"type": "integer", "minimum": 1, "maximum": 99, "description": "Prayer level needed"},
-      "defenceLevel"      : {"type": "integer", "minimum": 1, "maximum": 99, "description": "Defence level needed"},
+      "attackLevel"       : {
+        "type"       : "integer",
+        "minimum"    : 1,
+        "maximum"    : 99,
+        "description": "Attack level needed, 1 if none"
+      },
+      "strengthLevel"     : {
+        "type"       : "integer",
+        "minimum"    : 1,
+        "maximum"    : 99,
+        "description": "Strength level needed, 1 if none"
+      },
+      "defenceLevel"      : {
+        "type"       : "integer",
+        "minimum"    : 1,
+        "maximum"    : 99,
+        "description": "Defence level needed, 1 if none"
+      },
       "style"             : {
         "type": "string",
         "enum": ["melee", "ranged", "magic"]
@@ -22,8 +39,8 @@
       }
     },
     "required"            : [
-      "name",               "level",              "defenceLevel",       "style",              "accuracyPercent",
-      "strengthPercent",    "magicDamagePercent", "drainRate"
+      "name",               "level",              "attackLevel",        "strengthLevel",      "defenceLevel",
+      "style",              "accuracyPercent",    "strengthPercent",    "magicDamagePercent", "drainRate"
     ],
     "additionalProperties": false
   }
