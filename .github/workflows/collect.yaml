@@ -44,3 +44,17 @@ jobs:
         with:
           author_name: github_actions
           message: "🔄 Auto-update: add new data 📦"
+
+  # Commits pushed by the job above don't trigger other workflows, so start the publish here.
+  # It does nothing when the current version is already on npm.
+  publish:
+    needs: collect
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: 🚀 Start "Publish to npm"
+        run: gh workflow run publish.yaml --ref main --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
