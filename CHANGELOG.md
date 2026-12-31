@@ -9,9 +9,9 @@ and this project adheres to a versioning scheme of `1.X.cacheNumber`.
 
 ### Added
 
-2026-12-31 — @claude — Added: Combat tool with equipment, monster, spell, prayer, boost, ammo and combat rule data. (#8)
+2026-12-31 — @claude — Added: Tools for the data a combat calculator needs. (#8)
 
-- Writes `equipment`, `monsters`, `spells`, `combatStyles`, `prayers`, `boosts`, `weaponAmmo` and `monsterTraits` to `data/`. See `tools/Combat/Combat.md`.
+- New tools: `Equipment`, `Monsters`, `Spells`, `CombatStyles`, `Prayers`, `Boosts`, `WeaponAmmo` and `MonsterTraits`. Each writes one file to `data/`.
 
 2025-01-21 — @copilot — Added: FracturedJson for consistent, human-readable JSON formatting. (#TBD)
 
