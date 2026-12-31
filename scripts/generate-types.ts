@@ -74,7 +74,7 @@ async function main() {
         }
 
         const jsonRelToData = path.relative('data', jsonRel);
-        const typeName = deriveTypeName(jsonRel);
+        const typeName = deriveTypeName(schemaModulePath);
         const outPath = deriveOutputPath(jsonRelToData, repoRoot);
 
         entries.push({
@@ -135,16 +135,14 @@ async function findSchemaFor(jsonAbs: string, repoRoot: string): Promise<string 
                 const stat = await fs.stat(path.join(toolsDir, tool));
                 if (!stat.isDirectory()) continue;
 
-                // Look for {PascalName}.schema.ts
-                const toolSchemaPath = path.join(toolsDir, tool, `${pascalName}.schema.ts`);
-                if (await fileExists(toolSchemaPath)) {
-                    return toolSchemaPath;
-                }
-
-                // Also try {name}.schema.ts (original case)
-                const toolSchemaPathLower = path.join(toolsDir, tool, `${name}.schema.ts`);
-                if (await fileExists(toolSchemaPathLower)) {
-                    return toolSchemaPathLower;
+                // Ignore case and punctuation: slotStats.g.json belongs to SlotStats.schema.ts
+                const schemaFile = (await fs.readdir(path.join(toolsDir, tool))).find(
+                    (file) =>
+                        file.endsWith('.schema.ts') &&
+                        toPascal(file.replace(/\.schema\.ts$/, '')).toLowerCase() === pascalName.toLowerCase(),
+                );
+                if (schemaFile) {
+                    return path.join(toolsDir, tool, schemaFile);
                 }
             }
         } catch {
@@ -168,11 +166,10 @@ async function fileExists(filePath: string): Promise<boolean> {
 }
 
 /**
- * Derive a PascalCase type name from the JSON file path
+ * Derive the type name from the schema file name, so SlotStats.schema.ts exports SlotStats
  */
-function deriveTypeName(jsonRel: string): string {
-    const basename = path.basename(jsonRel, '.json');
-    return toPascal(basename) || 'Exported';
+function deriveTypeName(schemaModulePath: string): string {
+    return path.basename(schemaModulePath, '.schema.ts');
 }
 
 /**

@@ -57,6 +57,7 @@ and this project adheres to a versioning scheme of `1.X.cacheNumber`.
 - Collection fails with a clear message when a data file passes 95 MiB, or when joining the exported files fails.
 - RuneLite build retries use a Maven Central mirror, because Maven Central rate-limits CI runners.
 - Pull requests lint the data they collect.
+- The package build includes `osrs-db/slotStats` again and uses the documented type names (`Skills` instead of `SkillsG`).
 
 2026-05-23 — @copilot — Changed: Replaced the CommonJS-incompatible `import.meta` entrypoint check in `common/getNewestCache.ts`. (#TBD)
 
