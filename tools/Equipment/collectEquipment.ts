@@ -1,10 +1,10 @@
 import { yellow } from "../../common/colors";
 import { EquipmentSlot } from "../Items/SlotStats.schema";
 import { createAvailabilityResolver } from "./availability";
-import { CombatStyles } from "./CombatStyles.schema";
+import { CombatStyles } from "../CombatStyles/CombatStyles.schema";
 import { EquipmentItem } from "./Equipment.schema";
 import { assignVariants } from "./variants";
-import { BucketRow, boolean, fetchBucket, gameIds, number, text } from "./wiki";
+import { BucketRow, boolean, fetchBucket, gameIds, number, text } from "../../common/wikiBucket";
 
 const BONUS_FIELDS = {
   stabAttack: "stab_attack_bonus",

@@ -1,5 +1,5 @@
 import axios from "axios";
-import { yellow } from "../../common/colors";
+import { yellow } from "./colors";
 
 const API_URL = "https://oldschool.runescape.wiki/api.php";
 const PAGE_SIZE = 500;

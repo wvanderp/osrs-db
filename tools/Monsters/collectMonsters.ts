@@ -1,6 +1,6 @@
 import overrides from "./data/monsterOverrides.json";
 import { Monster } from "./Monsters.schema";
-import { BucketRow, fetchBucket, gameIds, list, number, text } from "./wiki";
+import { BucketRow, fetchBucket, gameIds, list, number, text } from "../../common/wikiBucket";
 
 const NUMBER_FIELDS = {
   attack: "attack_level",

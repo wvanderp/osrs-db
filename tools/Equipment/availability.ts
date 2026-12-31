@@ -1,5 +1,5 @@
 import { Availability } from "./Equipment.schema";
-import { fetchPagesInCategory } from "./wiki";
+import { fetchPagesInCategory } from "../../common/wikiBucket";
 import rules from "./data/availability.json";
 
 const matchesAny = (value: string, patterns: string[]) =>
