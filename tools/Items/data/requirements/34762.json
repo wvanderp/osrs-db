@@ -1,0 +1,7 @@
+{
+  "id"          : 34762,
+  "name"        : "Amulet of sight",
+  "requirements": [
+    {"type": "quest", "quest": "THE_WRITINGS_ON_THE_WALL"}
+  ]
+}

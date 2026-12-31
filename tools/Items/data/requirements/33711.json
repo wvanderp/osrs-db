@@ -1,0 +1,7 @@
+{
+  "id"          : 33711,
+  "name"        : "Enchanted diamond sickle (b)",
+  "requirements": [
+    {"type": "quest", "quest": "THE_BLOOD_MOON_RISES"}
+  ]
+}

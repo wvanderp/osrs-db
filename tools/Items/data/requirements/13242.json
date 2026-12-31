@@ -1,0 +1,7 @@
+{
+  "id"          : 13242,
+  "name"        : "Infernal axe (uncharged)",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60}
+  ]
+}

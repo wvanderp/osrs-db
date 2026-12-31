@@ -1,0 +1,7 @@
+{
+  "id"          : 34835,
+  "name"        : "Sedridor's staff",
+  "requirements": [
+    {"type": "quest", "quest": "RAG_AND_BONE_MAN_III", "note": "Only available during the quest"}
+  ]
+}

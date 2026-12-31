@@ -1,1 +1,7 @@
-{"id": 9239, "name": "Topaz bolts (e)", "requirements": []}
+{
+  "id"          : 9239,
+  "name"        : "Topaz bolts (e)",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 31}
+  ]
+}

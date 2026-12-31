@@ -2,6 +2,6 @@
   "id"          : 2538,
   "name"        : "Adamant fire arrow",
   "requirements": [
-    {"type": "skill", "skill": "Ranged", "level": 50}
+    {"type": "skill", "skill": "Ranged", "level": 30}
   ]
 }

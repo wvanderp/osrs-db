@@ -1,1 +1,7 @@
-{"id": 2534, "name": "Steel fire arrow (Unlit)", "requirements": []}
+{
+  "id"          : 2534,
+  "name"        : "Steel fire arrow (Unlit)",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 5}
+  ]
+}

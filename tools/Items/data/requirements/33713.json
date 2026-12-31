@@ -1,0 +1,7 @@
+{
+  "id"          : 33713,
+  "name"        : "Blisterwood sickle (e)",
+  "requirements": [
+    {"type": "quest", "quest": "THE_BLOOD_MOON_RISES"}
+  ]
+}

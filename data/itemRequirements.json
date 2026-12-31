@@ -26,7 +26,7 @@
     "id"          : 78,
     "name"        : "Ice arrows",
     "requirements": [
-      {"type": "skill", "skill": "Ranged", "level": 65}
+      {"type": "skill", "skill": "Ranged", "level": 40}
     ]
   },
   {
@@ -629,7 +629,13 @@
   },
   {"id": 878, "name": "Bronze bolts#Poison", "requirements": []},
   {"id": 879, "name": "Opal bolts", "requirements": []},
-  {"id": 880, "name": "Pearl Bolts", "requirements": []},
+  {
+    "id"          : 880,
+    "name"        : "Pearl Bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 26}
+    ]
+  },
   {"id": 881, "name": "Barbed bolts", "requirements": []},
   {"id": 882, "name": "Bronze arrow", "requirements": []},
   {"id": 883, "name": "Bronze arrow#Poison", "requirements": []},
@@ -639,7 +645,7 @@
     "id"          : 886,
     "name"        : "Steel arrow",
     "requirements": [
-      {"type": "equipment", "equipment": []}
+      {"type": "skill", "skill": "Ranged", "level": 5}
     ]
   },
   {
@@ -663,7 +669,13 @@
       {"type": "skill", "skill": "Ranged", "level": 20}
     ]
   },
-  {"id": 890, "name": "Adamant arrow", "requirements": []},
+  {
+    "id"          : 890,
+    "name"        : "Adamant arrow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
   {
     "id"          : 891,
     "name"        : "Adamant arrow#Poison",
@@ -1972,21 +1984,24 @@
     "id"          : 2412,
     "name"        : "Saradomin cape",
     "requirements": [
-      {"type": "quest", "quest": "MAGE_ARENA_I"}
+      {"type": "skill", "skill": "Magic", "level": 60                         },
+      {"type": "quest",                                "quest": "MAGE_ARENA_I"}
     ]
   },
   {
     "id"          : 2413,
     "name"        : "Guthix cape",
     "requirements": [
-      {"type": "quest", "quest": "MAGE_ARENA_I", "note": "To obtain the cape"}
+      {"type": "skill", "skill": "Magic", "level": 60                                                       },
+      {"type": "quest",                                "quest": "MAGE_ARENA_I", "note": "To obtain the cape"}
     ]
   },
   {
     "id"          : 2414,
     "name"        : "Zamorak cape",
     "requirements": [
-      {"type": "quest", "quest": "MAGE_ARENA_I"}
+      {"type": "skill", "skill": "Magic", "level": 60                         },
+      {"type": "quest",                                "quest": "MAGE_ARENA_I"}
     ]
   },
   {
@@ -2097,7 +2112,13 @@
   },
   {"id": 2532, "name": "Iron fire arrow#Unlit", "requirements": []},
   {"id": 2533, "name": "Iron fire arrow#Lit", "requirements": []},
-  {"id": 2534, "name": "Steel fire arrow (Unlit)", "requirements": []},
+  {
+    "id"          : 2534,
+    "name"        : "Steel fire arrow (Unlit)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
   {
     "id"          : 2535,
     "name"        : "Steel fire arrow#Lit",
@@ -2105,7 +2126,13 @@
       {"type": "skill", "skill": "Ranged", "level": 5}
     ]
   },
-  {"id": 2536, "name": "Mithril fire arrow#Unlit", "requirements": []},
+  {
+    "id"          : 2536,
+    "name"        : "Mithril fire arrow#Unlit",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
   {
     "id"          : 2537,
     "name"        : "Mithril fire arrow#Lit",
@@ -2117,7 +2144,7 @@
     "id"          : 2538,
     "name"        : "Adamant fire arrow",
     "requirements": [
-      {"type": "skill", "skill": "Ranged", "level": 50}
+      {"type": "skill", "skill": "Ranged", "level": 30}
     ]
   },
   {
@@ -2127,7 +2154,13 @@
       {"type": "skill", "skill": "Ranged", "level": 30}
     ]
   },
-  {"id": 2540, "name": "Rune fire arrow#Unlit", "requirements": []},
+  {
+    "id"          : 2540,
+    "name"        : "Rune fire arrow#Unlit",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
   {
     "id"          : 2541,
     "name"        : "Rune fire arrow#Lit",
@@ -2453,6 +2486,7 @@
     "id"          : 2866,
     "name"        : "Ogre arrow",
     "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30},
       {
         "type"     : "equipment",
         "equipment": [2883, 4827],
@@ -3525,7 +3559,8 @@
     "id"          : 4160,
     "name"        : "Broad arrows",
     "requirements": [
-      {"type": "skill", "skill": "Ranged", "level": 50}
+      {"type": "skill", "skill": "Ranged", "level": 50},
+      {"type": "skill", "skill": "Slayer", "level": 55}
     ]
   },
   {
@@ -7130,7 +7165,7 @@
     "name": "Rune gloves",
     "requirements": [
       {"type": "quest", "quest": "RECIPE_FOR_DISASTER"                                 },
-      {"type": "skill",                                 "skill": "Defence", "level": 13}
+      {"type": "skill",                                 "skill": "Defence", "level": 34}
     ],
     "note": "Rune gloves are special gloves that can be bought from the Culinaromancer's Chest after completion of seven Recipe for Disaster subquests."
   },
@@ -7149,7 +7184,8 @@
         "type" : "quest",
         "quest": "RECIPE_FOR_DISASTER",
         "note" : "After completing the entire Recipe for Disaster quest."
-      }
+      },
+      {"type": "skill", "skill": "Defence", "level": 41}
     ]
   },
   {
@@ -8725,8 +8761,20 @@
       {"type": "skill", "skill": "Ranged", "level": 16}
     ]
   },
-  {"id": 9140, "name": "Iron bolts#Unpoisoned", "requirements": []},
-  {"id": 9141, "name": "Steel bolts#Unpoisoned", "requirements": []},
+  {
+    "id"          : 9140,
+    "name"        : "Iron bolts#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 26}
+    ]
+  },
+  {
+    "id"          : 9141,
+    "name"        : "Steel bolts#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 31}
+    ]
+  },
   {
     "id"          : 9142,
     "name"        : "Mithril bolts#Unpoisoned",
@@ -8810,11 +8858,23 @@
     "id"          : 9237,
     "name"        : "Jade bolts (e)",
     "requirements": [
-      {"type": "skill", "skill": "Ranged", "level": 1}
+      {"type": "skill", "skill": "Ranged", "level": 16}
     ]
   },
-  {"id": 9238, "name": "Pearl bolts (e)", "requirements": []},
-  {"id": 9239, "name": "Topaz bolts (e)", "requirements": []},
+  {
+    "id"          : 9238,
+    "name"        : "Pearl bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 26}
+    ]
+  },
+  {
+    "id"          : 9239,
+    "name"        : "Topaz bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 31}
+    ]
+  },
   {
     "id"          : 9240,
     "name"        : "Sapphire bolts (e)",
@@ -8840,7 +8900,7 @@
     "id"          : 9243,
     "name"        : "Diamond bolts (e)",
     "requirements": [
-      {"type": "skill", "skill": "Magic", "level": 57}
+      {"type": "skill", "skill": "Ranged", "level": 46}
     ]
   },
   {
@@ -9012,7 +9072,13 @@
       {"type": "skill", "skill": "Ranged", "level": 16}
     ]
   },
-  {"id": 9336, "name": "Topaz bolts", "requirements": []},
+  {
+    "id"          : 9336,
+    "name"        : "Topaz bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 31}
+    ]
+  },
   {
     "id"          : 9337,
     "name"        : "Sapphire bolts",
@@ -9641,8 +9707,6 @@
       {"type": "quest", "quest": "ANIMAL_MAGNETISM"                               },
       {"type": "quest", "quest": "ANOTHER_SLICE_OF_HAM"                           },
       {"type": "quest", "quest": "THE_ASCENT_OF_ARCEUUS"                          },
-      {"type": "quest", "quest": "ALFRED_GRIMHANDS_BARCRAWL"                      },
-      {"type": "quest", "quest": "BEAR_YOUR_SOUL"                                 },
       {"type": "quest", "quest": "BELOW_ICE_MOUNTAIN"                             },
       {"type": "quest", "quest": "BETWEEN_A_ROCK"                                 },
       {"type": "quest", "quest": "BIG_CHOMPY_BIRD_HUNTING"                        },
@@ -9657,8 +9721,6 @@
       {"type": "quest", "quest": "COOKS_ASSISTANT"                                },
       {"type": "quest", "quest": "THE_CORSAIR_CURSE"                              },
       {"type": "quest", "quest": "CREATURE_OF_FENKENSTRAIN"                       },
-      {"type": "quest", "quest": "CURSE_OF_THE_EMPTY_LORD"                        },
-      {"type": "quest", "quest": "DADDYS_HOME"                                    },
       {"type": "quest", "quest": "DARKNESS_OF_HALLOWVALE"                         },
       {"type": "quest", "quest": "DEATH_PLATEAU"                                  },
       {"type": "quest", "quest": "DEATH_TO_THE_DORGESHUUN"                        },
@@ -9678,15 +9740,12 @@
       {"type": "quest", "quest": "ELEMENTAL_WORKSHOP_I"                           },
       {"type": "quest", "quest": "ELEMENTAL_WORKSHOP_II"                          },
       {"type": "quest", "quest": "ENAKHRAS_LAMENT"                                },
-      {"type": "quest", "quest": "THE_ENCHANTED_KEY"                              },
       {"type": "quest", "quest": "ENLIGHTENED_JOURNEY"                            },
-      {"type": "quest", "quest": "ENTER_THE_ABYSS"                                },
       {"type": "quest", "quest": "ERNEST_THE_CHICKEN"                             },
       {"type": "quest", "quest": "THE_EYES_OF_GLOUPHRIE"                          },
       {"type": "quest", "quest": "FAIRYTALE_I__GROWING_PAINS"                     },
       {"type": "quest", "quest": "FAIRYTALE_II__CURE_A_QUEEN"                     },
       {"type": "quest", "quest": "FAMILY_CREST"                                   },
-      {"type": "quest", "quest": "FAMILY_PEST"                                    },
       {"type": "quest", "quest": "THE_FEUD"                                       },
       {"type": "quest", "quest": "FIGHT_ARENA"                                    },
       {"type": "quest", "quest": "FISHING_CONTEST"                                },
@@ -9696,7 +9755,6 @@
       {"type": "quest", "quest": "THE_FREMENNIK_ISLES"                            },
       {"type": "quest", "quest": "THE_FREMENNIK_TRIALS"                           },
       {"type": "quest", "quest": "GARDEN_OF_TRANQUILLITY"                         },
-      {"type": "quest", "quest": "THE_GENERALS_SHADOW"                            },
       {"type": "quest", "quest": "GERTRUDES_CAT"                                  },
       {"type": "quest", "quest": "GETTING_AHEAD"                                  },
       {"type": "quest", "quest": "GHOSTS_AHOY"                                    },
@@ -9715,19 +9773,15 @@
       {"type": "quest", "quest": "ICTHLARINS_LITTLE_HELPER"                       },
       {"type": "quest", "quest": "IMP_CATCHER"                                    },
       {"type": "quest", "quest": "IN_AID_OF_THE_MYREQUE"                          },
-      {"type": "quest", "quest": "IN_SEARCH_OF_KNOWLEDGE"                         },
       {"type": "quest", "quest": "IN_SEARCH_OF_THE_MYREQUE"                       },
       {"type": "quest", "quest": "JUNGLE_POTION"                                  },
       {"type": "quest", "quest": "A_KINGDOM_DIVIDED"                              },
       {"type": "quest", "quest": "KINGS_RANSOM"                                   },
       {"type": "quest", "quest": "THE_KNIGHTS_SWORD"                              },
-      {"type": "quest", "quest": "LAIR_OF_TARN_RAZORLOR"                          },
       {"type": "quest", "quest": "LEGENDS_QUEST"                                  },
       {"type": "quest", "quest": "LOST_CITY"                                      },
       {"type": "quest", "quest": "THE_LOST_TRIBE"                                 },
       {"type": "quest", "quest": "LUNAR_DIPLOMACY"                                },
-      {"type": "quest", "quest": "MAGE_ARENA_I"                                   },
-      {"type": "quest", "quest": "MAGE_ARENA_II"                                  },
       {"type": "quest", "quest": "MAKING_FRIENDS_WITH_MY_ARM"                     },
       {"type": "quest", "quest": "MAKING_HISTORY"                                 },
       {"type": "quest", "quest": "MERLINS_CRYSTAL"                                },
@@ -9772,7 +9826,6 @@
       {"type": "quest", "quest": "SHIELD_OF_ARRAV"                                },
       {"type": "quest", "quest": "SHILO_VILLAGE"                                  },
       {"type": "quest", "quest": "SINS_OF_THE_FATHER"                             },
-      {"type": "quest", "quest": "SKIPPY_AND_THE_MOGRES"                          },
       {"type": "quest", "quest": "THE_SLUG_MENACE"                                },
       {"type": "quest", "quest": "SONG_OF_THE_ELVES"                              },
       {"type": "quest", "quest": "A_SOULS_BANE"                                   },
@@ -9801,30 +9854,15 @@
       {"type": "quest", "quest": "WITCHS_POTION"                                  },
       {"type": "quest", "quest": "X_MARKS_THE_SPOT"                               },
       {"type": "quest", "quest": "ZOGRE_FLESH_EATERS"                             },
-      {"type": "quest", "quest": "THE_FROZEN_DOOR"                                },
       {"type": "quest", "quest": "LAND_OF_THE_GOBLINS"                            },
-      {"type": "quest", "quest": "HOPESPEARS_WILL"                                },
       {"type": "quest", "quest": "TEMPLE_OF_THE_EYE"                              },
       {"type": "quest", "quest": "BENEATH_CURSED_SANDS"                           },
       {"type": "quest", "quest": "SLEEPING_GIANTS"                                },
       {"type": "quest", "quest": "THE_GARDEN_OF_DEATH"                            },
-      {"type": "quest", "quest": "INTO_THE_TOMBS"                                 },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST"       },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__MOUNTAIN_DWARF"            },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__WARTFACE__BENTNOZE"        },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__PIRATE_PETE"               },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__LUMBRIDGE_GUIDE"           },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__EVIL_DAVE"                 },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__SKRACH_UGLOGWEE"           },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__SIR_AMIK_VARZE"            },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__KING_AWOWOGEI"             },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__CULINAROMANCER"            },
       {"type": "quest", "quest": "SECRETS_OF_THE_NORTH"                           },
       {"type": "quest", "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE"          },
-      {"type": "quest", "quest": "HIS_FAITHFUL_SERVANTS"                          },
       {"type": "quest", "quest": "THE_PATH_OF_GLOUPHRIE"                          },
       {"type": "quest", "quest": "CHILDREN_OF_THE_SUN"                            },
-      {"type": "quest", "quest": "BARBARIAN_TRAINING"                             },
       {"type": "quest", "quest": "DEFENDER_OF_VARROCK"                            },
       {"type": "quest", "quest": "WHILE_GUTHIX_SLEEPS"                            },
       {"type": "quest", "quest": "TWILIGHTS_PROMISE"                              },
@@ -9839,16 +9877,25 @@
       {"type": "quest", "quest": "THE_FINAL_DAWN"                                 },
       {"type": "quest", "quest": "SHADOWS_OF_CUSTODIA"                            },
       {"type": "quest", "quest": "SCRAMBLED"                                      },
-      {"type": "quest", "quest": "AN_EXISTENTIAL_CRISIS"                          },
-      {"type": "quest", "quest": "IMPENDING_CHAOS"                                },
-      {"type": "quest", "quest": "VALE_TOTEMS"                                    },
-      {"type": "quest", "quest": "TUTORIAL_ISLAND"                                },
       {"type": "quest", "quest": "PANDEMONIUM"                                    },
       {"type": "quest", "quest": "PRYING_TIMES"                                   },
       {"type": "quest", "quest": "CURRENT_AFFAIRS"                                },
       {"type": "quest", "quest": "TROUBLED_TORTUGANS"                             },
       {"type": "quest", "quest": "THE_RED_REEF"                                   },
-      {"type": "quest", "quest": "BURIAL_AT_SEA"                                  }
+      {"type": "quest", "quest": "FALLEN_FROM_GRACE"                              },
+      {"type": "quest", "quest": "LEARNING_THE_ROPES"                             },
+      {"type": "quest", "quest": "THE_IDES_OF_MILK"                               },
+      {"type": "quest", "quest": "A_NEW_LEAF"                                     },
+      {"type": "quest", "quest": "RAG_AND_BONE_MAN_III"                           },
+      {"type": "quest", "quest": "THE_BLOOD_MOON_RISES"                           },
+      {"type": "quest", "quest": "A_RUFF_SITUATION"                               },
+      {"type": "quest", "quest": "CRAB_QUEST"                                     },
+      {"type": "quest", "quest": "DADDYS_HOME"                                    },
+      {"type": "quest", "quest": "MUDFOOTS_BIG_ADVENTURE"                         },
+      {"type": "quest", "quest": "THE_WRITINGS_ON_THE_WALL"                       },
+      {"type": "quest", "quest": "A_SHELL_OF_A_FRIEND"                            },
+      {"type": "quest", "quest": "THE_BIRDS_AND_THE_WASPS"                        },
+      {"type": "quest", "quest": "THE_GRAVEYARD"                                  }
     ]
   },
   {
@@ -9858,8 +9905,6 @@
       {"type": "quest", "quest": "ANIMAL_MAGNETISM"                               },
       {"type": "quest", "quest": "ANOTHER_SLICE_OF_HAM"                           },
       {"type": "quest", "quest": "THE_ASCENT_OF_ARCEUUS"                          },
-      {"type": "quest", "quest": "ALFRED_GRIMHANDS_BARCRAWL"                      },
-      {"type": "quest", "quest": "BEAR_YOUR_SOUL"                                 },
       {"type": "quest", "quest": "BELOW_ICE_MOUNTAIN"                             },
       {"type": "quest", "quest": "BETWEEN_A_ROCK"                                 },
       {"type": "quest", "quest": "BIG_CHOMPY_BIRD_HUNTING"                        },
@@ -9874,8 +9919,6 @@
       {"type": "quest", "quest": "COOKS_ASSISTANT"                                },
       {"type": "quest", "quest": "THE_CORSAIR_CURSE"                              },
       {"type": "quest", "quest": "CREATURE_OF_FENKENSTRAIN"                       },
-      {"type": "quest", "quest": "CURSE_OF_THE_EMPTY_LORD"                        },
-      {"type": "quest", "quest": "DADDYS_HOME"                                    },
       {"type": "quest", "quest": "DARKNESS_OF_HALLOWVALE"                         },
       {"type": "quest", "quest": "DEATH_PLATEAU"                                  },
       {"type": "quest", "quest": "DEATH_TO_THE_DORGESHUUN"                        },
@@ -9895,15 +9938,12 @@
       {"type": "quest", "quest": "ELEMENTAL_WORKSHOP_I"                           },
       {"type": "quest", "quest": "ELEMENTAL_WORKSHOP_II"                          },
       {"type": "quest", "quest": "ENAKHRAS_LAMENT"                                },
-      {"type": "quest", "quest": "THE_ENCHANTED_KEY"                              },
       {"type": "quest", "quest": "ENLIGHTENED_JOURNEY"                            },
-      {"type": "quest", "quest": "ENTER_THE_ABYSS"                                },
       {"type": "quest", "quest": "ERNEST_THE_CHICKEN"                             },
       {"type": "quest", "quest": "THE_EYES_OF_GLOUPHRIE"                          },
       {"type": "quest", "quest": "FAIRYTALE_I__GROWING_PAINS"                     },
       {"type": "quest", "quest": "FAIRYTALE_II__CURE_A_QUEEN"                     },
       {"type": "quest", "quest": "FAMILY_CREST"                                   },
-      {"type": "quest", "quest": "FAMILY_PEST"                                    },
       {"type": "quest", "quest": "THE_FEUD"                                       },
       {"type": "quest", "quest": "FIGHT_ARENA"                                    },
       {"type": "quest", "quest": "FISHING_CONTEST"                                },
@@ -9913,7 +9953,6 @@
       {"type": "quest", "quest": "THE_FREMENNIK_ISLES"                            },
       {"type": "quest", "quest": "THE_FREMENNIK_TRIALS"                           },
       {"type": "quest", "quest": "GARDEN_OF_TRANQUILLITY"                         },
-      {"type": "quest", "quest": "THE_GENERALS_SHADOW"                            },
       {"type": "quest", "quest": "GERTRUDES_CAT"                                  },
       {"type": "quest", "quest": "GETTING_AHEAD"                                  },
       {"type": "quest", "quest": "GHOSTS_AHOY"                                    },
@@ -9932,19 +9971,15 @@
       {"type": "quest", "quest": "ICTHLARINS_LITTLE_HELPER"                       },
       {"type": "quest", "quest": "IMP_CATCHER"                                    },
       {"type": "quest", "quest": "IN_AID_OF_THE_MYREQUE"                          },
-      {"type": "quest", "quest": "IN_SEARCH_OF_KNOWLEDGE"                         },
       {"type": "quest", "quest": "IN_SEARCH_OF_THE_MYREQUE"                       },
       {"type": "quest", "quest": "JUNGLE_POTION"                                  },
       {"type": "quest", "quest": "A_KINGDOM_DIVIDED"                              },
       {"type": "quest", "quest": "KINGS_RANSOM"                                   },
       {"type": "quest", "quest": "THE_KNIGHTS_SWORD"                              },
-      {"type": "quest", "quest": "LAIR_OF_TARN_RAZORLOR"                          },
       {"type": "quest", "quest": "LEGENDS_QUEST"                                  },
       {"type": "quest", "quest": "LOST_CITY"                                      },
       {"type": "quest", "quest": "THE_LOST_TRIBE"                                 },
       {"type": "quest", "quest": "LUNAR_DIPLOMACY"                                },
-      {"type": "quest", "quest": "MAGE_ARENA_I"                                   },
-      {"type": "quest", "quest": "MAGE_ARENA_II"                                  },
       {"type": "quest", "quest": "MAKING_FRIENDS_WITH_MY_ARM"                     },
       {"type": "quest", "quest": "MAKING_HISTORY"                                 },
       {"type": "quest", "quest": "MERLINS_CRYSTAL"                                },
@@ -9989,7 +10024,6 @@
       {"type": "quest", "quest": "SHIELD_OF_ARRAV"                                },
       {"type": "quest", "quest": "SHILO_VILLAGE"                                  },
       {"type": "quest", "quest": "SINS_OF_THE_FATHER"                             },
-      {"type": "quest", "quest": "SKIPPY_AND_THE_MOGRES"                          },
       {"type": "quest", "quest": "THE_SLUG_MENACE"                                },
       {"type": "quest", "quest": "SONG_OF_THE_ELVES"                              },
       {"type": "quest", "quest": "A_SOULS_BANE"                                   },
@@ -10018,30 +10052,15 @@
       {"type": "quest", "quest": "WITCHS_POTION"                                  },
       {"type": "quest", "quest": "X_MARKS_THE_SPOT"                               },
       {"type": "quest", "quest": "ZOGRE_FLESH_EATERS"                             },
-      {"type": "quest", "quest": "THE_FROZEN_DOOR"                                },
       {"type": "quest", "quest": "LAND_OF_THE_GOBLINS"                            },
-      {"type": "quest", "quest": "HOPESPEARS_WILL"                                },
       {"type": "quest", "quest": "TEMPLE_OF_THE_EYE"                              },
       {"type": "quest", "quest": "BENEATH_CURSED_SANDS"                           },
       {"type": "quest", "quest": "SLEEPING_GIANTS"                                },
       {"type": "quest", "quest": "THE_GARDEN_OF_DEATH"                            },
-      {"type": "quest", "quest": "INTO_THE_TOMBS"                                 },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST"       },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__MOUNTAIN_DWARF"            },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__WARTFACE__BENTNOZE"        },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__PIRATE_PETE"               },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__LUMBRIDGE_GUIDE"           },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__EVIL_DAVE"                 },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__SKRACH_UGLOGWEE"           },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__SIR_AMIK_VARZE"            },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__KING_AWOWOGEI"             },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__CULINAROMANCER"            },
       {"type": "quest", "quest": "SECRETS_OF_THE_NORTH"                           },
       {"type": "quest", "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE"          },
-      {"type": "quest", "quest": "HIS_FAITHFUL_SERVANTS"                          },
       {"type": "quest", "quest": "THE_PATH_OF_GLOUPHRIE"                          },
       {"type": "quest", "quest": "CHILDREN_OF_THE_SUN"                            },
-      {"type": "quest", "quest": "BARBARIAN_TRAINING"                             },
       {"type": "quest", "quest": "DEFENDER_OF_VARROCK"                            },
       {"type": "quest", "quest": "WHILE_GUTHIX_SLEEPS"                            },
       {"type": "quest", "quest": "TWILIGHTS_PROMISE"                              },
@@ -10056,16 +10075,25 @@
       {"type": "quest", "quest": "THE_FINAL_DAWN"                                 },
       {"type": "quest", "quest": "SHADOWS_OF_CUSTODIA"                            },
       {"type": "quest", "quest": "SCRAMBLED"                                      },
-      {"type": "quest", "quest": "AN_EXISTENTIAL_CRISIS"                          },
-      {"type": "quest", "quest": "IMPENDING_CHAOS"                                },
-      {"type": "quest", "quest": "VALE_TOTEMS"                                    },
-      {"type": "quest", "quest": "TUTORIAL_ISLAND"                                },
       {"type": "quest", "quest": "PANDEMONIUM"                                    },
       {"type": "quest", "quest": "PRYING_TIMES"                                   },
       {"type": "quest", "quest": "CURRENT_AFFAIRS"                                },
       {"type": "quest", "quest": "TROUBLED_TORTUGANS"                             },
       {"type": "quest", "quest": "THE_RED_REEF"                                   },
-      {"type": "quest", "quest": "BURIAL_AT_SEA"                                  }
+      {"type": "quest", "quest": "FALLEN_FROM_GRACE"                              },
+      {"type": "quest", "quest": "LEARNING_THE_ROPES"                             },
+      {"type": "quest", "quest": "THE_IDES_OF_MILK"                               },
+      {"type": "quest", "quest": "A_NEW_LEAF"                                     },
+      {"type": "quest", "quest": "RAG_AND_BONE_MAN_III"                           },
+      {"type": "quest", "quest": "THE_BLOOD_MOON_RISES"                           },
+      {"type": "quest", "quest": "A_RUFF_SITUATION"                               },
+      {"type": "quest", "quest": "CRAB_QUEST"                                     },
+      {"type": "quest", "quest": "DADDYS_HOME"                                    },
+      {"type": "quest", "quest": "MUDFOOTS_BIG_ADVENTURE"                         },
+      {"type": "quest", "quest": "THE_WRITINGS_ON_THE_WALL"                       },
+      {"type": "quest", "quest": "A_SHELL_OF_A_FRIEND"                            },
+      {"type": "quest", "quest": "THE_BIRDS_AND_THE_WASPS"                        },
+      {"type": "quest", "quest": "THE_GRAVEYARD"                                  }
     ]
   },
   {"id": 9920, "name": "Jack lantern mask", "requirements": []},
@@ -10280,8 +10308,26 @@
       { "type": "skill",                           "skill": "Magic",  "level": 50 }
     ]
   },
-  {"id": 10144, "name": "Tarromin tar", "requirements": []},
-  {"id": 10145, "name": "Harralander tar", "requirements": []},
+  {
+    "id"          : 10144,
+    "name"        : "Tarromin tar",
+    "requirements": [
+      { "type": "equipment", "equipment": [10147]                                 },
+      { "type": "skill",                           "skill": "Attack", "level": 60 },
+      { "type": "skill",                           "skill": "Ranged", "level": 60 },
+      { "type": "skill",                           "skill": "Magic",  "level": 60 }
+    ]
+  },
+  {
+    "id"          : 10145,
+    "name"        : "Harralander tar",
+    "requirements": [
+      { "type": "equipment", "equipment": [10148]                                 },
+      { "type": "skill",                           "skill": "Attack", "level": 70 },
+      { "type": "skill",                           "skill": "Ranged", "level": 70 },
+      { "type": "skill",                           "skill": "Magic",  "level": 70 }
+    ]
+  },
   {
     "id"          : 10146,
     "name"        : "Orange salamander",
@@ -12051,12 +12097,12 @@
   },
   {"id": 11866, "name": "Slayer ring (8)", "requirements": []},
   {
-    "id": 11875,
-    "name": "Broad bolts",
+    "id"          : 11875,
+    "name"        : "Broad bolts",
     "requirements": [
-      {"type": "skill", "skill": "Ranged", "level": 65}
-    ],
-    "note": "Broad bolts require 65 Ranged to equip/use due to being considered an enchanted bolt type despite not having an enchantment. If unstrung then 65 fletching is required for crafting."
+      {"type": "skill", "skill": "Ranged", "level": 61},
+      {"type": "skill", "skill": "Slayer", "level": 55}
+    ]
   },
   {
     "id"          : 11889,
@@ -13261,9 +13307,8 @@
     "id"          : 12904,
     "name"        : "Toxic staff of the dead (Charged)",
     "requirements": [
-      {"type": "skill", "skill": "Attack",   "level": 75},
-      {"type": "skill", "skill": "Magic",    "level": 75},
-      {"type": "skill", "skill": "Crafting", "level": 59}
+      {"type": "skill", "skill": "Attack", "level": 75},
+      {"type": "skill", "skill": "Magic",  "level": 75}
     ]
   },
   {
@@ -13301,8 +13346,6 @@
       {"type": "quest", "quest": "ANIMAL_MAGNETISM"                               },
       {"type": "quest", "quest": "ANOTHER_SLICE_OF_HAM"                           },
       {"type": "quest", "quest": "THE_ASCENT_OF_ARCEUUS"                          },
-      {"type": "quest", "quest": "ALFRED_GRIMHANDS_BARCRAWL"                      },
-      {"type": "quest", "quest": "BEAR_YOUR_SOUL"                                 },
       {"type": "quest", "quest": "BELOW_ICE_MOUNTAIN"                             },
       {"type": "quest", "quest": "BETWEEN_A_ROCK"                                 },
       {"type": "quest", "quest": "BIG_CHOMPY_BIRD_HUNTING"                        },
@@ -13317,8 +13360,6 @@
       {"type": "quest", "quest": "COOKS_ASSISTANT"                                },
       {"type": "quest", "quest": "THE_CORSAIR_CURSE"                              },
       {"type": "quest", "quest": "CREATURE_OF_FENKENSTRAIN"                       },
-      {"type": "quest", "quest": "CURSE_OF_THE_EMPTY_LORD"                        },
-      {"type": "quest", "quest": "DADDYS_HOME"                                    },
       {"type": "quest", "quest": "DARKNESS_OF_HALLOWVALE"                         },
       {"type": "quest", "quest": "DEATH_PLATEAU"                                  },
       {"type": "quest", "quest": "DEATH_TO_THE_DORGESHUUN"                        },
@@ -13338,15 +13379,12 @@
       {"type": "quest", "quest": "ELEMENTAL_WORKSHOP_I"                           },
       {"type": "quest", "quest": "ELEMENTAL_WORKSHOP_II"                          },
       {"type": "quest", "quest": "ENAKHRAS_LAMENT"                                },
-      {"type": "quest", "quest": "THE_ENCHANTED_KEY"                              },
       {"type": "quest", "quest": "ENLIGHTENED_JOURNEY"                            },
-      {"type": "quest", "quest": "ENTER_THE_ABYSS"                                },
       {"type": "quest", "quest": "ERNEST_THE_CHICKEN"                             },
       {"type": "quest", "quest": "THE_EYES_OF_GLOUPHRIE"                          },
       {"type": "quest", "quest": "FAIRYTALE_I__GROWING_PAINS"                     },
       {"type": "quest", "quest": "FAIRYTALE_II__CURE_A_QUEEN"                     },
       {"type": "quest", "quest": "FAMILY_CREST"                                   },
-      {"type": "quest", "quest": "FAMILY_PEST"                                    },
       {"type": "quest", "quest": "THE_FEUD"                                       },
       {"type": "quest", "quest": "FIGHT_ARENA"                                    },
       {"type": "quest", "quest": "FISHING_CONTEST"                                },
@@ -13356,7 +13394,6 @@
       {"type": "quest", "quest": "THE_FREMENNIK_ISLES"                            },
       {"type": "quest", "quest": "THE_FREMENNIK_TRIALS"                           },
       {"type": "quest", "quest": "GARDEN_OF_TRANQUILLITY"                         },
-      {"type": "quest", "quest": "THE_GENERALS_SHADOW"                            },
       {"type": "quest", "quest": "GERTRUDES_CAT"                                  },
       {"type": "quest", "quest": "GETTING_AHEAD"                                  },
       {"type": "quest", "quest": "GHOSTS_AHOY"                                    },
@@ -13375,19 +13412,15 @@
       {"type": "quest", "quest": "ICTHLARINS_LITTLE_HELPER"                       },
       {"type": "quest", "quest": "IMP_CATCHER"                                    },
       {"type": "quest", "quest": "IN_AID_OF_THE_MYREQUE"                          },
-      {"type": "quest", "quest": "IN_SEARCH_OF_KNOWLEDGE"                         },
       {"type": "quest", "quest": "IN_SEARCH_OF_THE_MYREQUE"                       },
       {"type": "quest", "quest": "JUNGLE_POTION"                                  },
       {"type": "quest", "quest": "A_KINGDOM_DIVIDED"                              },
       {"type": "quest", "quest": "KINGS_RANSOM"                                   },
       {"type": "quest", "quest": "THE_KNIGHTS_SWORD"                              },
-      {"type": "quest", "quest": "LAIR_OF_TARN_RAZORLOR"                          },
       {"type": "quest", "quest": "LEGENDS_QUEST"                                  },
       {"type": "quest", "quest": "LOST_CITY"                                      },
       {"type": "quest", "quest": "THE_LOST_TRIBE"                                 },
       {"type": "quest", "quest": "LUNAR_DIPLOMACY"                                },
-      {"type": "quest", "quest": "MAGE_ARENA_I"                                   },
-      {"type": "quest", "quest": "MAGE_ARENA_II"                                  },
       {"type": "quest", "quest": "MAKING_FRIENDS_WITH_MY_ARM"                     },
       {"type": "quest", "quest": "MAKING_HISTORY"                                 },
       {"type": "quest", "quest": "MERLINS_CRYSTAL"                                },
@@ -13432,7 +13465,6 @@
       {"type": "quest", "quest": "SHIELD_OF_ARRAV"                                },
       {"type": "quest", "quest": "SHILO_VILLAGE"                                  },
       {"type": "quest", "quest": "SINS_OF_THE_FATHER"                             },
-      {"type": "quest", "quest": "SKIPPY_AND_THE_MOGRES"                          },
       {"type": "quest", "quest": "THE_SLUG_MENACE"                                },
       {"type": "quest", "quest": "SONG_OF_THE_ELVES"                              },
       {"type": "quest", "quest": "A_SOULS_BANE"                                   },
@@ -13461,30 +13493,15 @@
       {"type": "quest", "quest": "WITCHS_POTION"                                  },
       {"type": "quest", "quest": "X_MARKS_THE_SPOT"                               },
       {"type": "quest", "quest": "ZOGRE_FLESH_EATERS"                             },
-      {"type": "quest", "quest": "THE_FROZEN_DOOR"                                },
       {"type": "quest", "quest": "LAND_OF_THE_GOBLINS"                            },
-      {"type": "quest", "quest": "HOPESPEARS_WILL"                                },
       {"type": "quest", "quest": "TEMPLE_OF_THE_EYE"                              },
       {"type": "quest", "quest": "BENEATH_CURSED_SANDS"                           },
       {"type": "quest", "quest": "SLEEPING_GIANTS"                                },
       {"type": "quest", "quest": "THE_GARDEN_OF_DEATH"                            },
-      {"type": "quest", "quest": "INTO_THE_TOMBS"                                 },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__ANOTHER_COOKS_QUEST"       },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__MOUNTAIN_DWARF"            },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__WARTFACE__BENTNOZE"        },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__PIRATE_PETE"               },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__LUMBRIDGE_GUIDE"           },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__EVIL_DAVE"                 },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__SKRACH_UGLOGWEE"           },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__SIR_AMIK_VARZE"            },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__KING_AWOWOGEI"             },
-      {"type": "quest", "quest": "RECIPE_FOR_DISASTER__CULINAROMANCER"            },
       {"type": "quest", "quest": "SECRETS_OF_THE_NORTH"                           },
       {"type": "quest", "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE"          },
-      {"type": "quest", "quest": "HIS_FAITHFUL_SERVANTS"                          },
       {"type": "quest", "quest": "THE_PATH_OF_GLOUPHRIE"                          },
       {"type": "quest", "quest": "CHILDREN_OF_THE_SUN"                            },
-      {"type": "quest", "quest": "BARBARIAN_TRAINING"                             },
       {"type": "quest", "quest": "DEFENDER_OF_VARROCK"                            },
       {"type": "quest", "quest": "WHILE_GUTHIX_SLEEPS"                            },
       {"type": "quest", "quest": "TWILIGHTS_PROMISE"                              },
@@ -13499,16 +13516,25 @@
       {"type": "quest", "quest": "THE_FINAL_DAWN"                                 },
       {"type": "quest", "quest": "SHADOWS_OF_CUSTODIA"                            },
       {"type": "quest", "quest": "SCRAMBLED"                                      },
-      {"type": "quest", "quest": "AN_EXISTENTIAL_CRISIS"                          },
-      {"type": "quest", "quest": "IMPENDING_CHAOS"                                },
-      {"type": "quest", "quest": "VALE_TOTEMS"                                    },
-      {"type": "quest", "quest": "TUTORIAL_ISLAND"                                },
       {"type": "quest", "quest": "PANDEMONIUM"                                    },
       {"type": "quest", "quest": "PRYING_TIMES"                                   },
       {"type": "quest", "quest": "CURRENT_AFFAIRS"                                },
       {"type": "quest", "quest": "TROUBLED_TORTUGANS"                             },
       {"type": "quest", "quest": "THE_RED_REEF"                                   },
-      {"type": "quest", "quest": "BURIAL_AT_SEA"                                  }
+      {"type": "quest", "quest": "FALLEN_FROM_GRACE"                              },
+      {"type": "quest", "quest": "LEARNING_THE_ROPES"                             },
+      {"type": "quest", "quest": "THE_IDES_OF_MILK"                               },
+      {"type": "quest", "quest": "A_NEW_LEAF"                                     },
+      {"type": "quest", "quest": "RAG_AND_BONE_MAN_III"                           },
+      {"type": "quest", "quest": "THE_BLOOD_MOON_RISES"                           },
+      {"type": "quest", "quest": "A_RUFF_SITUATION"                               },
+      {"type": "quest", "quest": "CRAB_QUEST"                                     },
+      {"type": "quest", "quest": "DADDYS_HOME"                                    },
+      {"type": "quest", "quest": "MUDFOOTS_BIG_ADVENTURE"                         },
+      {"type": "quest", "quest": "THE_WRITINGS_ON_THE_WALL"                       },
+      {"type": "quest", "quest": "A_SHELL_OF_A_FRIEND"                            },
+      {"type": "quest", "quest": "THE_BIRDS_AND_THE_WASPS"                        },
+      {"type": "quest", "quest": "THE_GRAVEYARD"                                  }
     ]
   },
   {
@@ -13634,7 +13660,7 @@
     "id"          : 13199,
     "name"        : "Magma helm#Charged",
     "requirements": [
-      {"type": "skill", "skill": "Crafting", "level": 52}
+      {"type": "skill", "skill": "Defence", "level": 75}
     ],
     "note"        : "Cannot be equipped if uncharged, except when it fully degrades while equipped."
   },
@@ -13663,12 +13689,24 @@
     ]
   },
   {
+    "id"          : 13241,
+    "name"        : "Infernal axe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
+    "id"          : 13242,
+    "name"        : "Infernal axe (uncharged)",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
     "id"          : 13243,
     "name"        : "Infernal pickaxe#Charged",
     "requirements": [
-      {"type": "skill", "skill": "Mining",   "level": 61},
-      {"type": "skill", "skill": "Attack",   "level": 60},
-      {"type": "skill", "skill": "Smithing", "level": 81}
+      {"type": "skill", "skill": "Attack", "level": 60}
     ]
   },
   {
@@ -14606,6 +14644,20 @@
       {"type": "skill", "skill": "Attack", "level": 60}
     ]
   },
+  {
+    "id"          : 21031,
+    "name"        : "Infernal harpoon",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
+    "id"          : 21033,
+    "name"        : "Infernal harpoon (uncharged)",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
   {"id": 21143, "name": "Dodgy necklace", "requirements": []},
   {"id": 21166, "name": "Burning amulet#(5)", "requirements": []},
   {"id": 21209, "name": "Birthday balloons", "requirements": []},
@@ -14863,7 +14915,8 @@
       {"type": "skill", "skill": "Cooking",      "level": 99},
       {"type": "skill", "skill": "Firemaking",   "level": 99},
       {"type": "skill", "skill": "Woodcutting",  "level": 99},
-      {"type": "skill", "skill": "Farming",      "level": 99}
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
     ]
   },
   {
@@ -16510,10 +16563,9 @@
     "id"          : 25888,
     "name"        : "Bow of faerdhinen (c) (Trahaearn)",
     "requirements": [
-      {"type": "skill", "skill": "Ranged",    "level": 80                              },
-      {"type": "skill", "skill": "Agility",   "level": 70                              },
-      {"type": "skill", "skill": "Fletching", "level": 70                              },
-      {"type": "quest",                                    "quest": "SONG_OF_THE_ELVES"}
+      {"type": "skill", "skill": "Ranged",  "level": 80                              },
+      {"type": "skill", "skill": "Agility", "level": 70                              },
+      {"type": "quest",                                  "quest": "SONG_OF_THE_ELVES"}
     ]
   },
   {
@@ -17327,7 +17379,10 @@
     "id"          : 28837,
     "name"        : "Irit tar",
     "requirements": [
-      {"type": "skill", "skill": "Ranged", "level": 80}
+      { "type": "equipment", "equipment": [28834]                                 },
+      { "type": "skill",                           "skill": "Attack", "level": 80 },
+      { "type": "skill",                           "skill": "Ranged", "level": 80 },
+      { "type": "skill",                           "skill": "Magic",  "level": 80 }
     ]
   },
   {
@@ -17753,8 +17808,7 @@
     "id"          : 30342,
     "name"        : "Infernal harpoon (or) (Trailblazer Reloaded)",
     "requirements": [
-      {"type": "skill", "skill": "Fishing", "level": 75},
-      {"type": "skill", "skill": "Cooking", "level": 85}
+      {"type": "skill", "skill": "Attack", "level": 60}
     ]
   },
   {
@@ -18149,6 +18203,27 @@
     ]
   },
   {
+    "id"          : 33709,
+    "name"        : "Diamond sickle (b)",
+    "requirements": [
+      {"type": "quest", "quest": "THE_BLOOD_MOON_RISES"}
+    ]
+  },
+  {
+    "id"          : 33711,
+    "name"        : "Enchanted diamond sickle (b)",
+    "requirements": [
+      {"type": "quest", "quest": "THE_BLOOD_MOON_RISES"}
+    ]
+  },
+  {
+    "id"          : 33713,
+    "name"        : "Blisterwood sickle (e)",
+    "requirements": [
+      {"type": "quest", "quest": "THE_BLOOD_MOON_RISES"}
+    ]
+  },
+  {
     "id"          : 33716,
     "name"        : "Blisterwood stake",
     "requirements": [
@@ -18159,7 +18234,8 @@
     "id"          : 33718,
     "name"        : "Hallowed flail",
     "requirements": [
-      {"type": "skill", "skill": "Attack", "level": 50}
+      {"type": "skill", "skill": "Attack", "level": 50                                 },
+      {"type": "quest",                                 "quest": "THE_BLOOD_MOON_RISES"}
     ]
   },
   {
@@ -18333,6 +18409,20 @@
       {"type": "skill", "skill": "Magic", "level": 85}
     ]
   },
+  {
+    "id"          : 34762,
+    "name"        : "Amulet of sight",
+    "requirements": [
+      {"type": "quest", "quest": "THE_WRITINGS_ON_THE_WALL"}
+    ]
+  },
   {"id": 34766, "name": "Painted shortsword", "requirements": []},
-  {"id": 34772, "name": "Painted shortbow", "requirements": []}
+  {"id": 34772, "name": "Painted shortbow", "requirements": []},
+  {
+    "id"          : 34835,
+    "name"        : "Sedridor's staff",
+    "requirements": [
+      {"type": "quest", "quest": "RAG_AND_BONE_MAN_III", "note": "Only available during the quest"}
+    ]
+  }
 ]

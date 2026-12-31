@@ -4,6 +4,7 @@ All notable changes to this tool will be documented in this file.
 
 ## Unreleased
 
+- 2026-12-31 — @claude — Fixed: wrong or missing wear requirements for ammunition, god capes, rune and Barrows gloves, the Magma helm, infernal tools and the quest point cape, checked against the game cache, the wiki and osrsreboxed. Also added the infernal axe and harpoon, and items from The Blood Moon Rises, The Writing's on the Wall and Rag and Bone Man III. (#9)
 - 2026-12-31 — @claude — Added: wear requirements for 704 items with an offensive bonus, such as raid weapons, poisoned weapons, ammunition and max capes. (#9)
 - 2026-12-31 — @wvanderp — Added: look up titles that cannot be matched by name on their wiki page, so new equipment no longer leaves null IDs that fail the data lint.
 - 2026-12-31 — @wvanderp — Changed: `items.g.json` is written with one record per line. The data is unchanged.

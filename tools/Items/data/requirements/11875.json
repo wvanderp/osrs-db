@@ -1,8 +1,8 @@
 {
-  "id": 11875,
-  "name": "Broad bolts",
+  "id"          : 11875,
+  "name"        : "Broad bolts",
   "requirements": [
-    {"type": "skill", "skill": "Ranged", "level": 65}
-  ],
-  "note": "Broad bolts require 65 Ranged to equip/use due to being considered an enchanted bolt type despite not having an enchantment. If unstrung then 65 fletching is required for crafting."
+    {"type": "skill", "skill": "Ranged", "level": 61},
+    {"type": "skill", "skill": "Slayer", "level": 55}
+  ]
 }
