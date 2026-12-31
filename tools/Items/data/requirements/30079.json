@@ -1,0 +1,7 @@
+{
+  "id"          : 30079,
+  "name"        : "Hueycoatl hide chaps",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 70}
+  ]
+}

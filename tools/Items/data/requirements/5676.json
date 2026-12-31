@@ -1,0 +1,7 @@
+{
+  "id"          : 5676,
+  "name"        : "Adamant dagger#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 30}
+  ]
+}

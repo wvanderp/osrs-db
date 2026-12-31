@@ -1,0 +1,8 @@
+{
+  "id"          : 10584,
+  "name"        : "Keris#Poison++",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 50                    },
+    {"type": "quest",                                 "quest": "CONTACT"}
+  ]
+}

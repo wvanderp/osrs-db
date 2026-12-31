@@ -1,0 +1,8 @@
+{
+  "id"          : 20515,
+  "name"        : "Penance skirt#Broken",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",  "level": 60},
+    {"type": "skill", "skill": "Defence", "level": 40}
+  ]
+}

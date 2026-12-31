@@ -1,0 +1,7 @@
+{
+  "id"          : 12924,
+  "name"        : "Toxic blowpipe#Empty",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 75}
+  ]
+}

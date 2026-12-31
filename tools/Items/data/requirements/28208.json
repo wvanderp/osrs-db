@@ -1,0 +1,7 @@
+{
+  "id"          : 28208,
+  "name"        : "Mithril felling axe",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 20}
+  ]
+}

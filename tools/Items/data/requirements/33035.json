@@ -1,0 +1,8 @@
+{
+  "id"          : 33035,
+  "name"        : "Toxic staff (Deadman)#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 75},
+    {"type": "skill", "skill": "Magic",  "level": 75}
+  ]
+}

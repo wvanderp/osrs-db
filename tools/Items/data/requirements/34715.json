@@ -1,0 +1,7 @@
+{
+  "id"          : 34715,
+  "name"        : "Obligator#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 85}
+  ]
+}

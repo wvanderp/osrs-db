@@ -1,0 +1,8 @@
+{
+  "id"          : 25392,
+  "name"        : "Swampbark gauntlets",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",   "level": 50},
+    {"type": "skill", "skill": "Defence", "level": 50}
+  ]
+}

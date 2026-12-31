@@ -1,0 +1,7 @@
+{
+  "id"          : 21936,
+  "name"        : "Pearl dragon bolts (e)",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 64}
+  ]
+}

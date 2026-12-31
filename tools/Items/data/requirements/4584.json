@@ -1,0 +1,7 @@
+{
+  "id"          : 4584,
+  "name"        : "Black spear#Karambwan poison",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 10}
+  ]
+}

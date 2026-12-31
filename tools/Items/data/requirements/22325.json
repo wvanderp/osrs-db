@@ -1,0 +1,8 @@
+{
+  "id"          : 22325,
+  "name"        : "Scythe of Vitur#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Attack",   "level": 80},
+    {"type": "skill", "skill": "Strength", "level": 90}
+  ]
+}

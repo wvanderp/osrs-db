@@ -1,0 +1,7 @@
+{
+  "id"          : 28872,
+  "name"        : "Sunlight antler bolts",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 66}
+  ]
+}

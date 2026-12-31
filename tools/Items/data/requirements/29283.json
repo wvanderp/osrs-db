@@ -1,0 +1,7 @@
+{
+  "id"          : 29283,
+  "name"        : "Mixed hide legs",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 60}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 25171,
+  "name"        : "Decorative boots (gold)#Normal",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 30}
+  ]
+}

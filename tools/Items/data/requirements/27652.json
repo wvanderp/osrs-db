@@ -1,0 +1,7 @@
+{
+  "id"          : 27652,
+  "name"        : "Webweaver bow#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 70}
+  ]
+}

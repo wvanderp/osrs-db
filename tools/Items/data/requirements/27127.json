@@ -1,0 +1,8 @@
+{
+  "id"          : 27127,
+  "name"        : "Dagon'hai robe bottom (or)",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",   "level": 70},
+    {"type": "skill", "skill": "Defence", "level": 40}
+  ]
+}

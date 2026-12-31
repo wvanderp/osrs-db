@@ -1,0 +1,7 @@
+{
+  "id"          : 23261,
+  "name"        : "Gilded d'hide vambraces",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 40}
+  ]
+}

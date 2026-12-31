@@ -1,0 +1,7 @@
+{
+  "id"          : 2537,
+  "name"        : "Mithril fire arrow#Lit",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 20}
+  ]
+}

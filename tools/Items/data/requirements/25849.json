@@ -1,0 +1,7 @@
+{
+  "id"          : 25849,
+  "name"        : "Amethyst dart#Unpoisoned",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 50}
+  ]
+}

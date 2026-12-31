@@ -1,0 +1,7 @@
+{
+  "id"          : 21328,
+  "name"        : "Amethyst fire arrow#Unlit",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 50}
+  ]
+}

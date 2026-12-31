@@ -1,0 +1,8 @@
+{
+  "id"          : 29286,
+  "name"        : "Mixed hide boots",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",  "level": 60},
+    {"type": "skill", "skill": "Defence", "level": 50}
+  ]
+}

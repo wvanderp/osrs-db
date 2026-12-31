@@ -1,0 +1,8 @@
+{
+  "id"          : 11400,
+  "name"        : "Mithril hasta#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 20                                                           },
+    {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+  ]
+}

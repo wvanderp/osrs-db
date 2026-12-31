@@ -1,0 +1,7 @@
+{
+  "id"          : 20756,
+  "name"        : "Hill giant club",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40}
+  ]
+}

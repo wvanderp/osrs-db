@@ -1,0 +1,7 @@
+{
+  "id"          : 28217,
+  "name"        : "Dragon felling axe",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60}
+  ]
+}

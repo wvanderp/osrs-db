@@ -1,0 +1,7 @@
+{
+  "id"          : 27610,
+  "name"        : "Venator bow#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 80}
+  ]
+}

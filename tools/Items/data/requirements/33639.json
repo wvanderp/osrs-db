@@ -1,0 +1,7 @@
+{
+  "id"          : 33639,
+  "name"        : "Necklace of rupture",
+  "requirements": [
+    {"type": "skill", "skill": "Hitpoints", "level": 90}
+  ]
+}

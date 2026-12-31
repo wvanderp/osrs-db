@@ -1,0 +1,7 @@
+{
+  "id"          : 5698,
+  "name"        : "Dragon dagger#Poison++",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 31115,
+  "name"        : "Eye of Ayak#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 83}
+  ]
+}

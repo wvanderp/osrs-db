@@ -1,0 +1,7 @@
+{
+  "id"          : 24695,
+  "name"        : "Enchanted ruby sickle (b)",
+  "requirements": [
+    {"type": "quest", "quest": "SINS_OF_THE_FATHER"}
+  ]
+}

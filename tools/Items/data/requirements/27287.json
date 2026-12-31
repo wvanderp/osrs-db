@@ -1,0 +1,7 @@
+{
+  "id"          : 27287,
+  "name"        : "Keris partisan of corruption",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 80}
+  ]
+}

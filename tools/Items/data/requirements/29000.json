@@ -1,0 +1,9 @@
+{
+  "id"          : 29000,
+  "name"        : "Eclipse atlatl",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",   "level": 75},
+    {"type": "skill", "skill": "Strength", "level": 50},
+    {"type": "skill", "skill": "Attack",   "level": 50}
+  ]
+}

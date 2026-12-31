@@ -1,0 +1,7 @@
+{
+  "id"          : 31581,
+  "name"        : "Ironwood blowpipe#Empty",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 55}
+  ]
+}

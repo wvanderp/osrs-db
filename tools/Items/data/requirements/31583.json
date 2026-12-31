@@ -1,0 +1,7 @@
+{
+  "id"          : 31583,
+  "name"        : "Rosewood blowpipe#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 65}
+  ]
+}

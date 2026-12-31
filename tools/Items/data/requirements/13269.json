@@ -1,0 +1,7 @@
+{
+  "id"          : 13269,
+  "name"        : "Abyssal dagger#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 70}
+  ]
+}

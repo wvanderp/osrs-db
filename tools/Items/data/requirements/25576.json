@@ -1,0 +1,7 @@
+{
+  "id"          : 25576,
+  "name"        : "Tome of Water#Empty",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 50}
+  ]
+}

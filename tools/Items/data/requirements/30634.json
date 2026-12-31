@@ -1,0 +1,7 @@
+{
+  "id"          : 30634,
+  "name"        : "Twinflame staff",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 60}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 10450,
+  "name"        : "Zamorak cloak",
+  "requirements": [
+    {"type": "skill", "skill": "Prayer", "level": 40}
+  ]
+}

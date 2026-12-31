@@ -1,0 +1,7 @@
+{
+  "id"          : 29566,
+  "name"        : "Dark squall hood",
+  "requirements": [
+    {"type": "quest", "quest": "WHILE_GUTHIX_SLEEPS"}
+  ]
+}

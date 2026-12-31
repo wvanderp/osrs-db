@@ -1,0 +1,7 @@
+{
+  "id"          : 9297,
+  "name"        : "Adamant bolts#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 46}
+  ]
+}

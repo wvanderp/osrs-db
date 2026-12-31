@@ -1,0 +1,7 @@
+{
+  "id"          : 21924,
+  "name"        : "Dragon bolts#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 64}
+  ]
+}

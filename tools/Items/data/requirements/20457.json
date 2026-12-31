@@ -1,0 +1,8 @@
+{
+  "id"          : 20457,
+  "name"        : "Mithril defender#Broken",
+  "requirements": [
+    {"type": "skill", "skill": "Attack",  "level": 20},
+    {"type": "skill", "skill": "Defence", "level": 20}
+  ]
+}

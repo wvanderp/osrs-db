@@ -1,0 +1,9 @@
+{
+  "id"          : 19481,
+  "name"        : "Heavy ballista",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",  "level": 75                              },
+    {"type": "skill", "skill": "Defence", "level": 33                              },
+    {"type": "quest",                                  "quest": "MONKEY_MADNESS_II"}
+  ]
+}

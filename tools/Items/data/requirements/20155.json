@@ -1,0 +1,7 @@
+{
+  "id"          : 20155,
+  "name"        : "Gilded 2h sword",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40}
+  ]
+}

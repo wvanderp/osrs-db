@@ -1,0 +1,7 @@
+{
+  "id"          : 20997,
+  "name"        : "Twisted bow",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 85}
+  ]
+}

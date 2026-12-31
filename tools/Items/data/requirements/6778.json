@@ -1,0 +1,7 @@
+{
+  "id"          : 6778,
+  "name"        : "Rat pole#Five rats",
+  "requirements": [
+    {"type": "quest", "quest": "RATCATCHERS"}
+  ]
+}

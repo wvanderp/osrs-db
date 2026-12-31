@@ -1,0 +1,8 @@
+{
+  "id"          : 28223,
+  "name"        : "Crystal felling axe#Inactive",
+  "requirements": [
+    {"type": "skill", "skill": "Attack",  "level": 70},
+    {"type": "skill", "skill": "Agility", "level": 50}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 34027,
+  "name"        : "Hallowfell",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 75}
+  ]
+}

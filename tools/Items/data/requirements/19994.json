@@ -1,0 +1,7 @@
+{
+  "id"          : 19994,
+  "name"        : "Ranger gloves",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 40}
+  ]
+}

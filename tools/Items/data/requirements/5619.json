@@ -1,0 +1,7 @@
+{
+  "id"          : 5619,
+  "name"        : "Mithril arrow#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 20}
+  ]
+}

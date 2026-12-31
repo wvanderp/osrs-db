@@ -1,0 +1,7 @@
+{
+  "id"          : 22435,
+  "name"        : "Enchanted emerald sickle (b)",
+  "requirements": [
+    {"type": "quest", "quest": "A_TASTE_OF_HOPE"}
+  ]
+}

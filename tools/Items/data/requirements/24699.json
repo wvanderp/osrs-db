@@ -1,0 +1,7 @@
+{
+  "id"          : 24699,
+  "name"        : "Blisterwood flail",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 50}
+  ]
+}

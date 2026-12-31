@@ -1,0 +1,7 @@
+{
+  "id"          : 34696,
+  "name"        : "Diamond ascension bolts (e)",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 80}
+  ]
+}

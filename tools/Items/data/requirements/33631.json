@@ -1,0 +1,8 @@
+{
+  "id"          : 33631,
+  "name"        : "Crimson kisten",
+  "requirements": [
+    {"type": "skill", "skill": "Attack",   "level": 60},
+    {"type": "skill", "skill": "Strength", "level": 85}
+  ]
+}

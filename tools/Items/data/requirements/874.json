@@ -1,0 +1,7 @@
+{
+  "id"          : 874,
+  "name"        : "Black knife#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 10}
+  ]
+}

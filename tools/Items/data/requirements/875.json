@@ -1,0 +1,7 @@
+{
+  "id"          : 875,
+  "name"        : "Adamant knife#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 30}
+  ]
+}

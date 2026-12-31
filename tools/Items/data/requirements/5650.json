@@ -1,0 +1,7 @@
+{
+  "id"          : 5650,
+  "name"        : "Steel javelin#Poison++",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 65}
+  ]
+}

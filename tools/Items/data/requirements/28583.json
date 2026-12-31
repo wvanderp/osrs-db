@@ -1,0 +1,7 @@
+{
+  "id"          : 28583,
+  "name"        : "Warped sceptre#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 62}
+  ]
+}

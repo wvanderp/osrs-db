@@ -1,0 +1,9 @@
+{
+  "id"          : 28266,
+  "name"        : "Shadow ancient sceptre#Normal",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",    "level": 75},
+    {"type": "skill", "skill": "Strength", "level": 60},
+    {"type": "skill", "skill": "Attack",   "level": 50}
+  ]
+}

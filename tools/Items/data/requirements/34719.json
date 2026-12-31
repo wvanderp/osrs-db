@@ -1,0 +1,7 @@
+{
+  "id"          : 34719,
+  "name"        : "Rondache",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 80}
+  ]
+}

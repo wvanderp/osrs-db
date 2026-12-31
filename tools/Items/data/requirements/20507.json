@@ -1,0 +1,7 @@
+{
+  "id"          : 20507,
+  "name"        : "Fighter hat#Broken",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 45}
+  ]
+}

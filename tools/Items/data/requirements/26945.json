@@ -1,0 +1,8 @@
+{
+  "id"          : 26945,
+  "name"        : "Pharaoh's sceptre#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 30},
+    {"type": "skill", "skill": "Magic",  "level": 30}
+  ]
+}

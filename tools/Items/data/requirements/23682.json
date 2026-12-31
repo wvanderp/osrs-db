@@ -1,0 +1,9 @@
+{
+  "id"          : 23682,
+  "name"        : "Crystal pickaxe#Inactive",
+  "requirements": [
+    {"type": "skill", "skill": "Attack",  "level": 70                              },
+    {"type": "skill", "skill": "Agility", "level": 50                              },
+    {"type": "quest",                                  "quest": "SONG_OF_THE_ELVES"}
+  ]
+}

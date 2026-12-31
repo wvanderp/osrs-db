@@ -1,0 +1,7 @@
+{
+  "id"          : 22290,
+  "name"        : "Trident of the Seas (e)#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 75}
+  ]
+}

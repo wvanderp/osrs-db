@@ -1,0 +1,7 @@
+{
+  "id"          : 27676,
+  "name"        : "Accursed sceptre (a)#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 70}
+  ]
+}

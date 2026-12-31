@@ -1,0 +1,7 @@
+{
+  "id"          : 34428,
+  "name"        : "Elemental amulet",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 59}
+  ]
+}

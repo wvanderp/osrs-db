@@ -1,0 +1,7 @@
+{
+  "id"          : 29577,
+  "name"        : "Burning claws",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60}
+  ]
+}

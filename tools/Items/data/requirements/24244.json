@@ -1,0 +1,7 @@
+{
+  "id"          : 24244,
+  "name"        : "Imbued Zamorak cape#Broken",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 75}
+  ]
+}

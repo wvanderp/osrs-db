@@ -1,0 +1,7 @@
+{
+  "id"          : 30066,
+  "name"        : "Tome of Earth#Empty",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 50}
+  ]
+}

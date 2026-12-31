@@ -1,0 +1,7 @@
+{
+  "id"          : 22114,
+  "name"        : "Mythical cape",
+  "requirements": [
+    {"type": "quest", "quest": "DRAGON_SLAYER_II"}
+  ]
+}

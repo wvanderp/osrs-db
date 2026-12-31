@@ -1,0 +1,7 @@
+{
+  "id"          : 10446,
+  "name"        : "Saradomin cloak",
+  "requirements": [
+    {"type": "skill", "skill": "Prayer", "level": 40}
+  ]
+}

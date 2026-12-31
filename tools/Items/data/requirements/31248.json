@@ -1,0 +1,7 @@
+{
+  "id"          : 31248,
+  "name"        : "Belle's folly",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 65}
+  ]
+}

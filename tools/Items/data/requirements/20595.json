@@ -1,0 +1,7 @@
+{
+  "id"          : 20595,
+  "name"        : "Elder chaos hood",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 40}
+  ]
+}

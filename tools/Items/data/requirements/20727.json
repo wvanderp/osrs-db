@@ -1,0 +1,8 @@
+{
+  "id"          : 20727,
+  "name"        : "Leaf-bladed battleaxe",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 65},
+    {"type": "skill", "skill": "Slayer", "level": 55}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 5672,
+  "name"        : "Steel dagger#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 5}
+  ]
+}

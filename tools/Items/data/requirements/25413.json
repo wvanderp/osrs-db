@@ -1,0 +1,8 @@
+{
+  "id"          : 25413,
+  "name"        : "Bloodbark helm",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",   "level": 60},
+    {"type": "skill", "skill": "Defence", "level": 60}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 28211,
+  "name"        : "Adamant felling axe",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 30}
+  ]
+}

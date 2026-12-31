@@ -1,0 +1,7 @@
+{
+  "id"          : 30756,
+  "name"        : "Oathplate legs",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 78}
+  ]
+}

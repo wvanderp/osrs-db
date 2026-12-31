@@ -1,0 +1,7 @@
+{
+  "id"          : 33571,
+  "name"        : "Seeking mithril arrow",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 20}
+  ]
+}

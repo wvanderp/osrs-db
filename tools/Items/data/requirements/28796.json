@@ -1,0 +1,7 @@
+{
+  "id"          : 28796,
+  "name"        : "Bone staff",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 50}
+  ]
+}

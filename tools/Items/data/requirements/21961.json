@@ -1,0 +1,7 @@
+{
+  "id"          : 21961,
+  "name"        : "Topaz dragon bolts",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 64}
+  ]
+}

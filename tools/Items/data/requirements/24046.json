@@ -1,0 +1,7 @@
+{
+  "id"          : 24046,
+  "name"        : "Dragonstone gauntlets",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 40}
+  ]
+}

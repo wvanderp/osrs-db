@@ -1,0 +1,7 @@
+{
+  "id"          : 12809,
+  "name"        : "Saradomin's blessed sword#Partially charged",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 75}
+  ]
+}

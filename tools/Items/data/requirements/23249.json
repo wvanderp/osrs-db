@@ -1,0 +1,7 @@
+{
+  "id"          : 23249,
+  "name"        : "Rangers' tights",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 40}
+  ]
+}

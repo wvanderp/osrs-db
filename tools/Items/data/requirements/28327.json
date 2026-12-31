@@ -1,0 +1,7 @@
+{
+  "id"          : 28327,
+  "name"        : "Ring of shadows#Charged",
+  "requirements": [
+    {"type": "quest", "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE"}
+  ]
+}

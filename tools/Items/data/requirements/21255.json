@@ -1,0 +1,8 @@
+{
+  "id"          : 21255,
+  "name"        : "Slayer's staff (e)",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",  "level": 75},
+    {"type": "skill", "skill": "Slayer", "level": 55}
+  ]
+}

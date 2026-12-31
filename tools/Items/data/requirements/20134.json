@@ -1,0 +1,8 @@
+{
+  "id"          : 20134,
+  "name"        : "Gloves of darkness",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",   "level": 40},
+    {"type": "skill", "skill": "Defence", "level": 20}
+  ]
+}

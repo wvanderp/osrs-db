@@ -1,0 +1,7 @@
+{
+  "id"          : 34635,
+  "name"        : "Imbued ancient cape#Broken",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 75}
+  ]
+}

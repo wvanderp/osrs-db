@@ -1,0 +1,7 @@
+{
+  "id"          : 13143,
+  "name"        : "Western banner 3",
+  "requirements": [
+    {"type": "diary", "diary": "WESTERN_PROVINCES_HARD"}
+  ]
+}

@@ -336,6 +336,36 @@
       {"type": "skill", "skill": "Ranged", "level": 40}
     ]
   },
+  {"id": 812, "name": "Bronze dart#Poison", "requirements": []},
+  {"id": 813, "name": "Iron dart#Poison", "requirements": []},
+  {
+    "id"          : 814,
+    "name"        : "Steel dart#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
+  {
+    "id"          : 815,
+    "name"        : "Mithril dart#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
+  {
+    "id"          : 816,
+    "name"        : "Adamant dart#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
+  {
+    "id"          : 817,
+    "name"        : "Rune dart#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
   {
     "id"          : 825,
     "name"        : "Bronze javelin#Unpoisoned",
@@ -374,6 +404,48 @@
   {
     "id"          : 830,
     "name"        : "Rune javelin#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 831,
+    "name"        : "Bronze javelin#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 832,
+    "name"        : "Iron javelin#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 833,
+    "name"        : "Steel javelin#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 834,
+    "name"        : "Mithril javelin#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 835,
+    "name"        : "Adamant javelin#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 836,
+    "name"        : "Rune javelin#Poison",
     "requirements": [
       {"type": "skill", "skill": "Ranged", "level": 65}
     ]
@@ -511,6 +583,43 @@
       {"type": "skill", "skill": "Ranged", "level": 10}
     ]
   },
+  {"id": 870, "name": "Bronze knife#Poison", "requirements": []},
+  {"id": 871, "name": "Iron knife#Poison", "requirements": []},
+  {
+    "id"          : 872,
+    "name"        : "Steel knife#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
+  {
+    "id"          : 873,
+    "name"        : "Mithril knife#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
+  {
+    "id"          : 874,
+    "name"        : "Black knife#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 10}
+    ]
+  },
+  {
+    "id"          : 875,
+    "name"        : "Adamant knife#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
+  {
+    "id"          : 876,
+    "name"        : "Rune knife#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
   {
     "id"          : 877,
     "name"        : "Bronze bolts#Unpoisoned",
@@ -518,16 +627,26 @@
       {"type": "skill", "skill": "Ranged", "level": 1}
     ]
   },
+  {"id": 878, "name": "Bronze bolts#Poison", "requirements": []},
   {"id": 879, "name": "Opal bolts", "requirements": []},
   {"id": 880, "name": "Pearl Bolts", "requirements": []},
   {"id": 881, "name": "Barbed bolts", "requirements": []},
   {"id": 882, "name": "Bronze arrow", "requirements": []},
+  {"id": 883, "name": "Bronze arrow#Poison", "requirements": []},
   {"id": 884, "name": "Item: Iron arrow#(unp)", "requirements": []},
+  {"id": 885, "name": "Iron arrow#Poison", "requirements": []},
   {
     "id"          : 886,
     "name"        : "Steel arrow",
     "requirements": [
       {"type": "equipment", "equipment": []}
+    ]
+  },
+  {
+    "id"          : 887,
+    "name"        : "Steel arrow#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
     ]
   },
   {
@@ -537,7 +656,21 @@
       {"type": "skill", "skill": "Ranged", "level": 20, "note": "needed for a willow shortbow"}
     ]
   },
+  {
+    "id"          : 889,
+    "name"        : "Mithril arrow#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
   {"id": 890, "name": "Adamant arrow", "requirements": []},
+  {
+    "id"          : 891,
+    "name"        : "Adamant arrow#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
   {
     "id"          : 892,
     "name"        : "Rune arrow",
@@ -545,6 +678,14 @@
       {"type": "skill", "skill": "Ranged", "level": 40}
     ]
   },
+  {
+    "id"          : 893,
+    "name"        : "Rune arrow#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {"id": 942, "name": "Bronze fire arrow#Lit", "requirements": []},
   {"id": 975, "name": "Machete", "requirements": []},
   {"id": 1005, "name": "White apron", "requirements": []},
   {"id": 1007, "name": "Red cape", "requirements": []},
@@ -1062,6 +1203,51 @@
       {"type": "skill", "skill": "Attack", "level": 10}
     ]
   },
+  {"id": 1219, "name": "Iron dagger#Poison", "requirements": []},
+  {"id": 1221, "name": "Bronze dagger#Poison", "requirements": []},
+  {
+    "id"          : 1223,
+    "name"        : "Steel dagger#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5}
+    ]
+  },
+  {
+    "id"          : 1225,
+    "name"        : "Mithril dagger#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20}
+    ]
+  },
+  {
+    "id"          : 1227,
+    "name"        : "Adamant dagger#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30}
+    ]
+  },
+  {
+    "id"          : 1229,
+    "name"        : "Rune dagger#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 1231,
+    "name"        : "Dragon dagger#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60                      },
+      {"type": "quest",                                 "quest": "LOST_CITY"}
+    ]
+  },
+  {
+    "id"          : 1233,
+    "name"        : "Black dagger#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10}
+    ]
+  },
   {"id": 1237, "name": "Bronze spear (unp)", "requirements": []},
   {"id": 1239, "name": "Iron spear", "requirements": []},
   {
@@ -1095,6 +1281,43 @@
   {
     "id"          : 1249,
     "name"        : "Dragon spear (unp)",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {"id": 1251, "name": "Bronze spear#Poison", "requirements": []},
+  {"id": 1253, "name": "Iron spear#Poison", "requirements": []},
+  {
+    "id"          : 1255,
+    "name"        : "Steel spear#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5}
+    ]
+  },
+  {
+    "id"          : 1257,
+    "name"        : "Mithril spear#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20}
+    ]
+  },
+  {
+    "id"          : 1259,
+    "name"        : "Adamant spear#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30}
+    ]
+  },
+  {
+    "id"          : 1261,
+    "name"        : "Rune spear#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 1263,
+    "name"        : "Dragon spear#Poison",
     "requirements": [
       {"type": "skill", "skill": "Attack", "level": 60}
     ]
@@ -1559,6 +1782,15 @@
     ]
   },
   {
+    "id"          : 1410,
+    "name"        : "Iban's staff#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",  "level": 50                             },
+      {"type": "skill", "skill": "Attack", "level": 50                             },
+      {"type": "quest",                                 "quest": "UNDERGROUND_PASS"}
+    ]
+  },
+  {
     "id"          : 1419,
     "name"        : "Scythe (Halloween event)",
     "requirements": [],
@@ -1671,6 +1903,7 @@
   {"id": 1698, "name": "Ruby amulet", "requirements": []},
   {"id": 1700, "name": "Diamond amulet", "requirements": []},
   {"id": 1702, "name": "Dragonstone amulet", "requirements": []},
+  {"id": 1704, "name": "Amulet of glory#Uncharged", "requirements": []},
   {"id": 1712, "name": "Amulet of glory", "requirements": [], "note": "No requirements to wear."},
   {"id": 1716, "name": "Unblessed symbol", "requirements": []},
   {"id": 1718, "name": "Holy symbol", "requirements": []},
@@ -1863,8 +2096,23 @@
     ]
   },
   {"id": 2532, "name": "Iron fire arrow#Unlit", "requirements": []},
+  {"id": 2533, "name": "Iron fire arrow#Lit", "requirements": []},
   {"id": 2534, "name": "Steel fire arrow (Unlit)", "requirements": []},
+  {
+    "id"          : 2535,
+    "name"        : "Steel fire arrow#Lit",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
   {"id": 2536, "name": "Mithril fire arrow#Unlit", "requirements": []},
+  {
+    "id"          : 2537,
+    "name"        : "Mithril fire arrow#Lit",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
   {
     "id"          : 2538,
     "name"        : "Adamant fire arrow",
@@ -1872,7 +2120,21 @@
       {"type": "skill", "skill": "Ranged", "level": 50}
     ]
   },
+  {
+    "id"          : 2539,
+    "name"        : "Adamant fire arrow#Lit",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
   {"id": 2540, "name": "Rune fire arrow#Unlit", "requirements": []},
+  {
+    "id"          : 2541,
+    "name"        : "Rune fire arrow#Lit",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
   {"id": 2550, "name": "Ring of recoil", "requirements": []},
   {
     "id"          : 2552,
@@ -2431,6 +2693,13 @@
     ]
   },
   {
+    "id"          : 3094,
+    "name"        : "Black dart#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 10}
+    ]
+  },
+  {
     "id"          : 3095,
     "name"        : "Bronze claws",
     "requirements": [
@@ -2499,6 +2768,43 @@
     "requirements": [
       {"type": "skill", "skill": "Defence",  "level": 50},
       {"type": "skill", "skill": "Strength", "level": 50}
+    ]
+  },
+  {"id": 3170, "name": "Bronze spear#Karambwan poison", "requirements": []},
+  {"id": 3171, "name": "Iron spear#Karambwan poison", "requirements": []},
+  {
+    "id"          : 3172,
+    "name"        : "Steel spear#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5}
+    ]
+  },
+  {
+    "id"          : 3173,
+    "name"        : "Mithril spear#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20}
+    ]
+  },
+  {
+    "id"          : 3174,
+    "name"        : "Adamant spear#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30}
+    ]
+  },
+  {
+    "id"          : 3175,
+    "name"        : "Rune spear#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 3176,
+    "name"        : "Dragon spear#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
     ]
   },
   {
@@ -3216,6 +3522,13 @@
     ]
   },
   {
+    "id"          : 4160,
+    "name"        : "Broad arrows",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
     "id"          : 4164,
     "name"        : "Facemask",
     "requirements": [
@@ -3429,6 +3742,20 @@
   {
     "id"          : 4580,
     "name"        : "Black spear",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10}
+    ]
+  },
+  {
+    "id"          : 4582,
+    "name"        : "Black spear#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10}
+    ]
+  },
+  {
+    "id"          : 4584,
+    "name"        : "Black spear#Karambwan poison",
     "requirements": [
       {"type": "skill", "skill": "Attack", "level": 10}
     ]
@@ -4735,9 +5062,479 @@
       {"type": "quest", "quest": "RECRUITMENT_DRIVE"}
     ]
   },
+  {"id": 5616, "name": "Bronze arrow#Poison+", "requirements": []},
+  {"id": 5617, "name": "Iron arrow#Poison+", "requirements": []},
+  {
+    "id"          : 5618,
+    "name"        : "Steel arrow#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5619,
+    "name"        : "Mithril arrow#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5620,
+    "name"        : "Adamant arrow#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5621,
+    "name"        : "Rune arrow#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
   {"id": 5622, "name": "Bronze arrow(p++)", "requirements": []},
+  {"id": 5623, "name": "Iron arrow#Poison++", "requirements": []},
+  {
+    "id"          : 5624,
+    "name"        : "Steel arrow#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5625,
+    "name"        : "Mithril arrow#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5626,
+    "name"        : "Adamant arrow#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5627,
+    "name"        : "Rune arrow#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {"id": 5628, "name": "Bronze dart#Poison+", "requirements": []},
+  {"id": 5629, "name": "Iron dart#Poison+", "requirements": []},
+  {
+    "id"          : 5630,
+    "name"        : "Steel dart#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5631,
+    "name"        : "Black dart#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 10}
+    ]
+  },
+  {
+    "id"          : 5632,
+    "name"        : "Mithril dart#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5633,
+    "name"        : "Adamant dart#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5634,
+    "name"        : "Rune dart#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {"id": 5635, "name": "Bronze dart#Poison++", "requirements": []},
+  {"id": 5636, "name": "Iron dart#Poison++", "requirements": []},
+  {
+    "id"          : 5637,
+    "name"        : "Steel dart#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5638,
+    "name"        : "Black dart#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 10}
+    ]
+  },
+  {
+    "id"          : 5639,
+    "name"        : "Mithril dart#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5640,
+    "name"        : "Adamant dart#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5641,
+    "name"        : "Rune dart#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {
+    "id"          : 5642,
+    "name"        : "Bronze javelin#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5643,
+    "name"        : "Iron javelin#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5644,
+    "name"        : "Steel javelin#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5645,
+    "name"        : "Mithril javelin#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5646,
+    "name"        : "Adamant javelin#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5647,
+    "name"        : "Rune javelin#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5648,
+    "name"        : "Bronze javelin#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5649,
+    "name"        : "Iron javelin#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5650,
+    "name"        : "Steel javelin#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5651,
+    "name"        : "Mithril javelin#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5652,
+    "name"        : "Adamant javelin#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 5653,
+    "name"        : "Rune javelin#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {"id": 5654, "name": "Bronze knife#Poison+", "requirements": []},
+  {"id": 5655, "name": "Iron knife#Poison+", "requirements": []},
+  {
+    "id"          : 5656,
+    "name"        : "Steel knife#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5657,
+    "name"        : "Mithril knife#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5658,
+    "name"        : "Black knife#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 10}
+    ]
+  },
+  {
+    "id"          : 5659,
+    "name"        : "Adamant knife#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5660,
+    "name"        : "Rune knife#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {"id": 5661, "name": "Bronze knife#Poison++", "requirements": []},
+  {"id": 5662, "name": "Iron knife#Poison++", "requirements": []},
+  {
+    "id"          : 5663,
+    "name"        : "Steel knife#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5664,
+    "name"        : "Mithril knife#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5665,
+    "name"        : "Black knife#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 10}
+    ]
+  },
+  {
+    "id"          : 5666,
+    "name"        : "Adamant knife#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5667,
+    "name"        : "Rune knife#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {"id": 5668, "name": "Iron dagger#Poison+", "requirements": []},
+  {"id": 5670, "name": "Bronze dagger#Poison+", "requirements": []},
+  {
+    "id"          : 5672,
+    "name"        : "Steel dagger#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5674,
+    "name"        : "Mithril dagger#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5676,
+    "name"        : "Adamant dagger#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5678,
+    "name"        : "Rune dagger#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 5680,
+    "name"        : "Dragon dagger#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60                      },
+      {"type": "quest",                                 "quest": "LOST_CITY"}
+    ]
+  },
+  {
+    "id"          : 5682,
+    "name"        : "Black dagger#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10}
+    ]
+  },
+  {"id": 5686, "name": "Iron dagger#Poison++", "requirements": []},
+  {"id": 5688, "name": "Bronze dagger#Poison++", "requirements": []},
+  {
+    "id"          : 5690,
+    "name"        : "Steel dagger#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5692,
+    "name"        : "Mithril dagger#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5694,
+    "name"        : "Adamant dagger#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5696,
+    "name"        : "Rune dagger#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 5698,
+    "name"        : "Dragon dagger#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
+    "id"          : 5700,
+    "name"        : "Black dagger#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10}
+    ]
+  },
+  {"id": 5704, "name": "Bronze spear#Poison+", "requirements": []},
+  {"id": 5706, "name": "Iron spear#Poison+", "requirements": []},
+  {
+    "id"          : 5708,
+    "name"        : "Steel spear#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5710,
+    "name"        : "Mithril spear#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5712,
+    "name"        : "Adamant spear#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5714,
+    "name"        : "Rune spear#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 5716,
+    "name"        : "Dragon spear#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {"id": 5718, "name": "Bronze spear#Poison++", "requirements": []},
+  {"id": 5720, "name": "Iron spear#Poison++", "requirements": []},
+  {
+    "id"          : 5722,
+    "name"        : "Steel spear#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5}
+    ]
+  },
+  {
+    "id"          : 5724,
+    "name"        : "Mithril spear#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20}
+    ]
+  },
+  {
+    "id"          : 5726,
+    "name"        : "Adamant spear#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30}
+    ]
+  },
+  {
+    "id"          : 5728,
+    "name"        : "Rune spear#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 5730,
+    "name"        : "Dragon spear#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
+    "id"          : 5734,
+    "name"        : "Black spear#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10}
+    ]
+  },
+  {
+    "id"          : 5736,
+    "name"        : "Black spear#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10}
+    ]
+  },
   {"id": 6040, "name": "Amulet of nature", "requirements": []},
   {"id": 6041, "name": "Pre-nature amulet", "requirements": []},
+  {"id": 6061, "name": "Bronze bolts#Poison+", "requirements": []},
+  {"id": 6062, "name": "Bronze bolts#Poison++", "requirements": []},
   {
     "id"          : 6065,
     "name"        : "Mourner top",
@@ -5482,6 +6279,30 @@
     ]
   },
   {
+    "id"          : 6593,
+    "name"        : "White dagger#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10                   },
+      {"type": "quest",                                 "quest": "WANTED"}
+    ]
+  },
+  {
+    "id"          : 6595,
+    "name"        : "White dagger#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10                   },
+      {"type": "quest",                                 "quest": "WANTED"}
+    ]
+  },
+  {
+    "id"          : 6597,
+    "name"        : "White dagger#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10                   },
+      {"type": "quest",                                 "quest": "WANTED"}
+    ]
+  },
+  {
     "id"          : 6599,
     "name"        : "White halberd",
     "requirements": [
@@ -5702,6 +6523,13 @@
   {
     "id"          : 6773,
     "name"        : "Rat pole",
+    "requirements": [
+      {"type": "quest", "quest": "RATCATCHERS"}
+    ]
+  },
+  {
+    "id"          : 6778,
+    "name"        : "Rat pole#Five rats",
     "requirements": [
       {"type": "quest", "quest": "RATCATCHERS"}
     ]
@@ -7307,6 +8135,9 @@
     ]
   },
   {"id": 8872, "name": "Bone dagger", "requirements": []},
+  {"id": 8874, "name": "Bone dagger#Poison", "requirements": []},
+  {"id": 8876, "name": "Bone dagger#Poison+", "requirements": []},
+  {"id": 8878, "name": "Bone dagger#Poison++", "requirements": []},
   {
     "id"          : 8880,
     "name"        : "Dorgeshuun crossbow",
@@ -8025,6 +8856,153 @@
     "requirements": [
       { "type": "skill",     "skill": "Ranged", "level": 61                                                  },
       { "type": "equipment",                                 "equipment": [9185, 21902, 21012, 11785, 26374] }
+    ]
+  },
+  {
+    "id"          : 9286,
+    "name"        : "Blurite bolts#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 16}
+    ]
+  },
+  {
+    "id"          : 9287,
+    "name"        : "Iron bolts#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 26}
+    ]
+  },
+  {
+    "id"          : 9288,
+    "name"        : "Steel bolts#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 31}
+    ]
+  },
+  {
+    "id"          : 9289,
+    "name"        : "Mithril bolts#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 36}
+    ]
+  },
+  {
+    "id"          : 9290,
+    "name"        : "Adamant bolts#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 46}
+    ]
+  },
+  {
+    "id"          : 9291,
+    "name"        : "Runite bolts#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 61}
+    ]
+  },
+  {
+    "id"          : 9292,
+    "name"        : "Silver bolts#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 26}
+    ]
+  },
+  {
+    "id"          : 9293,
+    "name"        : "Blurite bolts#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 16}
+    ]
+  },
+  {
+    "id"          : 9294,
+    "name"        : "Iron bolts#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 26}
+    ]
+  },
+  {
+    "id"          : 9295,
+    "name"        : "Steel bolts#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 31}
+    ]
+  },
+  {
+    "id"          : 9296,
+    "name"        : "Mithril bolts#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 36}
+    ]
+  },
+  {
+    "id"          : 9297,
+    "name"        : "Adamant bolts#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 46}
+    ]
+  },
+  {
+    "id"          : 9298,
+    "name"        : "Runite bolts#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 61}
+    ]
+  },
+  {
+    "id"          : 9299,
+    "name"        : "Silver bolts#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 26}
+    ]
+  },
+  {
+    "id"          : 9300,
+    "name"        : "Blurite bolts#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 16}
+    ]
+  },
+  {
+    "id"          : 9301,
+    "name"        : "Iron bolts#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 26}
+    ]
+  },
+  {
+    "id"          : 9302,
+    "name"        : "Steel bolts#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 31}
+    ]
+  },
+  {
+    "id"          : 9303,
+    "name"        : "Mithril bolts#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 36}
+    ]
+  },
+  {
+    "id"          : 9304,
+    "name"        : "Adamant bolts#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 46}
+    ]
+  },
+  {
+    "id"          : 9305,
+    "name"        : "Runite bolts#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 61}
+    ]
+  },
+  {
+    "id"          : 9306,
+    "name"        : "Silver bolts#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 26}
     ]
   },
   {
@@ -9162,6 +10140,20 @@
     "note"        : "While wearing the glove, players cannot wear any other gloves, bracelets, weapons or shields."
   },
   {
+    "id"          : 10033,
+    "name"        : "Chinchompa",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 45}
+    ]
+  },
+  {
+    "id"          : 10034,
+    "name"        : "Red chinchompa",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 55}
+    ]
+  },
+  {
     "id"          : 10035,
     "name"        : "Kyatt legs",
     "requirements": [
@@ -9729,8 +10721,22 @@
     ]
   },
   {
+    "id"          : 10446,
+    "name"        : "Saradomin cloak",
+    "requirements": [
+      {"type": "skill", "skill": "Prayer", "level": 40}
+    ]
+  },
+  {
     "id"          : 10448,
     "name"        : "Guthix cloak",
+    "requirements": [
+      {"type": "skill", "skill": "Prayer", "level": 40}
+    ]
+  },
+  {
+    "id"          : 10450,
+    "name"        : "Zamorak cloak",
     "requirements": [
       {"type": "skill", "skill": "Prayer", "level": 40}
     ]
@@ -9931,6 +10937,30 @@
     ]
   },
   {
+    "id"          : 10582,
+    "name"        : "Keris#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 50                    },
+      {"type": "quest",                                 "quest": "CONTACT"}
+    ]
+  },
+  {
+    "id"          : 10583,
+    "name"        : "Keris#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 50                    },
+      {"type": "quest",                                 "quest": "CONTACT"}
+    ]
+  },
+  {
+    "id"          : 10584,
+    "name"        : "Keris#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 50                    },
+      {"type": "quest",                                 "quest": "CONTACT"}
+    ]
+  },
+  {
     "id"          : 10588,
     "name"        : "Salve amulet (e)",
     "requirements": [
@@ -10110,6 +11140,15 @@
     ]
   },
   {
+    "id"          : 10888,
+    "name"        : "Barrelchest anchor#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 60                                    },
+      {"type": "skill", "skill": "Strength", "level": 40                                    },
+      {"type": "quest",                                   "quest": "THE_GREAT_BRAIN_ROBBERY"}
+    ]
+  },
+  {
     "id"          : 10933,
     "name"        : "Lumberjack boots",
     "requirements": [
@@ -10231,6 +11270,7 @@
   {"id": 11113, "name": "Skills necklace", "requirements": []},
   {"id": 11115, "name": "Dragonstone bracelet", "requirements": []},
   {"id": 11118, "name": "Combat bracelet(4)", "requirements": []},
+  {"id": 11126, "name": "Combat bracelet#Uncharged", "requirements": []},
   {"id": 11128, "name": "Berserker necklace", "requirements": []},
   {"id": 11130, "name": "Onyx bracelet", "requirements": []},
   {"id": 11133, "name": "Regen bracelet", "requirements": []},
@@ -10293,8 +11333,57 @@
     ]
   },
   {
+    "id"          : 11222,
+    "name"        : "Dragon fire arrow#Lit",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 11227,
+    "name"        : "Dragon arrow#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 11228,
+    "name"        : "Dragon arrow#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 11229,
+    "name"        : "Dragon arrow#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
     "id"          : 11230,
     "name"        : "Dragon dart",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 11231,
+    "name"        : "Dragon dart#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 11233,
+    "name"        : "Dragon dart#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 11234,
+    "name"        : "Dragon dart#Poison++",
     "requirements": [
       {"type": "skill", "skill": "Ranged", "level": 60}
     ]
@@ -10408,6 +11497,238 @@
     ]
   },
   {
+    "id"          : 11379,
+    "name"        : "Bronze hasta#Poison",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Required to wield; must complete up through the Smithing section"
+      }
+    ]
+  },
+  {
+    "id"          : 11381,
+    "name"        : "Bronze hasta#Karambwan poison",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Required to wield; must complete up through the Smithing section"
+      }
+    ]
+  },
+  {
+    "id"          : 11382,
+    "name"        : "Bronze hasta#Poison+",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Required to wield; must complete up through the Smithing section"
+      }
+    ]
+  },
+  {
+    "id"          : 11384,
+    "name"        : "Bronze hasta#Poison++",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Required to wield; must complete up through the Smithing section"
+      }
+    ]
+  },
+  {
+    "id"          : 11386,
+    "name"        : "Iron hasta#Poison",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Must complete the Smithing section of the miniquest to wield"
+      }
+    ]
+  },
+  {
+    "id"          : 11388,
+    "name"        : "Iron hasta#Karambwan poison",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Must complete the Smithing section of the miniquest to wield"
+      }
+    ]
+  },
+  {
+    "id"          : 11389,
+    "name"        : "Iron hasta#Poison+",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Must complete the Smithing section of the miniquest to wield"
+      }
+    ]
+  },
+  {
+    "id"          : 11391,
+    "name"        : "Iron hasta#Poison++",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Must complete the Smithing section of the miniquest to wield"
+      }
+    ]
+  },
+  {
+    "id"          : 11393,
+    "name"        : "Steel hasta#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5                                                           },
+      {"type": "quest",                                "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11395,
+    "name"        : "Steel hasta#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5                                                           },
+      {"type": "quest",                                "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11396,
+    "name"        : "Steel hasta#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5                                                           },
+      {"type": "quest",                                "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11398,
+    "name"        : "Steel hasta#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 5                                                           },
+      {"type": "quest",                                "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11400,
+    "name"        : "Mithril hasta#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11402,
+    "name"        : "Mithril hasta#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11403,
+    "name"        : "Mithril hasta#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11405,
+    "name"        : "Mithril hasta#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11407,
+    "name"        : "Adamant hasta#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Specifically the Smithing portion of Barbarian Training."
+      }
+    ]
+  },
+  {
+    "id"          : 11409,
+    "name"        : "Adamant hasta#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Specifically the Smithing portion of Barbarian Training."
+      }
+    ]
+  },
+  {
+    "id"          : 11410,
+    "name"        : "Adamant hasta#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Specifically the Smithing portion of Barbarian Training."
+      }
+    ]
+  },
+  {
+    "id"          : 11412,
+    "name"        : "Adamant hasta#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Specifically the Smithing portion of Barbarian Training."
+      }
+    ]
+  },
+  {
+    "id"          : 11414,
+    "name"        : "Rune hasta#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11416,
+    "name"        : "Rune hasta#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11417,
+    "name"        : "Rune hasta#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 11419,
+    "name"        : "Rune hasta#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
     "id"          : 11663,
     "name"        : "Void mage helm",
     "requirements": [
@@ -10448,6 +11769,7 @@
   },
   {"id": 11666, "name": "Void seal(8)", "requirements": []},
   {"id": 11705, "name": "Beach boxing gloves", "requirements": []},
+  {"id": 11706, "name": "Beach boxing gloves#Pink", "requirements": []},
   {"id": 11707, "name": "Cursed goblin hammer", "requirements": []},
   {"id": 11708, "name": "Cursed goblin bow", "requirements": []},
   {"id": 11709, "name": "Cursed goblin staff", "requirements": []},
@@ -10827,8 +12149,22 @@
     ]
   },
   {
+    "id"          : 11905,
+    "name"        : "Trident of the Seas#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
     "id"          : 11907,
     "name"        : "Trident of the seas",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 11908,
+    "name"        : "Trident of the Seas#Uncharged",
     "requirements": [
       {"type": "skill", "skill": "Magic", "level": 75}
     ]
@@ -11801,9 +13137,32 @@
     ]
   },
   {"id": 12600, "name": "Druidic wreath", "requirements": []},
+  {"id": 12603, "name": "Tyrannical ring", "requirements": []},
+  {"id": 12605, "name": "Treasonous ring", "requirements": []},
   {
     "id"          : 12607,
     "name"        : "Damaged book (Bandos)",
+    "requirements": [
+      {"type": "quest", "quest": "HORROR_FROM_THE_DEEP"}
+    ]
+  },
+  {
+    "id"          : 12608,
+    "name"        : "Book of War",
+    "requirements": [
+      {"type": "quest", "quest": "HORROR_FROM_THE_DEEP"}
+    ]
+  },
+  {
+    "id"          : 12610,
+    "name"        : "Book of Law",
+    "requirements": [
+      {"type": "quest", "quest": "HORROR_FROM_THE_DEEP"}
+    ]
+  },
+  {
+    "id"          : 12612,
+    "name"        : "Book of Darkness",
     "requirements": [
       {"type": "quest", "quest": "HORROR_FROM_THE_DEEP"}
     ]
@@ -11815,7 +13174,25 @@
       {"type": "skill", "skill": "Defence", "level": 20}
     ]
   },
+  {
+    "id"          : 12658,
+    "name"        : "Iban's staff (u)",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",  "level": 50                             },
+      {"type": "skill", "skill": "Attack", "level": 50                             },
+      {"type": "quest",                                 "quest": "UNDERGROUND_PASS"}
+    ]
+  },
+  {"id": 12691, "name": "Tyrannical ring (i)#Nightmare Zone", "requirements": []},
+  {"id": 12692, "name": "Treasonous ring (i)#Nightmare Zone", "requirements": []},
   {"id": 12727, "name": "Goblin paint cannon", "requirements": []},
+  {
+    "id"          : 12788,
+    "name"        : "Magic shortbow (i)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
   {
     "id"          : 12796,
     "name"        : "Mystic steam staff (or)",
@@ -11825,14 +13202,61 @@
     ]
   },
   {
+    "id"          : 12808,
+    "name"        : "Saradomin's blessed sword#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75}
+    ]
+  },
+  {
+    "id"          : 12809,
+    "name"        : "Saradomin's blessed sword#Partially charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75}
+    ]
+  },
+  {
     "id"          : 12814,
     "name"        : "Ultimate ironman platebody",
     "requirements": [
       {"type": "ironman", "mode": "Ultimate Ironman"}
     ]
   },
+  {
+    "id"          : 12825,
+    "name"        : "Arcane spirit shield",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 75},
+      {"type": "skill", "skill": "Prayer",  "level": 70},
+      {"type": "skill", "skill": "Magic",   "level": 65}
+    ]
+  },
+  {"id": 12851, "name": "Amulet of the Damned#Full", "requirements": []},
+  {"id": 12853, "name": "Amulet of the Damned#Used", "requirements": []},
   {"id": 12893, "name": "Antisanta jacket", "requirements": []},
   {"id": 12896, "name": "Antisanta boots", "requirements": []},
+  {
+    "id"          : 12899,
+    "name"        : "Trident of the Swamp#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 78}
+    ]
+  },
+  {
+    "id"          : 12900,
+    "name"        : "Trident of the Swamp#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 78}
+    ]
+  },
+  {
+    "id"          : 12902,
+    "name"        : "Toxic Staff of the Dead#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75},
+      {"type": "skill", "skill": "Magic",  "level": 75}
+    ]
+  },
   {
     "id"          : 12904,
     "name"        : "Toxic staff of the dead (Charged)",
@@ -11840,6 +13264,34 @@
       {"type": "skill", "skill": "Attack",   "level": 75},
       {"type": "skill", "skill": "Magic",    "level": 75},
       {"type": "skill", "skill": "Crafting", "level": 59}
+    ]
+  },
+  {
+    "id"          : 12924,
+    "name"        : "Toxic blowpipe#Empty",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 75}
+    ]
+  },
+  {
+    "id"          : 12926,
+    "name"        : "Toxic blowpipe#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 75}
+    ]
+  },
+  {
+    "id"          : 12931,
+    "name"        : "Serpentine helm#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
+  {
+    "id"          : 12954,
+    "name"        : "Dragon defender#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 60}
     ]
   },
   {
@@ -12060,10 +13512,73 @@
     ]
   },
   {
+    "id"          : 13103,
+    "name"        : "Karamja gloves 4",
+    "requirements": [
+      {"type": "diary", "diary": "KARAMJA_ELITE"}
+    ]
+  },
+  {
+    "id"          : 13108,
+    "name"        : "Wilderness sword 1",
+    "requirements": [
+      {"type": "diary", "diary": "WILDERNESS_EASY"}
+    ]
+  },
+  {
     "id"          : 13109,
     "name"        : "Wilderness sword 2",
     "requirements": [
       {"type": "diary", "diary": "WILDERNESS_MEDIUM"}
+    ]
+  },
+  {
+    "id"          : 13110,
+    "name"        : "Wilderness sword 3",
+    "requirements": [
+      {"type": "diary", "diary": "WILDERNESS_HARD"}
+    ]
+  },
+  {
+    "id"          : 13111,
+    "name"        : "Wilderness sword 4",
+    "requirements": [
+      {"type": "diary", "diary": "WILDERNESS_ELITE"}
+    ]
+  },
+  {
+    "id"          : 13121,
+    "name"        : "Ardougne cloak 1",
+    "requirements": [
+      {"type": "diary", "diary": "ARDOUGNE_EASY"}
+    ]
+  },
+  {
+    "id"          : 13122,
+    "name"        : "Ardougne cloak 2",
+    "requirements": [
+      {"type": "diary", "diary": "ARDOUGNE_MEDIUM"}
+    ]
+  },
+  {
+    "id"          : 13123,
+    "name"        : "Ardougne cloak 3",
+    "requirements": [
+      {"type": "diary", "diary": "ARDOUGNE_HARD"}
+    ]
+  },
+  {
+    "id"          : 13124,
+    "name"        : "Ardougne cloak 4",
+    "requirements": [
+      {"type": "diary", "diary": "ARDOUGNE_ELITE"}
+    ]
+  },
+  {
+    "id"          : 13132,
+    "name"        : "Fremennik sea boots 4",
+    "requirements": [
+      {"type": "diary", "diary": "FREMENNIK_ELITE"}
     ]
   },
   {
@@ -12081,12 +13596,71 @@
     ]
   },
   {
+    "id"          : 13141,
+    "name"        : "Western banner 1",
+    "requirements": [
+      {"type": "diary", "diary": "WESTERN_PROVINCES_EASY"}
+    ]
+  },
+  {
+    "id"          : 13142,
+    "name"        : "Western banner 2",
+    "requirements": [
+      {"type": "diary", "diary": "WESTERN_PROVINCES_MEDIUM"}
+    ]
+  },
+  {
+    "id"          : 13143,
+    "name"        : "Western banner 3",
+    "requirements": [
+      {"type": "diary", "diary": "WESTERN_PROVINCES_HARD"}
+    ]
+  },
+  {
+    "id"          : 13144,
+    "name"        : "Western banner 4",
+    "requirements": [
+      {"type": "diary", "diary": "WESTERN_PROVINCES_ELITE"}
+    ]
+  },
+  {
+    "id"          : 13197,
+    "name"        : "Tanzanite helm#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
+  {
     "id"          : 13199,
     "name"        : "Magma helm#Charged",
     "requirements": [
       {"type": "skill", "skill": "Crafting", "level": 52}
     ],
     "note"        : "Cannot be equipped if uncharged, except when it fully degrades while equipped."
+  },
+  {
+    "id"          : 13235,
+    "name"        : "Eternal boots",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 75},
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
+  {
+    "id"          : 13237,
+    "name"        : "Pegasian boots",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 75},
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
+  {
+    "id"          : 13239,
+    "name"        : "Primordial boots",
+    "requirements": [
+      {"type": "skill", "skill": "Strength", "level": 75},
+      {"type": "skill", "skill": "Defence",  "level": 75}
+    ]
   },
   {
     "id"          : 13243,
@@ -12098,13 +13672,206 @@
     ]
   },
   {
+    "id"          : 13244,
+    "name"        : "Infernal pickaxe#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
     "id"          : 13258,
     "name"        : "Angler hat",
     "requirements": [
       {"type": "skill", "skill": "Fishing", "level": 34}
     ]
   },
+  {
+    "id"          : 13263,
+    "name"        : "Abyssal bludgeon",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 70},
+      {"type": "skill", "skill": "Strength", "level": 70}
+    ]
+  },
+  {
+    "id"          : 13265,
+    "name"        : "Abyssal dagger#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 70}
+    ]
+  },
+  {
+    "id"          : 13267,
+    "name"        : "Abyssal dagger#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 70}
+    ]
+  },
+  {
+    "id"          : 13269,
+    "name"        : "Abyssal dagger#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 70}
+    ]
+  },
+  {
+    "id"          : 13271,
+    "name"        : "Abyssal dagger#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 70}
+    ]
+  },
   {"id": 13287, "name": "Gravedigger gloves", "requirements": []},
+  {
+    "id"          : 13329,
+    "name"        : "Fire max cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 13331,
+    "name"        : "Saradomin max cape",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 13333,
+    "name"        : "Zamorak max cape",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 13335,
+    "name"        : "Guthix max cape",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 13337,
+    "name"        : "Accumulator max cape",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
   {"id": 13344, "name": "Digsite pendant (5)", "requirements": []},
   {
     "id"          : 13362,
@@ -12121,8 +13888,43 @@
     ]
   },
   {
+    "id"          : 13367,
+    "name"        : "Shayzien gloves (3)",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
+    "id"          : 13372,
+    "name"        : "Shayzien gloves (4)",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
     "id"          : 13373,
     "name"        : "Shayzien boots (4)",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
+    "id"          : 13377,
+    "name"        : "Shayzien gloves (5)",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
+    "id"          : 13378,
+    "name"        : "Shayzien boots (5)",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
+    "id"          : 13379,
+    "name"        : "Shayzien helm (5)",
     "requirements": [
       {"type": "skill", "skill": "Defence", "level": 20}
     ]
@@ -12135,6 +13937,29 @@
     ]
   },
   {
+    "id"          : 13381,
+    "name"        : "Shayzien body (5)",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
+    "id"          : 13385,
+    "name"        : "Xerician hat",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 20},
+      {"type": "skill", "skill": "Defence", "level": 10}
+    ]
+  },
+  {
+    "id"          : 13387,
+    "name"        : "Xerician top",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 20},
+      {"type": "skill", "skill": "Defence", "level": 10}
+    ]
+  },
+  {
     "id"          : 13389,
     "name"        : "Xerician robe",
     "requirements": [
@@ -12143,10 +13968,83 @@
     ]
   },
   {"id": 13392, "name": "Xeric's talisman", "requirements": []},
+  {"id": 13393, "name": "Xeric's talisman#Charged", "requirements": []},
+  {
+    "id"          : 13576,
+    "name"        : "Dragon warhammer",
+    "requirements": [
+      {"type": "skill", "skill": "Strength", "level": 60}
+    ]
+  },
+  {
+    "id"          : 13652,
+    "name"        : "Dragon claws",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
   {"id": 13681, "name": "Cruciferous codex", "requirements": []},
+  {
+    "id"          : 19478,
+    "name"        : "Light ballista",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 19481,
+    "name"        : "Heavy ballista",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 75                              },
+      {"type": "skill", "skill": "Defence", "level": 33                              },
+      {"type": "quest",                                  "quest": "MONKEY_MADNESS_II"}
+    ]
+  },
+  {
+    "id"          : 19484,
+    "name"        : "Dragon javelin#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 19486,
+    "name"        : "Dragon javelin#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 19488,
+    "name"        : "Dragon javelin#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 19490,
+    "name"        : "Dragon javelin#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
   {
     "id"          : 19544,
     "name"        : "Tormented bracelet",
+    "requirements": [
+      {"type": "skill", "skill": "Hitpoints", "level": 75}
+    ]
+  },
+  {
+    "id"          : 19547,
+    "name"        : "Necklace of anguish",
+    "requirements": [
+      {"type": "skill", "skill": "Hitpoints", "level": 75}
+    ]
+  },
+  {
+    "id"          : 19553,
+    "name"        : "Amulet of torture",
     "requirements": [
       {"type": "skill", "skill": "Hitpoints", "level": 75}
     ]
@@ -12167,7 +14065,43 @@
       {"type": "quest",                                 "quest": "SHADOW_OF_THE_STORM"}
     ]
   },
+  {"id": 19689, "name": "Clue hunter garb", "requirements": []},
+  {"id": 19693, "name": "Clue hunter trousers", "requirements": []},
   {"id": 19699, "name": "Hornwood helm", "requirements": []},
+  {"id": 19912, "name": "Zombie head (Treasure Trails)", "requirements": []},
+  {"id": 19918, "name": "Nunchaku", "requirements": []},
+  {
+    "id"          : 19921,
+    "name"        : "Ancient d'hide boots",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {
+    "id"          : 19924,
+    "name"        : "Bandos d'hide boots",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {
+    "id"          : 19927,
+    "name"        : "Guthix d'hide boots",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {
+    "id"          : 19930,
+    "name"        : "Armadyl d'hide boots",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
   {
     "id"          : 19933,
     "name"        : "Saradomin d'hide boots",
@@ -12176,9 +14110,25 @@
       {"type": "skill", "skill": "Ranged",  "level": 70}
     ]
   },
+  {
+    "id"          : 19936,
+    "name"        : "Zamorak d'hide boots",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {"id": 19941, "name": "Heavy casket", "requirements": []},
   {"id": 19946, "name": "Hosidius scarf", "requirements": []},
   {"id": 19949, "name": "Lovakengj scarf", "requirements": []},
   {"id": 19967, "name": "Dark tuxedo shoes", "requirements": []},
+  {
+    "id"          : 19994,
+    "name"        : "Ranger gloves",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
   {"id": 20008, "name": "Fancy tiara", "requirements": []},
   {
     "id"          : 20011,
@@ -12188,7 +14138,21 @@
       {"type": "skill", "skill": "Woodcutting", "level": 61, "note": "Required to use, not to wield."}
     ]
   },
+  {
+    "id"          : 20014,
+    "name"        : "3rd Age pickaxe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 65}
+    ]
+  },
   {"id": 20026, "name": "Black demon mask", "requirements": []},
+  {
+    "id"          : 20041,
+    "name"        : "Samurai gloves",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 35}
+    ]
+  },
   {
     "id"          : 20053,
     "name"        : "Half moon spectacles",
@@ -12199,8 +14163,24 @@
   {"id": 20080, "name": "Mummy's head", "requirements": []},
   {"id": 20098, "name": "Ankou top", "requirements": []},
   {
+    "id"          : 20128,
+    "name"        : "Hood of darkness",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 40},
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
     "id"          : 20131,
     "name"        : "Robe top of darkness",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 40},
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
+    "id"          : 20134,
+    "name"        : "Gloves of darkness",
     "requirements": [
       {"type": "skill", "skill": "Magic",   "level": 40},
       {"type": "skill", "skill": "Defence", "level": 20}
@@ -12215,10 +14195,40 @@
     ]
   },
   {
+    "id"          : 20140,
+    "name"        : "Boots of darkness",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 40},
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
     "id"          : 20146,
     "name"        : "Gilded med helm",
     "requirements": [
       {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 20155,
+    "name"        : "Gilded 2h sword",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 20158,
+    "name"        : "Gilded spear",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 20161,
+    "name"        : "Gilded hasta",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
     ]
   },
   {
@@ -12236,12 +14246,174 @@
     ]
   },
   {"id": 20249, "name": "Clueless scroll", "requirements": []},
+  {"id": 20251, "name": "Arceuus banner", "requirements": []},
+  {"id": 20254, "name": "Hosidius banner", "requirements": []},
+  {"id": 20257, "name": "Lovakengj banner", "requirements": []},
+  {"id": 20260, "name": "Piscarilius banner", "requirements": []},
+  {"id": 20263, "name": "Shayzien banner", "requirements": []},
   {"id": 20269, "name": "White unicorn mask", "requirements": []},
   {
     "id"          : 20368,
     "name"        : "Armadyl godsword (or)",
     "requirements": [
       {"type": "skill", "skill": "Attack", "level": 75}
+    ]
+  },
+  {"id": 20445, "name": "Fire cape#Broken", "requirements": []},
+  {
+    "id"          : 20447,
+    "name"        : "Fire max cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {"id": 20449, "name": "Bronze defender#Broken", "requirements": []},
+  {"id": 20451, "name": "Iron defender#Broken", "requirements": []},
+  {
+    "id"          : 20453,
+    "name"        : "Steel defender#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 5},
+      {"type": "skill", "skill": "Defence", "level": 5}
+    ]
+  },
+  {
+    "id"          : 20455,
+    "name"        : "Black defender#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 10},
+      {"type": "skill", "skill": "Defence", "level": 10}
+    ]
+  },
+  {
+    "id"          : 20457,
+    "name"        : "Mithril defender#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 20},
+      {"type": "skill", "skill": "Defence", "level": 20}
+    ]
+  },
+  {
+    "id"          : 20459,
+    "name"        : "Adamant defender#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 30},
+      {"type": "skill", "skill": "Defence", "level": 30}
+    ]
+  },
+  {
+    "id"          : 20461,
+    "name"        : "Rune defender#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 40},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 20463,
+    "name"        : "Dragon defender#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 60}
+    ]
+  },
+  {
+    "id"          : 20473,
+    "name"        : "Void knight mace#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",    "level": 42},
+      {"type": "skill", "skill": "Strength",  "level": 42},
+      {"type": "skill", "skill": "Defence",   "level": 42},
+      {"type": "skill", "skill": "Ranged",    "level": 42},
+      {"type": "skill", "skill": "Magic",     "level": 42},
+      {"type": "skill", "skill": "Hitpoints", "level": 42},
+      {"type": "skill", "skill": "Prayer",    "level": 22}
+    ]
+  },
+  {
+    "id"          : 20483,
+    "name"        : "Decorative sword (gold)#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30}
+    ]
+  },
+  {
+    "id"          : 20507,
+    "name"        : "Fighter hat#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 45}
+    ]
+  },
+  {
+    "id"          : 20509,
+    "name"        : "Ranger hat#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 45}
+    ]
+  },
+  {
+    "id"          : 20511,
+    "name"        : "Healer hat#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 45}
+    ]
+  },
+  {
+    "id"          : 20513,
+    "name"        : "Fighter torso#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 20515,
+    "name"        : "Penance skirt#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 20517,
+    "name"        : "Elder chaos top",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 40}
+    ]
+  },
+  {
+    "id"          : 20520,
+    "name"        : "Elder chaos robe",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 40}
+    ]
+  },
+  {
+    "id"          : 20595,
+    "name"        : "Elder chaos hood",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 40}
     ]
   },
   {
@@ -12251,13 +14423,284 @@
       {"type": "skill", "skill": "Firemaking", "level": 50, "note": "this is a wintertodt reward and not tradable"}
     ]
   },
+  {
+    "id"          : 20714,
+    "name"        : "Tome of Fire#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 50}
+    ]
+  },
+  {
+    "id"          : 20716,
+    "name"        : "Tome of Fire#Empty",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 50}
+    ]
+  },
+  {
+    "id"          : 20727,
+    "name"        : "Leaf-bladed battleaxe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 65},
+      {"type": "skill", "skill": "Slayer", "level": 55}
+    ]
+  },
+  {
+    "id"          : 20730,
+    "name"        : "Mist battlestaff",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {"type": "skill", "skill": "Magic",  "level": 30}
+    ]
+  },
+  {
+    "id"          : 20733,
+    "name"        : "Mystic mist staff",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40},
+      {"type": "skill", "skill": "Magic",  "level": 40}
+    ]
+  },
+  {
+    "id"          : 20736,
+    "name"        : "Dust battlestaff",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {"type": "skill", "skill": "Magic",  "level": 30}
+    ]
+  },
+  {
+    "id"          : 20739,
+    "name"        : "Mystic dust staff",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40},
+      {"type": "skill", "skill": "Magic",  "level": 40}
+    ]
+  },
+  {
+    "id"          : 20756,
+    "name"        : "Hill giant club",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 20760,
+    "name"        : "Ardougne max cape",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99                           },
+      {"type": "skill", "skill": "Defence",      "level": 99                           },
+      {"type": "skill", "skill": "Strength",     "level": 99                           },
+      {"type": "skill", "skill": "Hitpoints",    "level": 99                           },
+      {"type": "skill", "skill": "Ranged",       "level": 99                           },
+      {"type": "skill", "skill": "Prayer",       "level": 99                           },
+      {"type": "skill", "skill": "Magic",        "level": 99                           },
+      {"type": "skill", "skill": "Cooking",      "level": 99                           },
+      {"type": "skill", "skill": "Woodcutting",  "level": 99                           },
+      {"type": "skill", "skill": "Fletching",    "level": 99                           },
+      {"type": "skill", "skill": "Fishing",      "level": 99                           },
+      {"type": "skill", "skill": "Firemaking",   "level": 99                           },
+      {"type": "skill", "skill": "Crafting",     "level": 99                           },
+      {"type": "skill", "skill": "Smithing",     "level": 99                           },
+      {"type": "skill", "skill": "Mining",       "level": 99                           },
+      {"type": "skill", "skill": "Herblore",     "level": 99                           },
+      {"type": "skill", "skill": "Agility",      "level": 99                           },
+      {"type": "skill", "skill": "Thieving",     "level": 99                           },
+      {"type": "skill", "skill": "Slayer",       "level": 99                           },
+      {"type": "skill", "skill": "Farming",      "level": 99                           },
+      {"type": "skill", "skill": "Runecrafting", "level": 99                           },
+      {"type": "skill", "skill": "Hunter",       "level": 99                           },
+      {"type": "skill", "skill": "Construction", "level": 99                           },
+      {"type": "skill", "skill": "Sailing",      "level": 99                           },
+      {"type": "diary",                                       "diary": "ARDOUGNE_ELITE"}
+    ]
+  },
   {"id": 20779, "name": "Hunting knife", "requirements": []},
+  {
+    "id"          : 20849,
+    "name"        : "Dragon thrownaxe",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 61}
+    ]
+  },
+  {
+    "id"          : 20997,
+    "name"        : "Twisted bow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 85}
+    ]
+  },
+  {
+    "id"          : 21000,
+    "name"        : "Twisted buckler",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 75},
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
+  {
+    "id"          : 21003,
+    "name"        : "Elder maul",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 75}
+    ]
+  },
+  {
+    "id"          : 21006,
+    "name"        : "Kodai wand",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 80}
+    ]
+  },
+  {
+    "id"          : 21009,
+    "name"        : "Dragon shortsword",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
+    "id"          : 21012,
+    "name"        : "Dragon hunter crossbow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 70}
+    ]
+  },
+  {
+    "id"          : 21015,
+    "name"        : "Dinh's bulwark",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 75},
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
+  {
+    "id"          : 21018,
+    "name"        : "Ancestral hat",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 75},
+      {"type": "skill", "skill": "Defence", "level": 65}
+    ]
+  },
+  {
+    "id"          : 21021,
+    "name"        : "Ancestral robe top",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 75},
+      {"type": "skill", "skill": "Defence", "level": 65}
+    ]
+  },
+  {
+    "id"          : 21024,
+    "name"        : "Ancestral robe bottom",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 75},
+      {"type": "skill", "skill": "Defence", "level": 65}
+    ]
+  },
+  {
+    "id"          : 21028,
+    "name"        : "Dragon harpoon",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
   {"id": 21143, "name": "Dodgy necklace", "requirements": []},
   {"id": 21166, "name": "Burning amulet#(5)", "requirements": []},
   {"id": 21209, "name": "Birthday balloons", "requirements": []},
   {"id": 21214, "name": "Easter egg helm", "requirements": []},
+  {
+    "id"          : 21255,
+    "name"        : "Slayer's staff (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",  "level": 75},
+      {"type": "skill", "skill": "Slayer", "level": 55}
+    ]
+  },
   {"id": 21276, "name": "Skull sceptre (i)", "requirements": []},
+  {
+    "id"          : 21285,
+    "name"        : "Infernal max cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 21289,
+    "name"        : "Infernal max cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
   {"id": 21295, "name": "Infernal cape", "requirements": []},
+  {
+    "id"          : 21298,
+    "name"        : "Obsidian helmet",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 60}
+    ]
+  },
+  {
+    "id"          : 21301,
+    "name"        : "Obsidian platebody",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 60}
+    ]
+  },
+  {
+    "id"          : 21304,
+    "name"        : "Obsidian platelegs",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 60}
+    ]
+  },
   {
     "id"          : 21316,
     "name"        : "Amethyst broad bolts",
@@ -12267,10 +14710,130 @@
     ]
   },
   {
+    "id"          : 21318,
+    "name"        : "Amethyst javelin#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 21320,
+    "name"        : "Amethyst javelin#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 21322,
+    "name"        : "Amethyst javelin#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 21324,
+    "name"        : "Amethyst javelin#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 21326,
+    "name"        : "Amethyst arrow#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 21328,
+    "name"        : "Amethyst fire arrow#Unlit",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 21330,
+    "name"        : "Amethyst fire arrow#Lit",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 21332,
+    "name"        : "Amethyst arrow#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 21334,
+    "name"        : "Amethyst arrow#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 21336,
+    "name"        : "Amethyst arrow#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 21633,
+    "name"        : "Ancient wyvern shield#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 70                                                              },
+      {"type": "skill", "skill": "Defence", "level": 75                                                              },
+      {"type": "quest",                                  "quest": "DRAGON_SLAYER_I", "note": "Must have been started"}
+    ]
+  },
+  {
+    "id"          : 21634,
+    "name"        : "Ancient wyvern shield#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 70                                                              },
+      {"type": "skill", "skill": "Defence", "level": 75                                                              },
+      {"type": "quest",                                  "quest": "DRAGON_SLAYER_I", "note": "Must have been started"}
+    ]
+  },
+  {
     "id"          : 21643,
     "name"        : "Granite boots",
     "requirements": [
       {"type": "skill", "skill": "Defence",  "level": 50},
+      {"type": "skill", "skill": "Strength", "level": 50}
+    ]
+  },
+  {
+    "id"          : 21646,
+    "name"        : "Granite longsword",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 50},
+      {"type": "skill", "skill": "Strength", "level": 50}
+    ]
+  },
+  {"id": 21649, "name": "Merfolk trident", "requirements": []},
+  {
+    "id"          : 21733,
+    "name"        : "Guardian boots",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
+  {
+    "id"          : 21736,
+    "name"        : "Granite gloves",
+    "requirements": [
+      {"type": "skill", "skill": "Defence",  "level": 50},
+      {"type": "skill", "skill": "Strength", "level": 50}
+    ]
+  },
+  {
+    "id"          : 21742,
+    "name"        : "Granite hammer",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 50},
       {"type": "skill", "skill": "Strength", "level": 50}
     ]
   },
@@ -12304,10 +14867,272 @@
     ]
   },
   {
+    "id"          : 21780,
+    "name"        : "Imbued Zamorak max cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 21784,
+    "name"        : "Imbued Guthix max cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 21791,
+    "name"        : "Imbued Saradomin cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 21793,
+    "name"        : "Imbued Guthix cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 21795,
+    "name"        : "Imbued Zamorak cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {"id": 21838, "name": "Shaman mask", "requirements": []},
+  {
+    "id"          : 21898,
+    "name"        : "Assembler max cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
     "id"          : 21900,
     "name"        : "Assembler max hood",
     "requirements": [
       {"type": "skill", "skill": "Ranged", "level": 99}
+    ]
+  },
+  {
+    "id"          : 21902,
+    "name"        : "Dragon crossbow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21905,
+    "name"        : "Dragon bolts#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21914,
+    "name"        : "Ava's assembler#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 35}
+    ]
+  },
+  {
+    "id"          : 21916,
+    "name"        : "Assembler max cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 21924,
+    "name"        : "Dragon bolts#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21926,
+    "name"        : "Dragon bolts#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21928,
+    "name"        : "Dragon bolts#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21932,
+    "name"        : "Opal dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21934,
+    "name"        : "Jade dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21936,
+    "name"        : "Pearl dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21938,
+    "name"        : "Topaz dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21940,
+    "name"        : "Sapphire dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21942,
+    "name"        : "Emerald dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21944,
+    "name"        : "Ruby dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21946,
+    "name"        : "Diamond dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21948,
+    "name"        : "Dragonstone dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21950,
+    "name"        : "Onyx dragon bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21955,
+    "name"        : "Opal dragon bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
     ]
   },
   {
@@ -12325,6 +15150,55 @@
     ]
   },
   {
+    "id"          : 21961,
+    "name"        : "Topaz dragon bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21963,
+    "name"        : "Sapphire dragon bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21965,
+    "name"        : "Emerald dragon bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21967,
+    "name"        : "Ruby dragon bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21969,
+    "name"        : "Diamond dragon bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21971,
+    "name"        : "Dragonstone dragon bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
+    "id"          : 21973,
+    "name"        : "Onyx dragon bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 64}
+    ]
+  },
+  {
     "id"          : 22002,
     "name"        : "Dragonfire ward (Charged)",
     "requirements": [
@@ -12334,10 +15208,33 @@
     ]
   },
   {
+    "id"          : 22003,
+    "name"        : "Dragonfire ward#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 75},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {
+    "id"          : 22109,
+    "name"        : "Ava's assembler#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 35}
+    ]
+  },
+  {
     "id"          : 22111,
     "name"        : "Dragonbone necklace",
     "requirements": [
       {"type": "skill", "skill": "Prayer", "level": 70}
+    ]
+  },
+  {
+    "id"          : 22114,
+    "name"        : "Mythical cape",
+    "requirements": [
+      {"type": "quest", "quest": "DRAGON_SLAYER_II"}
     ]
   },
   {
@@ -12403,6 +15300,46 @@
     ]
   },
   {
+    "id"          : 22269,
+    "name"        : "Hard leather shield",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 20},
+      {"type": "skill", "skill": "Defence", "level": 10}
+    ]
+  },
+  {
+    "id"          : 22272,
+    "name"        : "Snakeskin shield",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 30},
+      {"type": "skill", "skill": "Defence", "level": 30}
+    ]
+  },
+  {
+    "id"          : 22275,
+    "name"        : "Green d'hide shield",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 40},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 22278,
+    "name"        : "Blue d'hide shield",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 50},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 22281,
+    "name"        : "Red d'hide shield",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
     "id"          : 22284,
     "name"        : "Black d'hide shield",
     "requirements": [
@@ -12410,12 +15347,87 @@
       {"type": "skill", "skill": "Defence", "level": 40}
     ]
   },
+  {
+    "id"          : 22288,
+    "name"        : "Trident of the Seas (e)#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 22290,
+    "name"        : "Trident of the Seas (e)#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 22292,
+    "name"        : "Trident of the Swamp (e)#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 78}
+    ]
+  },
+  {
+    "id"          : 22294,
+    "name"        : "Trident of the Swamp (e)#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 78}
+    ]
+  },
+  {
+    "id"          : 22296,
+    "name"        : "Staff of Light",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75},
+      {"type": "skill", "skill": "Magic",  "level": 75}
+    ]
+  },
   {"id": 22316, "name": "Prop sword", "requirements": []},
+  {
+    "id"          : 22322,
+    "name"        : "Avernic defender#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 70}
+    ]
+  },
   {
     "id"          : 22323,
     "name"        : "Sanguinesti staff (charged)",
     "requirements": [
       {"type": "skill", "skill": "Magic", "level": 82}
+    ]
+  },
+  {
+    "id"          : 22324,
+    "name"        : "Ghrazi rapier",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 80}
+    ]
+  },
+  {
+    "id"          : 22325,
+    "name"        : "Scythe of Vitur#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 90}
+    ]
+  },
+  {
+    "id"          : 22368,
+    "name"        : "Bryophyta's staff#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {"type": "skill", "skill": "Magic",  "level": 30}
+    ]
+  },
+  {
+    "id"          : 22370,
+    "name"        : "Bryophyta's staff#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {"type": "skill", "skill": "Magic",  "level": 30}
     ]
   },
   {
@@ -12432,14 +15444,192 @@
       {"type": "quest", "quest": "CHILDREN_OF_THE_SUN"}
     ]
   },
+  {
+    "id"          : 22398,
+    "name"        : "Ivandis flail",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 22433,
+    "name"        : "Emerald sickle (b)",
+    "requirements": [
+      {"type": "quest", "quest": "A_TASTE_OF_HOPE"}
+    ]
+  },
+  {
+    "id"          : 22435,
+    "name"        : "Enchanted emerald sickle (b)",
+    "requirements": [
+      {"type": "quest", "quest": "A_TASTE_OF_HOPE"}
+    ]
+  },
+  {
+    "id"          : 22441,
+    "name"        : "Avernic defender#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 70}
+    ]
+  },
+  {
+    "id"          : 22481,
+    "name"        : "Sanguinesti staff#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 82}
+    ]
+  },
+  {
+    "id"          : 22486,
+    "name"        : "Scythe of Vitur#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 90}
+    ]
+  },
   {"id": 22517, "name": "Escape crystal", "requirements": []},
+  {
+    "id"          : 22542,
+    "name"        : "Viggora's chainmace#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
+    "id"          : 22545,
+    "name"        : "Viggora's chainmace#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
+    "id"          : 22547,
+    "name"        : "Craw's bow#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 22550,
+    "name"        : "Craw's bow#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 22552,
+    "name"        : "Thammaron's sceptre#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 60}
+    ]
+  },
+  {
+    "id"          : 22555,
+    "name"        : "Thammaron's sceptre#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 60}
+    ]
+  },
+  {"id": 22557, "name": "Amulet of avarice", "requirements": []},
   {"id": 22692, "name": "Clown bow tie", "requirements": []},
+  {
+    "id"          : 22731,
+    "name"        : "Dragon hasta#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 22734,
+    "name"        : "Dragon hasta#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 22737,
+    "name"        : "Dragon hasta#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 22740,
+    "name"        : "Dragon hasta#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 22743,
+    "name"        : "Dragon hasta#Karambwan poison",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60                                                           },
+      {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+    ]
+  },
+  {
+    "id"          : 22804,
+    "name"        : "Dragon knife#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 22806,
+    "name"        : "Dragon knife#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 22808,
+    "name"        : "Dragon knife#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 22810,
+    "name"        : "Dragon knife#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
   {
     "id"          : 22846,
     "name"        : "Pearl fishing rod",
     "requirements": [
       {"type": "skill", "skill": "Fishing", "level": 43},
       {"type": "skill", "skill": "Hunter",  "level": 35}
+    ]
+  },
+  {
+    "id"          : 22951,
+    "name"        : "Boots of Brimstone",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 70},
+      {"type": "skill", "skill": "Magic",   "level": 70},
+      {"type": "skill", "skill": "Ranged",  "level": 70},
+      {"type": "skill", "skill": "Slayer",  "level": 44}
+    ]
+  },
+  {"id": 22975, "name": "Brimstone ring", "requirements": []},
+  {
+    "id"          : 22978,
+    "name"        : "Dragon hunter lance",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 78},
+      {
+        "type" : "quest",
+        "quest": "BARBARIAN_TRAINING",
+        "note" : "Firemaking (without the pyre step), Fishing and Smithing sections"
+      }
     ]
   },
   {
@@ -12466,8 +15656,40 @@
     ]
   },
   {
+    "id"          : 23188,
+    "name"        : "Guthix d'hide shield",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {
     "id"          : 23191,
     "name"        : "Saradomin d'hide shield",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {
+    "id"          : 23194,
+    "name"        : "Zamorak d'hide shield",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {
+    "id"          : 23197,
+    "name"        : "Ancient d'hide shield",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {
+    "id"          : 23200,
+    "name"        : "Armadyl d'hide shield",
     "requirements": [
       {"type": "skill", "skill": "Defence", "level": 40},
       {"type": "skill", "skill": "Ranged",  "level": 70}
@@ -12485,10 +15707,54 @@
   {"id": 23240, "name": "Berserker necklace (or)", "requirements": []},
   {"id": 23246, "name": "Fremennik kilt", "requirements": []},
   {
+    "id"          : 23249,
+    "name"        : "Rangers' tights",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {
     "id"          : 23258,
     "name"        : "Gilded coif",
     "requirements": [
       {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {
+    "id"          : 23261,
+    "name"        : "Gilded d'hide vambraces",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {
+    "id"          : 23264,
+    "name"        : "Gilded d'hide body",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40                            },
+      {"type": "skill", "skill": "Ranged",  "level": 40                            },
+      {"type": "quest",                                  "quest": "DRAGON_SLAYER_I"}
+    ]
+  },
+  {
+    "id"          : 23267,
+    "name"        : "Gilded d'hide chaps",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {
+    "id"          : 23276,
+    "name"        : "Gilded pickaxe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 23279,
+    "name"        : "Gilded axe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
     ]
   },
   {"id": 23294, "name": "Demon feet", "requirements": []},
@@ -12497,6 +15763,21 @@
     "name"        : "Rune scimitar (saradomin)",
     "requirements": [
       {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 23342,
+    "name"        : "3rd Age druidic staff",
+    "requirements": [
+      {"type": "skill", "skill": "Prayer", "level": 65},
+      {"type": "skill", "skill": "Attack", "level": 65}
+    ]
+  },
+  {
+    "id"          : 23345,
+    "name"        : "3rd Age druidic cloak",
+    "requirements": [
+      {"type": "skill", "skill": "Prayer", "level": 65}
     ]
   },
   {
@@ -12514,6 +15795,71 @@
     ]
   },
   {"id": 23384, "name": "Leather chaps (g)", "requirements": []},
+  {"id": 23389, "name": "Spiked manacles", "requirements": []},
+  {"id": 23522, "name": "Mask of Ranul", "requirements": []},
+  {
+    "id"          : 23528,
+    "name"        : "Sarachnis cudgel",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 65}
+    ]
+  },
+  {
+    "id"          : 23673,
+    "name"        : "Crystal axe#Active",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70                              },
+      {"type": "skill", "skill": "Agility", "level": 50                              },
+      {"type": "quest",                                  "quest": "SONG_OF_THE_ELVES"}
+    ]
+  },
+  {
+    "id"          : 23675,
+    "name"        : "Crystal axe#Inactive",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70                              },
+      {"type": "skill", "skill": "Agility", "level": 50                              },
+      {"type": "quest",                                  "quest": "SONG_OF_THE_ELVES"}
+    ]
+  },
+  {
+    "id"          : 23680,
+    "name"        : "Crystal pickaxe#Active",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70                              },
+      {"type": "skill", "skill": "Agility", "level": 50                              },
+      {"type": "quest",                                  "quest": "SONG_OF_THE_ELVES"}
+    ]
+  },
+  {
+    "id"          : 23682,
+    "name"        : "Crystal pickaxe#Inactive",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70                              },
+      {"type": "skill", "skill": "Agility", "level": 50                              },
+      {"type": "quest",                                  "quest": "SONG_OF_THE_ELVES"}
+    ]
+  },
+  {
+    "id"          : 23762,
+    "name"        : "Crystal harpoon#Active",
+    "requirements": [
+      {"type": "skill", "skill": "Fishing", "level": 71                              },
+      {"type": "skill", "skill": "Attack",  "level": 70                              },
+      {"type": "skill", "skill": "Agility", "level": 50                              },
+      {"type": "quest",                                  "quest": "SONG_OF_THE_ELVES"}
+    ]
+  },
+  {
+    "id"          : 23764,
+    "name"        : "Crystal harpoon#Inactive",
+    "requirements": [
+      {"type": "skill", "skill": "Fishing", "level": 71                              },
+      {"type": "skill", "skill": "Attack",  "level": 70                              },
+      {"type": "skill", "skill": "Agility", "level": 50                              },
+      {"type": "quest",                                  "quest": "SONG_OF_THE_ELVES"}
+    ]
+  },
   {
     "id"          : 23911,
     "name"        : "Crystal crown (Ithell)",
@@ -12537,12 +15883,68 @@
     ]
   },
   {
+    "id"          : 23975,
+    "name"        : "Crystal body#Active",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 70},
+      {"type": "skill", "skill": "Agility", "level": 50}
+    ]
+  },
+  {
+    "id"          : 23979,
+    "name"        : "Crystal legs#Active",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 70},
+      {"type": "skill", "skill": "Agility", "level": 50}
+    ]
+  },
+  {
+    "id"          : 23983,
+    "name"        : "Crystal bow#Active",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 70                         },
+      {"type": "skill", "skill": "Agility", "level": 50                         },
+      {"type": "quest",                                  "quest": "ROVING_ELVES"}
+    ]
+  },
+  {
+    "id"          : 23987,
+    "name"        : "Crystal halberd#Active",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 70                                   },
+      {"type": "skill", "skill": "Strength", "level": 35                                   },
+      {"type": "skill", "skill": "Agility",  "level": 50                                   },
+      {"type": "diary",                                   "diary": "WESTERN_PROVINCES_HARD"}
+    ]
+  },
+  {
+    "id"          : 23995,
+    "name"        : "Blade of Saeldor#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 80}
+    ]
+  },
+  {
     "id"          : 24037,
     "name"        : "Dragonstone platebody",
     "requirements": [
       {"type": "skill", "skill": "Defence", "level": 40                              },
       {"type": "quest",                                  "quest": "DRAGON_SLAYER_I"  },
       {"type": "quest",                                  "quest": "SONG_OF_THE_ELVES"}
+    ]
+  },
+  {
+    "id"          : 24043,
+    "name"        : "Dragonstone boots",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 24046,
+    "name"        : "Dragonstone gauntlets",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40}
     ]
   },
   {
@@ -12554,7 +15956,150 @@
       {"type": "quest",                                  "quest": "ROVING_ELVES"}
     ]
   },
+  {
+    "id"          : 24144,
+    "name"        : "Staff of Balance",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75},
+      {"type": "skill", "skill": "Magic",  "level": 75}
+    ]
+  },
   {"id": 24189, "name": "Deadman's chest", "requirements": []},
+  {
+    "id"          : 24236,
+    "name"        : "Imbued Saradomin cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 24238,
+    "name"        : "Imbued Saradomin max cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 24240,
+    "name"        : "Imbued Guthix cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 24242,
+    "name"        : "Imbued Guthix max cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 24244,
+    "name"        : "Imbued Zamorak cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 24246,
+    "name"        : "Imbued Zamorak max cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 24271,
+    "name"        : "Neitiznot faceguard",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 70                                 },
+      {"type": "quest",                                  "quest": "THE_FREMENNIK_EXILES"}
+    ]
+  },
+  {
+    "id"          : 24288,
+    "name"        : "Dagon'hai hat",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 24291,
+    "name"        : "Dagon'hai robe top",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
   {
     "id"          : 24294,
     "name"        : "Dagon'hai robe bottom",
@@ -12577,6 +16122,38 @@
     ]
   },
   {
+    "id"          : 24419,
+    "name"        : "Inquisitor's great helm",
+    "requirements": [
+      {"type": "skill", "skill": "Defence",  "level": 30},
+      {"type": "skill", "skill": "Strength", "level": 70}
+    ]
+  },
+  {
+    "id"          : 24420,
+    "name"        : "Inquisitor's hauberk",
+    "requirements": [
+      {"type": "skill", "skill": "Defence",  "level": 30},
+      {"type": "skill", "skill": "Strength", "level": 70}
+    ]
+  },
+  {
+    "id"          : 24421,
+    "name"        : "Inquisitor's plateskirt",
+    "requirements": [
+      {"type": "skill", "skill": "Defence",  "level": 30},
+      {"type": "skill", "skill": "Strength", "level": 70}
+    ]
+  },
+  {
+    "id"          : 24422,
+    "name"        : "Nightmare staff",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",     "level": 72},
+      {"type": "skill", "skill": "Hitpoints", "level": 50}
+    ]
+  },
+  {
     "id"          : 24423,
     "name"        : "Harmonised nightmare staff",
     "requirements": [
@@ -12592,13 +16169,56 @@
       {"type": "skill", "skill": "Hitpoints", "level": 50}
     ]
   },
+  {
+    "id"          : 24425,
+    "name"        : "Eldritch Nightmare staff",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",     "level": 82},
+      {"type": "skill", "skill": "Hitpoints", "level": 50}
+    ]
+  },
   {"id": 24428, "name": "Green gingerbread shield", "requirements": []},
   {"id": 24539, "name": "'24-carat' sword", "requirements": []},
+  {
+    "id"          : 24551,
+    "name"        : "Blade of Saeldor (c)",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 80}
+    ]
+  },
   {
     "id"          : 24617,
     "name"        : "Vesta's blighted longsword",
     "requirements": [
       {"type": "skill", "skill": "Attack", "level": 75}
+    ]
+  },
+  {
+    "id"          : 24693,
+    "name"        : "Ruby sickle (b)",
+    "requirements": [
+      {"type": "quest", "quest": "SINS_OF_THE_FATHER"}
+    ]
+  },
+  {
+    "id"          : 24695,
+    "name"        : "Enchanted ruby sickle (b)",
+    "requirements": [
+      {"type": "quest", "quest": "SINS_OF_THE_FATHER"}
+    ]
+  },
+  {
+    "id"          : 24697,
+    "name"        : "Blisterwood sickle",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 50}
+    ]
+  },
+  {
+    "id"          : 24699,
+    "name"        : "Blisterwood flail",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 50}
     ]
   },
   {
@@ -12609,6 +16229,7 @@
       {"type": "skill",                                "skill": "Agility", "level": 52}
     ]
   },
+  {"id": 24780, "name": "Amulet of blood fury", "requirements": []},
   {
     "id"          : 24796,
     "name"        : "Vyre noble coat tails (red)",
@@ -12624,6 +16245,37 @@
     ]
   },
   {
+    "id"          : 24855,
+    "name"        : "Mythical max cape",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99                             },
+      {"type": "skill", "skill": "Defence",      "level": 99                             },
+      {"type": "skill", "skill": "Strength",     "level": 99                             },
+      {"type": "skill", "skill": "Hitpoints",    "level": 99                             },
+      {"type": "skill", "skill": "Ranged",       "level": 99                             },
+      {"type": "skill", "skill": "Prayer",       "level": 99                             },
+      {"type": "skill", "skill": "Magic",        "level": 99                             },
+      {"type": "skill", "skill": "Cooking",      "level": 99                             },
+      {"type": "skill", "skill": "Woodcutting",  "level": 99                             },
+      {"type": "skill", "skill": "Fletching",    "level": 99                             },
+      {"type": "skill", "skill": "Fishing",      "level": 99                             },
+      {"type": "skill", "skill": "Firemaking",   "level": 99                             },
+      {"type": "skill", "skill": "Crafting",     "level": 99                             },
+      {"type": "skill", "skill": "Smithing",     "level": 99                             },
+      {"type": "skill", "skill": "Mining",       "level": 99                             },
+      {"type": "skill", "skill": "Herblore",     "level": 99                             },
+      {"type": "skill", "skill": "Agility",      "level": 99                             },
+      {"type": "skill", "skill": "Thieving",     "level": 99                             },
+      {"type": "skill", "skill": "Slayer",       "level": 99                             },
+      {"type": "skill", "skill": "Farming",      "level": 99                             },
+      {"type": "skill", "skill": "Runecrafting", "level": 99                             },
+      {"type": "skill", "skill": "Hunter",       "level": 99                             },
+      {"type": "skill", "skill": "Construction", "level": 99                             },
+      {"type": "skill", "skill": "Sailing",      "level": 99                             },
+      {"type": "quest",                                       "quest": "DRAGON_SLAYER_II"}
+    ]
+  },
+  {
     "id"          : 24866,
     "name"        : "Kruk jr",
     "requirements": [
@@ -12631,6 +16283,7 @@
       {"type": "skill",                               "skill": "Agility", "level": 48}
     ]
   },
+  {"id": 24880, "name": "Amy's saw", "requirements": []},
   {"id": 25025, "name": "Trailblazer boots (t2)", "requirements": []},
   {"id": 25034, "name": "Trailblazer trousers (t1)", "requirements": []},
   {
@@ -12645,9 +16298,103 @@
     ]
   },
   {"id": 25133, "name": "Beekeeper's legs", "requirements": []},
+  {
+    "id"          : 25155,
+    "name"        : "Decorative boots (gold)#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 30}
+    ]
+  },
+  {
+    "id"          : 25171,
+    "name"        : "Decorative boots (gold)#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 30}
+    ]
+  },
   {"id": 25322, "name": "20th anniversary hat", "requirements": []},
   {"id": 25328, "name": "20th anniversary boots", "requirements": []},
   {"id": 25330, "name": "20th anniversary gloves", "requirements": []},
+  {
+    "id"          : 25389,
+    "name"        : "Swampbark body",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 50},
+      {"type": "skill", "skill": "Defence", "level": 50}
+    ]
+  },
+  {
+    "id"          : 25392,
+    "name"        : "Swampbark gauntlets",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 50},
+      {"type": "skill", "skill": "Defence", "level": 50}
+    ]
+  },
+  {
+    "id"          : 25395,
+    "name"        : "Swampbark boots",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 50},
+      {"type": "skill", "skill": "Defence", "level": 50}
+    ]
+  },
+  {
+    "id"          : 25398,
+    "name"        : "Swampbark helm",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 50},
+      {"type": "skill", "skill": "Defence", "level": 50}
+    ]
+  },
+  {
+    "id"          : 25401,
+    "name"        : "Swampbark legs",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 50},
+      {"type": "skill", "skill": "Defence", "level": 50}
+    ]
+  },
+  {
+    "id"          : 25404,
+    "name"        : "Bloodbark body",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 60}
+    ]
+  },
+  {
+    "id"          : 25407,
+    "name"        : "Bloodbark gauntlets",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 60}
+    ]
+  },
+  {
+    "id"          : 25410,
+    "name"        : "Bloodbark boots",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 60}
+    ]
+  },
+  {
+    "id"          : 25413,
+    "name"        : "Bloodbark helm",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 60}
+    ]
+  },
+  {
+    "id"          : 25416,
+    "name"        : "Bloodbark legs",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 60}
+    ]
+  },
   {
     "id"          : 25553,
     "name"        : "Golden prospector legs",
@@ -12672,6 +16419,13 @@
     ]
   },
   {
+    "id"          : 25576,
+    "name"        : "Tome of Water#Empty",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 50}
+    ]
+  },
+  {
     "id"          : 25592,
     "name"        : "Spirit angler headband",
     "requirements": [
@@ -12680,11 +16434,69 @@
   },
   {"id": 25604, "name": "Gregg's eastdoor", "requirements": []},
   {
+    "id"          : 25641,
+    "name"        : "Barronite mace#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
     "id"          : 25739,
     "name"        : "Sanguine scythe of vitur (charged)",
     "requirements": [
       {"type": "skill", "skill": "Attack",   "level": 80},
       {"type": "skill", "skill": "Strength", "level": 80}
+    ]
+  },
+  {
+    "id"          : 25818,
+    "name"        : "Book of the Dead",
+    "requirements": [
+      {"type": "quest", "quest": "A_KINGDOM_DIVIDED"}
+    ]
+  },
+  {
+    "id"          : 25849,
+    "name"        : "Amethyst dart#Unpoisoned",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 25851,
+    "name"        : "Amethyst dart#Poison",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 25855,
+    "name"        : "Amethyst dart#Poison+",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 25857,
+    "name"        : "Amethyst dart#Poison++",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 25865,
+    "name"        : "Bow of Faerdhinen#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 80},
+      {"type": "skill", "skill": "Agility", "level": 70}
+    ]
+  },
+  {
+    "id"          : 25867,
+    "name"        : "Bow of Faerdhinen (c)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 80},
+      {"type": "skill", "skill": "Agility", "level": 70}
     ]
   },
   {
@@ -12727,13 +16539,104 @@
     ]
   },
   {
+    "id"          : 25979,
+    "name"        : "Keris partisan",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 65                                 },
+      {"type": "quest",                                 "quest": "BENEATH_CURSED_SANDS"}
+    ]
+  },
+  {
+    "id"          : 25981,
+    "name"        : "Keris partisan of breaching",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 80}
+    ]
+  },
+  {
+    "id"          : 25985,
+    "name"        : "Elidinis' ward",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 80},
+      {"type": "skill", "skill": "Defence", "level": 80},
+      {"type": "skill", "skill": "Prayer",  "level": 80}
+    ]
+  },
+  {
     "id"          : 26180,
     "name"        : "Hardcore group ironman platelegs",
     "requirements": [
       {"type": "ironman", "mode": "Hardcore Ironman"}
     ]
   },
+  {
+    "id"          : 26219,
+    "name"        : "Osmumten's fang",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 82}
+    ]
+  },
+  {
+    "id"          : 26233,
+    "name"        : "Ancient godsword",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75}
+    ]
+  },
+  {
+    "id"          : 26235,
+    "name"        : "Zaryte vambraces",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 80},
+      {"type": "skill", "skill": "Defence", "level": 45}
+    ]
+  },
+  {
+    "id"          : 26241,
+    "name"        : "Virtus mask",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 78},
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
+  {
+    "id"          : 26243,
+    "name"        : "Virtus robe top",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 78},
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
+  {
+    "id"          : 26245,
+    "name"        : "Virtus robe bottom",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 78},
+      {"type": "skill", "skill": "Defence", "level": 75}
+    ]
+  },
   {"id": 26314, "name": "Snowman ring", "requirements": []},
+  {
+    "id"          : 26374,
+    "name"        : "Zaryte crossbow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 26382,
+    "name"        : "Torva full helm#Restored",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 80}
+    ]
+  },
+  {
+    "id"          : 26384,
+    "name"        : "Torva platebody#Restored",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 80}
+    ]
+  },
   {
     "id"          : 26386,
     "name"        : "Torva platelegs (restored)",
@@ -12790,6 +16693,29 @@
     ]
   },
   {
+    "id"          : 26945,
+    "name"        : "Pharaoh's sceptre#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {"type": "skill", "skill": "Magic",  "level": 30}
+    ]
+  },
+  {
+    "id"          : 26948,
+    "name"        : "Pharaoh's sceptre#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30},
+      {"type": "skill", "skill": "Magic",  "level": 30}
+    ]
+  },
+  {
+    "id"          : 27021,
+    "name"        : "Colossal blade",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
     "id"          : 27023,
     "name"        : "Smiths tunic",
     "requirements": [
@@ -12803,7 +16729,109 @@
       {"type": "quest", "quest": "SLEEPING_GIANTS"}
     ]
   },
+  {
+    "id"          : 27123,
+    "name"        : "Dagon'hai hat (or)",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 27125,
+    "name"        : "Dagon'hai robe top (or)",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 27127,
+    "name"        : "Dagon'hai robe bottom (or)",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 27226,
+    "name"        : "Masori mask",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 80},
+      {"type": "skill", "skill": "Defence", "level": 30}
+    ]
+  },
+  {
+    "id"          : 27229,
+    "name"        : "Masori body",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 80},
+      {"type": "skill", "skill": "Defence", "level": 30}
+    ]
+  },
+  {
+    "id"          : 27232,
+    "name"        : "Masori chaps",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 80},
+      {"type": "skill", "skill": "Defence", "level": 30}
+    ]
+  },
+  {
+    "id"          : 27235,
+    "name"        : "Masori mask (f)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 80},
+      {"type": "skill", "skill": "Defence", "level": 80}
+    ]
+  },
+  {
+    "id"          : 27238,
+    "name"        : "Masori body (f)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 80},
+      {"type": "skill", "skill": "Defence", "level": 80}
+    ]
+  },
+  {
+    "id"          : 27241,
+    "name"        : "Masori chaps (f)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 80},
+      {"type": "skill", "skill": "Defence", "level": 80}
+    ]
+  },
+  {
+    "id"          : 27251,
+    "name"        : "Elidinis' ward (f)",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",   "level": 80},
+      {"type": "skill", "skill": "Defence", "level": 80},
+      {"type": "skill", "skill": "Prayer",  "level": 80}
+    ]
+  },
   {"id": 27259, "name": "Icthlarin's shroud (tier 2)", "requirements": []},
+  {
+    "id"          : 27275,
+    "name"        : "Tumeken's shadow#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 85}
+    ]
+  },
+  {
+    "id"          : 27277,
+    "name"        : "Tumeken's shadow#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 85}
+    ]
+  },
+  {
+    "id"          : 27287,
+    "name"        : "Keris partisan of corruption",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 80}
+    ]
+  },
   {
     "id"          : 27291,
     "name"        : "Keris partisan of the sun",
@@ -12814,9 +16842,112 @@
   },
   {"id": 27370, "name": "Mask of rebirth", "requirements": []},
   {"id": 27479, "name": "Witch boots", "requirements": []},
+  {
+    "id"          : 27550,
+    "name"        : "Ghommal's avernic defender 5#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 70}
+    ]
+  },
+  {
+    "id"          : 27552,
+    "name"        : "Ghommal's avernic defender 6#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 70}
+    ]
+  },
   {"id": 27564, "name": "Santa's list", "requirements": []},
   {"id": 27572, "name": "Nutcracker top", "requirements": []},
   {"id": 27574, "name": "Nutcracker trousers", "requirements": []},
+  {
+    "id"          : 27610,
+    "name"        : "Venator bow#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 27612,
+    "name"        : "Venator bow#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 27624,
+    "name"        : "Ancient sceptre#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",    "level": 70                                 },
+      {"type": "skill", "skill": "Strength", "level": 60                                 },
+      {"type": "skill", "skill": "Attack",   "level": 50                                 },
+      {"type": "quest",                                   "quest": "SECRETS_OF_THE_NORTH"}
+    ]
+  },
+  {
+    "id"          : 27652,
+    "name"        : "Webweaver bow#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 70}
+    ]
+  },
+  {
+    "id"          : 27655,
+    "name"        : "Webweaver bow#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 70}
+    ]
+  },
+  {
+    "id"          : 27657,
+    "name"        : "Ursine chainmace#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 70}
+    ]
+  },
+  {
+    "id"          : 27660,
+    "name"        : "Ursine chainmace#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 70}
+    ]
+  },
+  {
+    "id"          : 27662,
+    "name"        : "Accursed sceptre#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 70}
+    ]
+  },
+  {
+    "id"          : 27665,
+    "name"        : "Accursed sceptre#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 70}
+    ]
+  },
+  {
+    "id"          : 27676,
+    "name"        : "Accursed sceptre (a)#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 70}
+    ]
+  },
+  {
+    "id"          : 27679,
+    "name"        : "Accursed sceptre (a)#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 70}
+    ]
+  },
+  {
+    "id"          : 27690,
+    "name"        : "Voidwaker",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75}
+    ]
+  },
   {
     "id"          : 27741,
     "name"        : "Crystal helm (Trahaearn)",
@@ -12827,6 +16958,20 @@
     ]
   },
   {"id": 27783, "name": "Diamond speedrun trophy", "requirements": []},
+  {
+    "id"          : 27785,
+    "name"        : "Thammaron's sceptre (a)#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 60}
+    ]
+  },
+  {
+    "id"          : 27788,
+    "name"        : "Thammaron's sceptre (a)#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 60}
+    ]
+  },
   {"id": 27818, "name": "Gnome child plush", "requirements": []},
   {"id": 27822, "name": "Oldschool jumper", "requirements": []},
   {
@@ -12857,6 +17002,7 @@
       {"type": "skill", "skill": "Attack", "level": 70}
     ]
   },
+  {"id": 27871, "name": "Giant bronze dagger", "requirements": []},
   {
     "id"          : 28059,
     "name"        : "Dragon sq shield (cr)",
@@ -12865,11 +17011,216 @@
       {"type": "quest",                                  "quest": "LEGENDS_QUEST"}
     ]
   },
+  {"id": 28196, "name": "Bronze felling axe", "requirements": []},
+  {"id": 28199, "name": "Iron felling axe", "requirements": []},
   {
     "id"          : 28202,
     "name"        : "Steel felling axe",
     "requirements": [
       {"type": "skill", "skill": "Attack", "level": 5}
+    ]
+  },
+  {
+    "id"          : 28205,
+    "name"        : "Black felling axe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 10}
+    ]
+  },
+  {
+    "id"          : 28208,
+    "name"        : "Mithril felling axe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 20}
+    ]
+  },
+  {
+    "id"          : 28211,
+    "name"        : "Adamant felling axe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 30}
+    ]
+  },
+  {
+    "id"          : 28214,
+    "name"        : "Rune felling axe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 40}
+    ]
+  },
+  {
+    "id"          : 28217,
+    "name"        : "Dragon felling axe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
+    "id"          : 28220,
+    "name"        : "Crystal felling axe#Active",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70},
+      {"type": "skill", "skill": "Agility", "level": 50}
+    ]
+  },
+  {
+    "id"          : 28223,
+    "name"        : "Crystal felling axe#Inactive",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",  "level": 70},
+      {"type": "skill", "skill": "Agility", "level": 50}
+    ]
+  },
+  {
+    "id"          : 28226,
+    "name"        : "3rd Age felling axe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 65}
+    ]
+  },
+  {
+    "id"          : 28238,
+    "name"        : "Blood ancient sceptre#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",    "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 60},
+      {"type": "skill", "skill": "Attack",   "level": 50}
+    ]
+  },
+  {
+    "id"          : 28240,
+    "name"        : "Smoke ancient sceptre#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",    "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 60},
+      {"type": "skill", "skill": "Attack",   "level": 50}
+    ]
+  },
+  {
+    "id"          : 28242,
+    "name"        : "Ice ancient sceptre#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",    "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 60},
+      {"type": "skill", "skill": "Attack",   "level": 50}
+    ]
+  },
+  {
+    "id"          : 28244,
+    "name"        : "Shadow ancient sceptre#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",    "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 60},
+      {"type": "skill", "skill": "Attack",   "level": 50}
+    ]
+  },
+  {
+    "id"          : 28260,
+    "name"        : "Blood ancient sceptre#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",    "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 60},
+      {"type": "skill", "skill": "Attack",   "level": 50}
+    ]
+  },
+  {
+    "id"          : 28262,
+    "name"        : "Ice ancient sceptre#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",    "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 60},
+      {"type": "skill", "skill": "Attack",   "level": 50}
+    ]
+  },
+  {
+    "id"          : 28264,
+    "name"        : "Smoke ancient sceptre#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",    "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 60},
+      {"type": "skill", "skill": "Attack",   "level": 50}
+    ]
+  },
+  {
+    "id"          : 28266,
+    "name"        : "Shadow ancient sceptre#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",    "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 60},
+      {"type": "skill", "skill": "Attack",   "level": 50}
+    ]
+  },
+  {
+    "id"          : 28307,
+    "name"        : "Ultor ring",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+        "note" : "Vardorvis must have been killed once"
+      }
+    ]
+  },
+  {
+    "id"          : 28310,
+    "name"        : "Venator ring",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+        "note" : "The Leviathan must have been killed once"
+      }
+    ]
+  },
+  {
+    "id"          : 28313,
+    "name"        : "Magus ring",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+        "note" : "Duke Sucellus must have been killed once"
+      }
+    ]
+  },
+  {
+    "id"          : 28316,
+    "name"        : "Bellator ring",
+    "requirements": [
+      {
+        "type" : "quest",
+        "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+        "note" : "The Whisperer must have been killed once"
+      }
+    ]
+  },
+  {
+    "id"          : 28327,
+    "name"        : "Ring of shadows#Charged",
+    "requirements": [
+      {"type": "quest", "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE"}
+    ]
+  },
+  {
+    "id"          : 28329,
+    "name"        : "Ring of shadows#Uncharged",
+    "requirements": [
+      {"type": "quest", "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE"}
+    ]
+  },
+  {
+    "id"          : 28338,
+    "name"        : "Soulreaper axe",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 80}
+    ]
+  },
+  {
+    "id"          : 28583,
+    "name"        : "Warped sceptre#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 62}
     ]
   },
   {
@@ -12898,10 +17249,151 @@
   {"id": 28712, "name": "Trailblazer reloaded headband (t1)", "requirements": []},
   {"id": 28753, "name": "Trailblazer reloaded rune trophy", "requirements": []},
   {
+    "id"          : 28792,
+    "name"        : "Bone mace",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 50}
+    ]
+  },
+  {
+    "id"          : 28794,
+    "name"        : "Bone shortbow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 28796,
+    "name"        : "Bone staff",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 50}
+    ]
+  },
+  {
     "id"          : 28810,
     "name"        : "Zombie axe",
     "requirements": [
       {"type": "skill", "skill": "Attack", "level": 65}
+    ]
+  },
+  {
+    "id"          : 28828,
+    "name"        : "Blessed Dizana's quiver#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 75                                },
+      {"type": "quest",                                 "quest": "CHILDREN_OF_THE_SUN"}
+    ]
+  },
+  {
+    "id"          : 28830,
+    "name"        : "Dizana's max cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 28834,
+    "name"        : "Tecu salamander",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 80},
+      {"type": "skill", "skill": "Magic",  "level": 80},
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 28837,
+    "name"        : "Irit tar",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 28869,
+    "name"        : "Hunters' sunlight crossbow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 66},
+      {"type": "skill", "skill": "Hunter", "level": 50}
+    ]
+  },
+  {
+    "id"          : 28872,
+    "name"        : "Sunlight antler bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 66}
+    ]
+  },
+  {
+    "id"          : 28878,
+    "name"        : "Moonlight antler bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 66}
+    ]
+  },
+  {
+    "id"          : 28902,
+    "name"        : "Dizana's max cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 28919,
+    "name"        : "Tonalztics of Ralos#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 75}
+    ]
+  },
+  {
+    "id"          : 28922,
+    "name"        : "Tonalztics of Ralos#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 75}
     ]
   },
   {
@@ -12920,6 +17412,20 @@
     ]
   },
   {
+    "id"          : 28947,
+    "name"        : "Dizana's quiver#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 75}
+    ]
+  },
+  {
+    "id"          : 28951,
+    "name"        : "Dizana's quiver#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 75}
+    ]
+  },
+  {
     "id"          : 28955,
     "name"        : "Blessed dizana's quiver",
     "requirements": [
@@ -12928,11 +17434,60 @@
     ]
   },
   {
+    "id"          : 28988,
+    "name"        : "Blue Moon spear",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 70},
+      {"type": "skill", "skill": "Magic",  "level": 75}
+    ]
+  },
+  {
+    "id"          : 28997,
+    "name"        : "Dual macuahuitl",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 70},
+      {"type": "skill", "skill": "Strength", "level": 75}
+    ]
+  },
+  {
+    "id"          : 29000,
+    "name"        : "Eclipse atlatl",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",   "level": 75},
+      {"type": "skill", "skill": "Strength", "level": 50},
+      {"type": "skill", "skill": "Attack",   "level": 50}
+    ]
+  },
+  {
+    "id"          : 29004,
+    "name"        : "Eclipse Moon chestplate#New",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 50},
+      {"type": "skill", "skill": "Ranged",  "level": 75}
+    ]
+  },
+  {
     "id"          : 29007,
     "name"        : "Eclipse moon tassets",
     "requirements": [
       {"type": "skill", "skill": "Ranged",  "level": 75},
       {"type": "skill", "skill": "Defence", "level": 50}
+    ]
+  },
+  {
+    "id"          : 29010,
+    "name"        : "Eclipse Moon helm#New",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 50},
+      {"type": "skill", "skill": "Ranged",  "level": 75}
+    ]
+  },
+  {
+    "id"          : 29013,
+    "name"        : "Blue Moon chestplate#New",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 50},
+      {"type": "skill", "skill": "Magic",   "level": 75}
     ]
   },
   {
@@ -12951,7 +17506,127 @@
       {"type": "skill", "skill": "Defence", "level": 50}
     ]
   },
+  {
+    "id"          : 29022,
+    "name"        : "Blood Moon chestplate#New",
+    "requirements": [
+      {"type": "skill", "skill": "Defence",  "level": 50},
+      {"type": "skill", "skill": "Strength", "level": 75}
+    ]
+  },
+  {
+    "id"          : 29025,
+    "name"        : "Blood Moon tassets#New",
+    "requirements": [
+      {"type": "skill", "skill": "Defence",  "level": 50},
+      {"type": "skill", "skill": "Strength", "level": 75}
+    ]
+  },
+  {
+    "id"          : 29028,
+    "name"        : "Blood Moon helm#New",
+    "requirements": [
+      {"type": "skill", "skill": "Defence",  "level": 50},
+      {"type": "skill", "skill": "Strength", "level": 75}
+    ]
+  },
+  {
+    "id"          : 29084,
+    "name"        : "Sulphur blades",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 55}
+    ]
+  },
+  {
+    "id"          : 29280,
+    "name"        : "Mixed hide top",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 50}
+    ]
+  },
+  {
+    "id"          : 29283,
+    "name"        : "Mixed hide legs",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 29286,
+    "name"        : "Mixed hide boots",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 50}
+    ]
+  },
+  {
+    "id"          : 29289,
+    "name"        : "Mixed hide cape",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 60},
+      {"type": "skill", "skill": "Defence", "level": 50}
+    ]
+  },
+  {
+    "id"          : 29305,
+    "name"        : "Hunter's spear",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",   "level": 55},
+      {"type": "skill", "skill": "Strength", "level": 30}
+    ]
+  },
   {"id": 29437, "name": "Egg priest robe", "requirements": []},
+  {
+    "id"          : 29566,
+    "name"        : "Dark squall hood",
+    "requirements": [
+      {"type": "quest", "quest": "WHILE_GUTHIX_SLEEPS"}
+    ]
+  },
+  {
+    "id"          : 29568,
+    "name"        : "Dark squall robe top",
+    "requirements": [
+      {"type": "quest", "quest": "WHILE_GUTHIX_SLEEPS"}
+    ]
+  },
+  {
+    "id"          : 29570,
+    "name"        : "Dark squall robe bottom",
+    "requirements": [
+      {"type": "quest", "quest": "WHILE_GUTHIX_SLEEPS"}
+    ]
+  },
+  {
+    "id"          : 29577,
+    "name"        : "Burning claws",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 60}
+    ]
+  },
+  {
+    "id"          : 29589,
+    "name"        : "Emberlight",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 77}
+    ]
+  },
+  {
+    "id"          : 29591,
+    "name"        : "Scorching bow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 77}
+    ]
+  },
+  {
+    "id"          : 29594,
+    "name"        : "Purging staff",
+    "requirements": [
+      {"type": "skill", "skill": "Magic",  "level": 77},
+      {"type": "skill", "skill": "Attack", "level": 50}
+    ]
+  },
   {
     "id"          : 29607,
     "name"        : "Voidwaker (deadman)",
@@ -12968,6 +17643,21 @@
     ]
   },
   {
+    "id"          : 29796,
+    "name"        : "Noxious halberd",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 80}
+    ]
+  },
+  {
+    "id"          : 29801,
+    "name"        : "Amulet of rancour",
+    "requirements": [
+      {"type": "skill", "skill": "Hitpoints", "level": 90}
+    ]
+  },
+  {"id": 29806, "name": "Aranea boots", "requirements": []},
+  {
     "id"          : 29818,
     "name"        : "Araxyte slayer helmet (i)",
     "note"        : "Nightmare zones",
@@ -12976,15 +17666,89 @@
     ]
   },
   {
+    "id"          : 29889,
+    "name"        : "Glacial temotli",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 55}
+    ]
+  },
+  {"id": 29892, "name": "Pendant of Ates#Inert", "requirements": []},
+  {
     "id"          : 29933,
     "name"        : "Snake mask",
     "requirements": [
       {"type": "quest", "quest": "DEATH_ON_THE_ISLE"}
     ]
   },
+  {
+    "id"          : 30064,
+    "name"        : "Tome of Earth#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 50}
+    ]
+  },
+  {
+    "id"          : 30066,
+    "name"        : "Tome of Earth#Empty",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 50}
+    ]
+  },
+  {
+    "id"          : 30070,
+    "name"        : "Dragon hunter wand",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 65}
+    ]
+  },
+  {
+    "id"          : 30073,
+    "name"        : "Hueycoatl hide coif",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 40},
+      {"type": "skill", "skill": "Ranged",  "level": 70}
+    ]
+  },
+  {
+    "id"          : 30076,
+    "name"        : "Hueycoatl hide body",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",  "level": 70},
+      {"type": "skill", "skill": "Defence", "level": 40}
+    ]
+  },
+  {
+    "id"          : 30079,
+    "name"        : "Hueycoatl hide chaps",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 70}
+    ]
+  },
+  {
+    "id"          : 30082,
+    "name"        : "Hueycoatl hide vambraces",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 70}
+    ]
+  },
   {"id": 30111, "name": "Helmet of the moon", "requirements": []},
   {"id": 30260, "name": "Yellow pumpkin", "requirements": []},
   {"id": 30296, "name": "Powder grey pumpkin", "requirements": []},
+  {
+    "id"          : 30305,
+    "name"        : "Arclight#Inactive",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75}
+    ]
+  },
+  {
+    "id"          : 30321,
+    "name"        : "Zombie helmet",
+    "requirements": [
+      {"type": "skill", "skill": "Defence",  "level": 50},
+      {"type": "skill", "skill": "Strength", "level": 50}
+    ]
+  },
   {
     "id"          : 30342,
     "name"        : "Infernal harpoon (or) (Trailblazer Reloaded)",
@@ -13038,6 +17802,34 @@
   {"id": 30599, "name": "Iron staff of collection", "requirements": []},
   {"id": 30601, "name": "Steel staff of collection", "requirements": []},
   {
+    "id"          : 30634,
+    "name"        : "Twinflame staff",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 60}
+    ]
+  },
+  {
+    "id"          : 30750,
+    "name"        : "Oathplate helm",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 78}
+    ]
+  },
+  {
+    "id"          : 30753,
+    "name"        : "Oathplate chest",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 78}
+    ]
+  },
+  {
+    "id"          : 30756,
+    "name"        : "Oathplate legs",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 78}
+    ]
+  },
+  {
     "id"          : 30759,
     "name"        : "Soulflame horn",
     "requirements": [
@@ -13072,6 +17864,13 @@
     ]
   },
   {
+    "id"          : 30957,
+    "name"        : "Earthbound tecpatl",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 55}
+    ]
+  },
+  {
     "id"          : 31043,
     "name"        : "Fletching knife",
     "requirements": [
@@ -13079,6 +17878,83 @@
     ]
   },
   {"id": 31049, "name": "Redwood hiking staff", "requirements": []},
+  {
+    "id"          : 31081,
+    "name"        : "Antler guard",
+    "requirements": [
+      {"type": "skill", "skill": "Prayer", "level": 50}
+    ]
+  },
+  {
+    "id"          : 31088,
+    "name"        : "Avernic treads",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",   "level": 80},
+      {"type": "skill", "skill": "Defence",  "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 80},
+      {"type": "skill", "skill": "Magic",    "level": 80}
+    ]
+  },
+  {
+    "id"          : 31091,
+    "name"        : "Avernic treads (pr)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",   "level": 80},
+      {"type": "skill", "skill": "Defence",  "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 80},
+      {"type": "skill", "skill": "Magic",    "level": 80}
+    ]
+  },
+  {
+    "id"          : 31092,
+    "name"        : "Avernic treads (pe)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",   "level": 80},
+      {"type": "skill", "skill": "Defence",  "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 80},
+      {"type": "skill", "skill": "Magic",    "level": 80}
+    ]
+  },
+  {
+    "id"          : 31093,
+    "name"        : "Avernic treads (et)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",   "level": 80},
+      {"type": "skill", "skill": "Defence",  "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 80},
+      {"type": "skill", "skill": "Magic",    "level": 80}
+    ]
+  },
+  {
+    "id"          : 31094,
+    "name"        : "Avernic treads (pr)(pe)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",   "level": 80},
+      {"type": "skill", "skill": "Defence",  "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 80},
+      {"type": "skill", "skill": "Magic",    "level": 80}
+    ]
+  },
+  {
+    "id"          : 31095,
+    "name"        : "Avernic treads (pr)(et)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",   "level": 80},
+      {"type": "skill", "skill": "Defence",  "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 80},
+      {"type": "skill", "skill": "Magic",    "level": 80}
+    ]
+  },
+  {
+    "id"          : 31096,
+    "name"        : "Avernic treads (pe)(et)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged",   "level": 80},
+      {"type": "skill", "skill": "Defence",  "level": 80},
+      {"type": "skill", "skill": "Strength", "level": 80},
+      {"type": "skill", "skill": "Magic",    "level": 80}
+    ]
+  },
   {
     "id"          : 31097,
     "name"        : "Avernic treads (max)",
@@ -13090,6 +17966,13 @@
     ]
   },
   {
+    "id"          : 31106,
+    "name"        : "Confliction gauntlets",
+    "requirements": [
+      {"type": "skill", "skill": "Hitpoints", "level": 90}
+    ]
+  },
+  {
     "id"          : 31113,
     "name"        : "Eye of ayak",
     "requirements": [
@@ -13097,7 +17980,63 @@
       {"type": "quest", "quest": "THE_FINAL_DAWN", "note": "Completion of delve level 3 and higher"}
     ]
   },
+  {
+    "id"          : 31115,
+    "name"        : "Eye of Ayak#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 83}
+    ]
+  },
   {"id": 31231, "name": "Grim reaper bottoms", "requirements": []},
+  {
+    "id"          : 31248,
+    "name"        : "Belle's folly",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 65}
+    ]
+  },
+  {
+    "id"          : 31575,
+    "name"        : "Camphor blowpipe#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 45}
+    ]
+  },
+  {
+    "id"          : 31577,
+    "name"        : "Camphor blowpipe#Empty",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 45}
+    ]
+  },
+  {
+    "id"          : 31579,
+    "name"        : "Ironwood blowpipe#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 55}
+    ]
+  },
+  {
+    "id"          : 31581,
+    "name"        : "Ironwood blowpipe#Empty",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 55}
+    ]
+  },
+  {
+    "id"          : 31583,
+    "name"        : "Rosewood blowpipe#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
+  {
+    "id"          : 31585,
+    "name"        : "Rosewood blowpipe#Empty",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 65}
+    ]
+  },
   {
     "id"          : 31736,
     "name"        : "Storm cruiser's hat",
@@ -13118,5 +18057,282 @@
     "requirements": [
       {"type": "skill", "skill": "Ranged", "level": 60}
     ]
-  }
+  },
+  {
+    "id"          : 33035,
+    "name"        : "Toxic staff (Deadman)#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75},
+      {"type": "skill", "skill": "Magic",  "level": 75}
+    ]
+  },
+  {
+    "id"          : 33036,
+    "name"        : "Toxic staff (Deadman)#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75},
+      {"type": "skill", "skill": "Magic",  "level": 75}
+    ]
+  },
+  {"id": 33101, "name": "Mooleta", "requirements": []},
+  {
+    "id"          : 33323,
+    "name"        : "Trident of the Seas (o)#Fully charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {"id": 33553, "name": "Seeking bronze arrow", "requirements": []},
+  {"id": 33559, "name": "Seeking iron arrow", "requirements": []},
+  {
+    "id"          : 33565,
+    "name"        : "Seeking steel arrow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 5}
+    ]
+  },
+  {
+    "id"          : 33571,
+    "name"        : "Seeking mithril arrow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 20}
+    ]
+  },
+  {
+    "id"          : 33577,
+    "name"        : "Seeking adamant arrow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 30}
+    ]
+  },
+  {
+    "id"          : 33583,
+    "name"        : "Seeking rune arrow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 40}
+    ]
+  },
+  {
+    "id"          : 33589,
+    "name"        : "Seeking amethyst arrow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 33595,
+    "name"        : "Seeking dragon arrow",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 60}
+    ]
+  },
+  {
+    "id"          : 33601,
+    "name"        : "Seeking broad arrows",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 33631,
+    "name"        : "Crimson kisten",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",   "level": 60},
+      {"type": "skill", "skill": "Strength", "level": 85}
+    ]
+  },
+  {
+    "id"          : 33639,
+    "name"        : "Necklace of rupture",
+    "requirements": [
+      {"type": "skill", "skill": "Hitpoints", "level": 90}
+    ]
+  },
+  {
+    "id"          : 33716,
+    "name"        : "Blisterwood stake",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 50}
+    ]
+  },
+  {
+    "id"          : 33718,
+    "name"        : "Hallowed flail",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 50}
+    ]
+  },
+  {
+    "id"          : 33722,
+    "name"        : "Sunspear",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 50}
+    ]
+  },
+  {
+    "id"          : 34027,
+    "name"        : "Hallowfell",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 75}
+    ]
+  },
+  {"id": 34401, "name": "Necklace of Fangs", "requirements": []},
+  {
+    "id"          : 34407,
+    "name"        : "Amulet of air",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 59}
+    ]
+  },
+  {
+    "id"          : 34413,
+    "name"        : "Amulet of water",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 59}
+    ]
+  },
+  {
+    "id"          : 34419,
+    "name"        : "Amulet of earth",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 59}
+    ]
+  },
+  {
+    "id"          : 34425,
+    "name"        : "Amulet of fire",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 59}
+    ]
+  },
+  {
+    "id"          : 34428,
+    "name"        : "Elemental amulet",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 59}
+    ]
+  },
+  {
+    "id"          : 34625,
+    "name"        : "Imbued ancient max cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Attack",       "level": 99},
+      {"type": "skill", "skill": "Defence",      "level": 99},
+      {"type": "skill", "skill": "Strength",     "level": 99},
+      {"type": "skill", "skill": "Hitpoints",    "level": 99},
+      {"type": "skill", "skill": "Ranged",       "level": 99},
+      {"type": "skill", "skill": "Prayer",       "level": 99},
+      {"type": "skill", "skill": "Magic",        "level": 99},
+      {"type": "skill", "skill": "Cooking",      "level": 99},
+      {"type": "skill", "skill": "Woodcutting",  "level": 99},
+      {"type": "skill", "skill": "Fletching",    "level": 99},
+      {"type": "skill", "skill": "Fishing",      "level": 99},
+      {"type": "skill", "skill": "Firemaking",   "level": 99},
+      {"type": "skill", "skill": "Crafting",     "level": 99},
+      {"type": "skill", "skill": "Smithing",     "level": 99},
+      {"type": "skill", "skill": "Mining",       "level": 99},
+      {"type": "skill", "skill": "Herblore",     "level": 99},
+      {"type": "skill", "skill": "Agility",      "level": 99},
+      {"type": "skill", "skill": "Thieving",     "level": 99},
+      {"type": "skill", "skill": "Slayer",       "level": 99},
+      {"type": "skill", "skill": "Farming",      "level": 99},
+      {"type": "skill", "skill": "Runecrafting", "level": 99},
+      {"type": "skill", "skill": "Hunter",       "level": 99},
+      {"type": "skill", "skill": "Construction", "level": 99},
+      {"type": "skill", "skill": "Sailing",      "level": 99}
+    ]
+  },
+  {
+    "id"          : 34633,
+    "name"        : "Imbued ancient cape#Normal",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 34635,
+    "name"        : "Imbued ancient cape#Broken",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 75}
+    ]
+  },
+  {
+    "id"          : 34681,
+    "name"        : "Ascension crossbows",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 34684,
+    "name"        : "Ascension bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 34690,
+    "name"        : "Diamond ascension bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 34696,
+    "name"        : "Diamond ascension bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 34702,
+    "name"        : "Onyx ascension bolts",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 34708,
+    "name"        : "Onyx ascension bolts (e)",
+    "requirements": [
+      {"type": "skill", "skill": "Ranged", "level": 80}
+    ]
+  },
+  {
+    "id"          : 34715,
+    "name"        : "Obligator#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 85}
+    ]
+  },
+  {
+    "id"          : 34717,
+    "name"        : "Obligator#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Attack", "level": 85}
+    ]
+  },
+  {
+    "id"          : 34719,
+    "name"        : "Rondache",
+    "requirements": [
+      {"type": "skill", "skill": "Defence", "level": 80}
+    ]
+  },
+  {
+    "id"          : 34725,
+    "name"        : "Zorya's tome#Charged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 85}
+    ]
+  },
+  {
+    "id"          : 34727,
+    "name"        : "Zorya's tome#Uncharged",
+    "requirements": [
+      {"type": "skill", "skill": "Magic", "level": 85}
+    ]
+  },
+  {"id": 34766, "name": "Painted shortsword", "requirements": []},
+  {"id": 34772, "name": "Painted shortbow", "requirements": []}
 ]

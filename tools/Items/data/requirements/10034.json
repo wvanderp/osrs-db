@@ -1,0 +1,7 @@
+{
+  "id"          : 10034,
+  "name"        : "Red chinchompa",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 55}
+  ]
+}

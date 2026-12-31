@@ -1,0 +1,7 @@
+{
+  "id"          : 29084,
+  "name"        : "Sulphur blades",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 55}
+  ]
+}

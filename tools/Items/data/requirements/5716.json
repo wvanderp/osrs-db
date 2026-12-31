@@ -1,0 +1,7 @@
+{
+  "id"          : 5716,
+  "name"        : "Dragon spear#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60}
+  ]
+}

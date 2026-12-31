@@ -1,0 +1,7 @@
+{
+  "id"          : 22804,
+  "name"        : "Dragon knife#Unpoisoned",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 60}
+  ]
+}

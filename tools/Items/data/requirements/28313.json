@@ -1,0 +1,11 @@
+{
+  "id"          : 28313,
+  "name"        : "Magus ring",
+  "requirements": [
+    {
+      "type" : "quest",
+      "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+      "note" : "Duke Sucellus must have been killed once"
+    }
+  ]
+}

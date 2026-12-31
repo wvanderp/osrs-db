@@ -1,0 +1,7 @@
+{
+  "id"          : 19547,
+  "name"        : "Necklace of anguish",
+  "requirements": [
+    {"type": "skill", "skill": "Hitpoints", "level": 75}
+  ]
+}

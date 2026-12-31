@@ -1,0 +1,7 @@
+{
+  "id"          : 13123,
+  "name"        : "Ardougne cloak 3",
+  "requirements": [
+    {"type": "diary", "diary": "ARDOUGNE_HARD"}
+  ]
+}

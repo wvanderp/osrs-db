@@ -1,0 +1,8 @@
+{
+  "id"          : 25867,
+  "name"        : "Bow of Faerdhinen (c)",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",  "level": 80},
+    {"type": "skill", "skill": "Agility", "level": 70}
+  ]
+}

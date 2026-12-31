@@ -1,0 +1,7 @@
+{
+  "id"          : 1225,
+  "name"        : "Mithril dagger#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 20}
+  ]
+}

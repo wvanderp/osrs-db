@@ -1,0 +1,8 @@
+{
+  "id"          : 22441,
+  "name"        : "Avernic defender#Broken",
+  "requirements": [
+    {"type": "skill", "skill": "Attack",  "level": 70},
+    {"type": "skill", "skill": "Defence", "level": 70}
+  ]
+}

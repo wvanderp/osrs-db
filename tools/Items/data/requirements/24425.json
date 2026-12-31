@@ -1,0 +1,8 @@
+{
+  "id"          : 24425,
+  "name"        : "Eldritch Nightmare staff",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",     "level": 82},
+    {"type": "skill", "skill": "Hitpoints", "level": 50}
+  ]
+}

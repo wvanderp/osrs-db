@@ -1,0 +1,7 @@
+{
+  "id"          : 29591,
+  "name"        : "Scorching bow",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 77}
+  ]
+}

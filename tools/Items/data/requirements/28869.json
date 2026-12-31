@@ -1,0 +1,8 @@
+{
+  "id"          : 28869,
+  "name"        : "Hunters' sunlight crossbow",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 66},
+    {"type": "skill", "skill": "Hunter", "level": 50}
+  ]
+}

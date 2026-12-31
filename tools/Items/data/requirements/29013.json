@@ -1,0 +1,8 @@
+{
+  "id"          : 29013,
+  "name"        : "Blue Moon chestplate#New",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 50},
+    {"type": "skill", "skill": "Magic",   "level": 75}
+  ]
+}
