@@ -1,5 +1,6 @@
 import { AmenitiesTool } from "../tools/Amenities/AmenitiesTool";
 import { CollisionMapTool } from "../tools/CollisionMap/CollisionMapTool";
+import { CombatTool } from "../tools/Combat/CombatTool";
 import { DiariesTool } from "../tools/Diaries/DiariesTool";
 import { ItemsTool } from "../tools/Items/ItemsTool";
 import { NpcsTool } from "../tools/Npcs/NpcsTool";
@@ -31,6 +32,7 @@ export const tools: Tool[] = [
   ObjectLocationsTool,
   AmenitiesTool,
   ItemsTool,
+  CombatTool,
   QuestsTool,
   CollisionMapTool,
   DiariesTool,

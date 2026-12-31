@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type"   : "array",
+  "items"  : {
+    "type"                : "object",
+    "properties"          : {
+      "name"     : {"type": "string", "minLength": 1},
+      "spellbook": {
+        "type": "string",
+        "enum": ["standard", "ancient", "lunar", "arceuus"]
+      },
+      "element"  : {
+        "anyOf": [
+          { "type": "string", "enum": ["air", "water", "earth", "fire"] },
+          { "type": "null"                                              }
+        ]
+      },
+      "level"    : {"type": "integer", "minimum": 1, "maximum": 99, "description": "Magic level needed to cast"},
+      "maxHit"   : {
+        "type"       : "integer",
+        "minimum"    : 0,
+        "maximum"    : 9007199254740991,
+        "description": "Base max hit at the casting level, 0 if it deals no damage or scales with level (Magic Dart)"
+      }
+    },
+    "required"            : ["name", "spellbook", "element", "level", "maxHit"],
+    "additionalProperties": false
+  }
+}

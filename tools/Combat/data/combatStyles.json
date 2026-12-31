@@ -1,0 +1,287 @@
+[
+  {
+    "category": "2h Sword",
+    "styles": [
+      {"name": "Chop", "type": "slash", "stance": "Accurate"},
+      {"name": "Slash", "type": "slash", "stance": "Aggressive"},
+      {"name": "Smash", "type": "crush", "stance": "Aggressive"},
+      {"name": "Block", "type": "slash", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Axe",
+    "styles": [
+      {"name": "Chop", "type": "slash", "stance": "Accurate"},
+      {"name": "Hack", "type": "slash", "stance": "Aggressive"},
+      {"name": "Smash", "type": "crush", "stance": "Aggressive"},
+      {"name": "Block", "type": "slash", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Banner",
+    "styles": [
+      {"name": "Lunge", "type": "stab", "stance": "Accurate"},
+      {"name": "Swipe", "type": "slash", "stance": "Aggressive"},
+      {"name": "Pound", "type": "crush", "stance": "Controlled"},
+      {"name": "Block", "type": "stab", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Bladed Staff",
+    "styles": [
+      {"name": "Jab", "type": "stab", "stance": "Accurate"},
+      {"name": "Swipe", "type": "slash", "stance": "Aggressive"},
+      {"name": "Fend", "type": "crush", "stance": "Defensive"},
+      {"name": "Spell", "type": "magic", "stance": "Defensive Autocast"},
+      {"name": "Spell", "type": "magic", "stance": "Autocast"}
+    ]
+  },
+  {
+    "category": "Blaster",
+    "styles": [
+      {"name": "Explosive", "type": null, "stance": null},
+      {"name": "Flamer", "type": null, "stance": null}
+    ]
+  },
+  {
+    "category": "Bludgeon",
+    "styles": [
+      {"name": "Pound", "type": "crush", "stance": "Aggressive"},
+      {"name": "Pummel", "type": "crush", "stance": "Aggressive"},
+      {"name": "Smash", "type": "crush", "stance": "Aggressive"}
+    ]
+  },
+  {
+    "category": "Blunt",
+    "styles": [
+      {"name": "Pound", "type": "crush", "stance": "Accurate"},
+      {"name": "Pummel", "type": "crush", "stance": "Aggressive"},
+      {"name": "Block", "type": "crush", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Bow",
+    "styles": [
+      {"name": "Accurate", "type": "ranged", "stance": "Accurate"},
+      {"name": "Rapid", "type": "ranged", "stance": "Rapid"},
+      {"name": "Longrange", "type": "ranged", "stance": "Longrange"}
+    ]
+  },
+  {
+    "category": "Bulwark",
+    "styles": [
+      {"name": "Pummel", "type": "crush", "stance": "Accurate"},
+      {"name": "Block", "type": null, "stance": null}
+    ]
+  },
+  {
+    "category": "Chinchompas",
+    "styles": [
+      {"name": "Short fuse", "type": "ranged", "stance": "Accurate"},
+      {"name": "Medium fuse", "type": "ranged", "stance": "Rapid"},
+      {"name": "Long fuse", "type": "ranged", "stance": "Longrange"}
+    ]
+  },
+  {
+    "category": "Claw",
+    "styles": [
+      {"name": "Chop", "type": "slash", "stance": "Accurate"},
+      {"name": "Slash", "type": "slash", "stance": "Aggressive"},
+      {"name": "Lunge", "type": "stab", "stance": "Controlled"},
+      {"name": "Block", "type": "slash", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Crossbow",
+    "styles": [
+      {"name": "Accurate", "type": "ranged", "stance": "Accurate"},
+      {"name": "Rapid", "type": "ranged", "stance": "Rapid"},
+      {"name": "Longrange", "type": "ranged", "stance": "Longrange"}
+    ]
+  },
+  {
+    "category": "Extending Chain Mace",
+    "styles": [
+      {"name": "Thrust", "type": "crush", "stance": "Accurate"},
+      {"name": "Thrust", "type": "crush", "stance": "Aggressive"},
+      {"name": "Smash", "type": "crush", "stance": "Aggressive"}
+    ]
+  },
+  {
+    "category": "Flail",
+    "styles": [
+      {"name": "Chop", "type": "slash", "stance": "Accurate"},
+      {"name": "Slash", "type": "slash", "stance": "Aggressive"},
+      {"name": "Block", "type": "slash", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Gun",
+    "styles": [
+      {"name": "Aim and Fire", "type": null, "stance": null},
+      {"name": "Kick", "type": "crush", "stance": "Aggressive"}
+    ]
+  },
+  {
+    "category": "Multi-Melee",
+    "styles": [
+      {"name": "Poke", "type": "stab", "stance": "Accurate"},
+      {"name": "Slash", "type": "slash", "stance": "Aggressive"},
+      {"name": "Pound", "type": "crush", "stance": "Aggressive"},
+      {"name": "Block", "type": "slash", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Multi-Style",
+    "styles": [
+      {"name": "Melee", "type": "stab", "stance": "Aggressive"},
+      {"name": "Ranged", "type": "ranged", "stance": "Rapid"},
+      {"name": "Magic", "type": "magic", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Partisan",
+    "styles": [
+      {"name": "Stab", "type": "stab", "stance": "Accurate"},
+      {"name": "Lunge", "type": "stab", "stance": "Aggressive"},
+      {"name": "Pound", "type": "crush", "stance": "Aggressive"},
+      {"name": "Block", "type": "stab", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Pickaxe",
+    "styles": [
+      {"name": "Spike", "type": "stab", "stance": "Accurate"},
+      {"name": "Impale", "type": "stab", "stance": "Aggressive"},
+      {"name": "Smash", "type": "crush", "stance": "Aggressive"},
+      {"name": "Block", "type": "stab", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Polearm",
+    "styles": [
+      {"name": "Jab", "type": "stab", "stance": "Controlled"},
+      {"name": "Swipe", "type": "slash", "stance": "Aggressive"},
+      {"name": "Fend", "type": "stab", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Polestaff",
+    "styles": [
+      {"name": "Bash", "type": "crush", "stance": "Accurate"},
+      {"name": "Pound", "type": "crush", "stance": "Aggressive"},
+      {"name": "Block", "type": "crush", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Powered Book",
+    "styles": [
+      {"name": "Accurate", "type": "magic", "stance": "Accurate"},
+      {"name": "Accurate", "type": "magic", "stance": "Accurate"},
+      {"name": "Longrange", "type": "magic", "stance": "Longrange"}
+    ]
+  },
+  {
+    "category": "Powered Staff",
+    "styles": [
+      {"name": "Accurate", "type": "magic", "stance": "Accurate"},
+      {"name": "Accurate", "type": "magic", "stance": "Accurate"},
+      {"name": "Longrange", "type": "magic", "stance": "Longrange"}
+    ]
+  },
+  {
+    "category": "Powered Wand",
+    "styles": [
+      {"name": "Accurate", "type": "magic", "stance": "Accurate"},
+      {"name": "Accurate", "type": "magic", "stance": "Accurate"},
+      {"name": "Longrange", "type": "magic", "stance": "Longrange"}
+    ]
+  },
+  {
+    "category": "Salamander",
+    "styles": [
+      {"name": "Scorch", "type": "slash", "stance": "Aggressive"},
+      {"name": "Flare", "type": "ranged", "stance": "Rapid"},
+      {"name": "Blaze", "type": "magic", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Scythe",
+    "styles": [
+      {"name": "Reap", "type": "slash", "stance": "Accurate"},
+      {"name": "Chop", "type": "slash", "stance": "Aggressive"},
+      {"name": "Jab", "type": "crush", "stance": "Aggressive"},
+      {"name": "Block", "type": "slash", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Slash Sword",
+    "styles": [
+      {"name": "Chop", "type": "slash", "stance": "Accurate"},
+      {"name": "Slash", "type": "slash", "stance": "Aggressive"},
+      {"name": "Lunge", "type": "stab", "stance": "Controlled"},
+      {"name": "Block", "type": "slash", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Spear",
+    "styles": [
+      {"name": "Lunge", "type": "stab", "stance": "Controlled"},
+      {"name": "Swipe", "type": "slash", "stance": "Controlled"},
+      {"name": "Pound", "type": "crush", "stance": "Controlled"},
+      {"name": "Block", "type": "stab", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Spiked",
+    "styles": [
+      {"name": "Pound", "type": "crush", "stance": "Accurate"},
+      {"name": "Pummel", "type": "crush", "stance": "Aggressive"},
+      {"name": "Spike", "type": "stab", "stance": "Controlled"},
+      {"name": "Block", "type": "crush", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Stab Sword",
+    "styles": [
+      {"name": "Stab", "type": "stab", "stance": "Accurate"},
+      {"name": "Lunge", "type": "stab", "stance": "Aggressive"},
+      {"name": "Slash", "type": "slash", "stance": "Aggressive"},
+      {"name": "Block", "type": "stab", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Staff",
+    "styles": [
+      {"name": "Bash", "type": "crush", "stance": "Accurate"},
+      {"name": "Pound", "type": "crush", "stance": "Aggressive"},
+      {"name": "Focus", "type": "crush", "stance": "Defensive"},
+      {"name": "Spell", "type": "magic", "stance": "Defensive Autocast"},
+      {"name": "Spell", "type": "magic", "stance": "Autocast"}
+    ]
+  },
+  {
+    "category": "Thrown",
+    "styles": [
+      {"name": "Accurate", "type": "ranged", "stance": "Accurate"},
+      {"name": "Rapid", "type": "ranged", "stance": "Rapid"},
+      {"name": "Longrange", "type": "ranged", "stance": "Longrange"}
+    ]
+  },
+  {
+    "category": "Unarmed",
+    "styles": [
+      {"name": "Punch", "type": "crush", "stance": "Accurate"},
+      {"name": "Kick", "type": "crush", "stance": "Aggressive"},
+      {"name": "Block", "type": "crush", "stance": "Defensive"}
+    ]
+  },
+  {
+    "category": "Whip",
+    "styles": [
+      {"name": "Flick", "type": "slash", "stance": "Accurate"},
+      {"name": "Lash", "type": "slash", "stance": "Controlled"},
+      {"name": "Deflect", "type": "slash", "stance": "Defensive"}
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type"   : "array",
+  "items"  : {
+    "type"                : "object",
+    "properties"          : {
+      "id"            : {"type": "integer", "minimum": 0, "maximum": 9007199254740991, "description": "The item's ID"},
+      "name"          : {"type": "string", "minLength": 1, "description": "The item's wiki page name"},
+      "version"       : {"type": "string", "description": "The version on the wiki page, empty if there is only one"},
+      "slot"          : {
+        "type"       : "string",
+        "enum"       : [
+          "Ammunition", "Body",       "Cape",       "Feet",       "Hands",      "Head",       "Legs",
+          "Neck",       "Ring",       "Shield",     "Weapon",     "Two-handed"
+        ],
+        "description": "Equipment slot"
+      },
+      "category"      : {
+        "anyOf"      : [
+          {"type": "string", "minLength": 1},
+          {"type": "null"                  }
+        ],
+        "description": "Weapon category, see combatStyles.g.json"
+      },
+      "speed"         : {
+        "anyOf"      : [
+          {"type": "integer", "exclusiveMinimum": 0, "maximum": 9007199254740991},
+          {"type": "null"                                                       }
+        ],
+        "description": "Attack speed in ticks, null if not a usable weapon"
+      },
+      "stabAttack"    : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "slashAttack"   : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "crushAttack"   : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "magicAttack"   : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "rangedAttack"  : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "stabDefence"   : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "slashDefence"  : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "crushDefence"  : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "magicDefence"  : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "rangedDefence" : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "strengthBonus" : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "rangedStrength": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "magicDamage"   : {"type": "number", "description": "Magic damage bonus in percent, may be fractional"},
+      "prayerBonus"   : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "members"       : {"type": "boolean", "description": "Whether the item is members-only"},
+      "variantOf"     : {
+        "anyOf"      : [
+          {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+          {"type": "null"                                              }
+        ],
+        "description": "ID of the functionally identical base item"
+      },
+      "availability"  : {
+        "type"       : "string",
+        "enum"       : ["standard", "minigame", "raid", "league", "deadman", "bountyHunter", "beta", "discontinued"],
+        "description": "Where the item can be used"
+      }
+    },
+    "required"            : [
+      "id",             "name",           "version",        "slot",           "category",       "speed",
+      "stabAttack",     "slashAttack",    "crushAttack",    "magicAttack",    "rangedAttack",   "stabDefence",
+      "slashDefence",   "crushDefence",   "magicDefence",   "rangedDefence",  "strengthBonus",  "rangedStrength",
+      "magicDamage",    "prayerBonus",    "members",        "variantOf",      "availability"
+    ],
+    "additionalProperties": false
+  }
+}

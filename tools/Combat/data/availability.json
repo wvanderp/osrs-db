@@ -1,0 +1,56 @@
+{
+  "beta": { "categories": ["Beta items", "Sailing beta content"] },
+  "league": {
+    "categories": [
+      "Twisted League",
+      "Trailblazer League",
+      "Shattered Relics League",
+      "Trailblazer Reloaded League",
+      "Raging Echoes League",
+      "Grid Master",
+      "Demonic Pacts League"
+    ],
+    "rewardPages": [
+      "\\(t\\d\\)$",
+      " trophy$",
+      " banner$",
+      " cane$",
+      " torch$",
+      " slayer helmet( \\(i\\))?$",
+      "\\((or|o)\\)( \\(Trailblazer( Reloaded)?\\))?$",
+      "^Echo (ahrim|venator|virtus)",
+      "^Grid master tabard",
+      "^Swords and emblem",
+      "^Blazing blowpipe$",
+      "^Dinh's blazing bulwark$",
+      "^Demonic sceptre$",
+      "^Mystic cards$"
+    ]
+  },
+  "deadman": { "categories": ["Deadman seasonal items"] },
+  "bountyHunter": { "pages": ["\\(bh\\)$"] },
+  "discontinued": { "categories": ["Discontinued content", "Unobtainable items", "Future content"] },
+  "raid": { "pages": ["^Dawnbringer$"] },
+  "gauntlet": {
+    "categories": ["The Gauntlet"],
+    "rewardPages": ["^Blade of Saeldor", "^Bow of Faerdhinen", "^Gauntlet cape$"]
+  },
+  "minigame": {
+    "categories": ["Last Man Standing in-game items", "Pete Kayer's Challenges", "Combat Room"],
+    "pages": [
+      "\\(Last Man Standing\\)$",
+      "\\(nz\\)$",
+      "\\((Recruitment Drive|Soul Wars)\\)$",
+      "\\(wrapped\\)$",
+      "^(Elite |Superior )?Calamity (chest|breeches)$",
+      "^Koriff's (coif|cowl|headband)$",
+      "^Maoma's (full|great|med) helm$",
+      "^Saika's (hood|shroud|veil)$",
+      "^(Barbed|Blunt|Bullet|Field) arrow$",
+      "^Castle wars (arrow|bolts)$",
+      "^(Saradomin|Zamorak) cloak \\(Castle Wars\\)$",
+      "^Silvthrill (ballista|javelin)$",
+      "^Spine$"
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "name"  : "Attack potion",
+    "boosts": [
+      {"skill": "Attack", "base": 3, "percent": 10}
+    ]
+  },
+  {
+    "name"  : "Strength potion",
+    "boosts": [
+      {"skill": "Strength", "base": 3, "percent": 10}
+    ]
+  },
+  {
+    "name"  : "Defence potion",
+    "boosts": [
+      {"skill": "Defence", "base": 3, "percent": 10}
+    ]
+  },
+  {
+    "name"  : "Combat potion",
+    "boosts": [
+      {"skill": "Attack",   "base": 3, "percent": 10},
+      {"skill": "Strength", "base": 3, "percent": 10}
+    ]
+  },
+  {
+    "name"  : "Super attack",
+    "boosts": [
+      {"skill": "Attack", "base": 5, "percent": 15}
+    ]
+  },
+  {
+    "name"  : "Super strength",
+    "boosts": [
+      {"skill": "Strength", "base": 5, "percent": 15}
+    ]
+  },
+  {
+    "name"  : "Super defence",
+    "boosts": [
+      {"skill": "Defence", "base": 5, "percent": 15}
+    ]
+  },
+  {
+    "name"  : "Super combat potion",
+    "boosts": [
+      {"skill": "Attack",   "base": 5, "percent": 15},
+      {"skill": "Strength", "base": 5, "percent": 15},
+      {"skill": "Defence",  "base": 5, "percent": 15}
+    ]
+  },
+  {
+    "name"  : "Ranging potion",
+    "boosts": [
+      {"skill": "Ranged", "base": 4, "percent": 10}
+    ]
+  },
+  {
+    "name"  : "Magic potion",
+    "boosts": [
+      {"skill": "Magic", "base": 4, "percent": 0}
+    ]
+  },
+  {
+    "name"  : "Bastion potion",
+    "boosts": [
+      {"skill": "Defence", "base": 5, "percent": 15},
+      {"skill": "Ranged",  "base": 4, "percent": 10}
+    ]
+  },
+  {
+    "name"  : "Battlemage potion",
+    "boosts": [
+      {"skill": "Defence", "base": 5, "percent": 15},
+      {"skill": "Magic",   "base": 4, "percent":  0}
+    ]
+  },
+  {
+    "name"  : "Super ranging",
+    "boosts": [
+      {"skill": "Ranged", "base": 5, "percent": 15}
+    ]
+  },
+  {
+    "name"  : "Super magic potion",
+    "boosts": [
+      {"skill": "Magic", "base": 5, "percent": 15}
+    ]
+  },
+  {
+    "name"  : "Overload (Nightmare Zone)",
+    "boosts": [
+      {"skill": "Attack",   "base": 5, "percent": 15},
+      {"skill": "Strength", "base": 5, "percent": 15},
+      {"skill": "Defence",  "base": 5, "percent": 15},
+      {"skill": "Ranged",   "base": 5, "percent": 15},
+      {"skill": "Magic",    "base": 5, "percent": 15}
+    ]
+  },
+  {
+    "name"  : "Overload (-)",
+    "boosts": [
+      {"skill": "Attack",   "base": 4, "percent": 10},
+      {"skill": "Strength", "base": 4, "percent": 10},
+      {"skill": "Defence",  "base": 4, "percent": 10},
+      {"skill": "Ranged",   "base": 4, "percent": 10},
+      {"skill": "Magic",    "base": 4, "percent": 10}
+    ]
+  },
+  {
+    "name"  : "Overload (Chambers of Xeric)",
+    "boosts": [
+      {"skill": "Attack",   "base": 5, "percent": 13},
+      {"skill": "Strength", "base": 5, "percent": 13},
+      {"skill": "Defence",  "base": 5, "percent": 13},
+      {"skill": "Ranged",   "base": 5, "percent": 13},
+      {"skill": "Magic",    "base": 5, "percent": 13}
+    ]
+  },
+  {
+    "name"  : "Overload (+)",
+    "boosts": [
+      {"skill": "Attack",   "base": 6, "percent": 16},
+      {"skill": "Strength", "base": 6, "percent": 16},
+      {"skill": "Defence",  "base": 6, "percent": 16},
+      {"skill": "Ranged",   "base": 6, "percent": 16},
+      {"skill": "Magic",    "base": 6, "percent": 16}
+    ]
+  },
+  {
+    "name"  : "Smelling salts",
+    "boosts": [
+      {"skill": "Attack",   "base": 11, "percent": 16},
+      {"skill": "Strength", "base": 11, "percent": 16},
+      {"skill": "Defence",  "base": 11, "percent": 16},
+      {"skill": "Ranged",   "base": 11, "percent": 16},
+      {"skill": "Magic",    "base": 11, "percent": 16}
+    ]
+  },
+  {
+    "name"  : "Imbued heart",
+    "boosts": [
+      {"skill": "Magic", "base": 1, "percent": 10}
+    ]
+  },
+  {
+    "name"  : "Saturated heart",
+    "boosts": [
+      {"skill": "Magic", "base": 4, "percent": 10}
+    ]
+  },
+  {
+    "name"  : "Ancient brew",
+    "boosts": [
+      {"skill": "Magic",    "base":  2, "percent":   5},
+      {"skill": "Attack",   "base": -2, "percent": -10},
+      {"skill": "Strength", "base": -2, "percent": -10},
+      {"skill": "Defence",  "base": -2, "percent": -10}
+    ]
+  },
+  {
+    "name"  : "Forgotten brew",
+    "boosts": [
+      {"skill": "Magic",    "base":  3, "percent":   8},
+      {"skill": "Attack",   "base": -2, "percent": -10},
+      {"skill": "Strength", "base": -2, "percent": -10},
+      {"skill": "Defence",  "base": -2, "percent": -10}
+    ]
+  },
+  {
+    "name"  : "Zamorak brew",
+    "boosts": [
+      {"skill": "Attack",   "base":  2, "percent":  20},
+      {"skill": "Strength", "base":  2, "percent":  12},
+      {"skill": "Defence",  "base": -2, "percent": -10}
+    ]
+  },
+  {
+    "name"  : "Ruby harvest",
+    "boosts": [
+      {"skill": "Attack", "base": 4, "percent": 15}
+    ]
+  },
+  {
+    "name"  : "Black warlock",
+    "boosts": [
+      {"skill": "Strength", "base": 4, "percent": 15}
+    ]
+  },
+  {
+    "name"  : "Sapphire glacialis",
+    "boosts": [
+      {"skill": "Defence", "base": 4, "percent": 15}
+    ]
+  },
+  {
+    "name"      : "Moonlight potion",
+    "boosts"    : [],
+    "conditions": [
+      {
+        "skill" : "Herblore",
+        "level" : 3,
+        "boosts": [
+          {"skill": "Attack", "base": 3, "percent": 10}
+        ]
+      },
+      {
+        "skill" : "Herblore",
+        "level" : 45,
+        "boosts": [
+          {"skill": "Attack", "base": 5, "percent": 15}
+        ]
+      },
+      {
+        "skill" : "Herblore",
+        "level" : 12,
+        "boosts": [
+          {"skill": "Strength", "base": 3, "percent": 10}
+        ]
+      },
+      {
+        "skill" : "Herblore",
+        "level" : 55,
+        "boosts": [
+          {"skill": "Strength", "base": 5, "percent": 15}
+        ]
+      },
+      {
+        "skill" : "Herblore",
+        "level" : 30,
+        "boosts": [
+          {"skill": "Defence", "base": 3, "percent": 10}
+        ]
+      },
+      {
+        "skill" : "Herblore",
+        "level" : 66,
+        "boosts": [
+          {"skill": "Defence", "base": 5, "percent": 15}
+        ]
+      },
+      {
+        "skill" : "Herblore",
+        "level" : 70,
+        "boosts": [
+          {"skill": "Defence", "base": 7, "percent": 20}
+        ]
+      }
+    ]
+  }
+]

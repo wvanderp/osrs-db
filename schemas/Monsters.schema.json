@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type"   : "array",
+  "items"  : {
+    "type"                : "object",
+    "properties"          : {
+      "id": {
+        "type"       : "integer",
+        "minimum"    : 0,
+        "maximum"    : 9007199254740991,
+        "description": "First NPC ID. Not unique: phases can share an ID"
+      },
+      "ids": {
+        "minItems"   : 1,
+        "type"       : "array",
+        "items"      : {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "description": "All NPC IDs with these stats"
+      },
+      "name": {"type": "string", "minLength": 1},
+      "version": {"type": "string", "description": "The version on the wiki page, empty if there is only one"},
+      "combatLevel": {
+        "type"       : "integer",
+        "minimum"    : 0,
+        "maximum"    : 9007199254740991,
+        "description": "0 if the monster has no combat level"
+      },
+      "size": {"type": "integer", "minimum": 0, "maximum": 9007199254740991, "description": "0 if unknown"},
+      "speed": {
+        "type"       : "integer",
+        "minimum"    : 0,
+        "maximum"    : 9007199254740991,
+        "description": "Attack speed in ticks, 0 if it does not attack or is unknown"
+      },
+      "styles": {
+        "type"       : "array",
+        "items"      : {"type": "string", "minLength": 1},
+        "description": "Attack styles, empty if it does not attack or is unknown"
+      },
+      "maxHit": {
+        "anyOf"      : [
+          {"type": "string", "minLength": 1},
+          {"type": "null"                  }
+        ],
+        "description": "First max hit listed on the wiki, may contain text"
+      },
+      "attack": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+      "strength": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+      "defence": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+      "magic": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+      "ranged": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+      "hitpoints": {"type": "integer", "exclusiveMinimum": 0, "maximum": 9007199254740991},
+      "attackBonus": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "strengthBonus": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "magicAttackBonus": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "magicDamageBonus": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "rangedAttackBonus": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "rangedStrengthBonus": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "stabDefence": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "slashDefence": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "crushDefence": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "magicDefence": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "lightRangedDefence": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "standardRangedDefence": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "heavyRangedDefence": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "flatArmour": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "attributes": {
+        "type"       : "array",
+        "items"      : {"type": "string", "minLength": 1},
+        "description": "Monster attributes, e.g. \"demon\""
+      },
+      "weakness": {
+        "anyOf": [
+          {
+            "type"                : "object",
+            "properties"          : {
+              "element" : { "type": "string", "enum": ["air", "water", "earth", "fire"] },
+              "severity": {"type": "integer", "minimum": 0, "maximum": 9007199254740991, "description": "Percentage"}
+            },
+            "required"            : ["element", "severity"],
+            "additionalProperties": false
+          },
+          {"type": "null"}
+        ]
+      },
+      "burnImmunity": {
+        "anyOf": [
+          { "type": "string", "enum": ["Weak", "Normal", "Strong"] },
+          { "type": "null"                                         }
+        ]
+      },
+      "slayerCategories": {
+        "type" : "array",
+        "items": {"type": "string", "minLength": 1}
+      }
+    },
+    "required"            : [
+      "id",                    "ids",                   "name",                  "version",
+      "combatLevel",           "size",                  "speed",                 "styles",
+      "maxHit",                "attack",                "strength",              "defence",
+      "magic",                 "ranged",                "hitpoints",             "attackBonus",
+      "strengthBonus",         "magicAttackBonus",      "magicDamageBonus",      "rangedAttackBonus",
+      "rangedStrengthBonus",   "stabDefence",           "slashDefence",          "crushDefence",
+      "magicDefence",          "lightRangedDefence",    "standardRangedDefence", "heavyRangedDefence",
+      "flatArmour",            "attributes",            "weakness",              "burnImmunity",
+      "slayerCategories"
+    ],
+    "additionalProperties": false
+  }
+}

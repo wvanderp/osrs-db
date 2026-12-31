@@ -1,0 +1,220 @@
+[
+  {
+    "trait": "toa",
+    "description": "Found in the Tombs of Amascut. Its stats scale with the raid level and party size.",
+    "monsters": ["Akkha", "Akkha's Shadow", "Ba-Ba", "Kephri", "Soldier Scarab", "Spitting Scarab", "Arcane Scarab", "Zebak", "Obelisk (Tombs of Amascut)", "Elidinis' Warden", "Tumeken's Warden"]
+  },
+  {
+    "trait": "toa-path",
+    "description": "Boss or summon of a path in the Tombs of Amascut. It also scales with the level of that path.",
+    "monsters": ["Akkha", "Akkha's Shadow", "Ba-Ba", "Kephri", "Soldier Scarab", "Spitting Scarab", "Arcane Scarab", "Zebak"]
+  },
+  {
+    "trait": "toa-warden-core",
+    "description": "Ejected core of a warden. Every melee hit is a guaranteed max hit.",
+    "monsters": ["Elidinis' Warden#Core-ejected", "Tumeken's Warden#Core-ejected"]
+  },
+  {
+    "trait": "toa-warden-p2",
+    "description": "Warden in the second phase, which takes reduced damage and has its own accuracy and damage rules.",
+    "monsters": ["Elidinis' Warden#Active", "Tumeken's Warden#Active"]
+  },
+  {
+    "trait": "toa-kephri-overlord",
+    "description": "Overlord scarab that Kephri summons.",
+    "monsters": ["Soldier Scarab", "Spitting Scarab", "Arcane Scarab"]
+  },
+  {
+    "trait": "tob",
+    "description": "Found in the normal or hard mode Theatre of Blood. Its hitpoints scale with the party size.",
+    "monsters": ["The Maiden of Sugadinti#*", "Pestilent Bloat#*", "Nylocas Athanatos#*", "Nylocas Hagios#*", "Nylocas Ischyros#*", "Nylocas Matomenos#*", "Nylocas Toxobolos#*", "Nylocas Vasilias#*", "Sotetseg#*", "Xarpus#*", "Verzik Vitur#*", "Nylocas Prinkipas", "!*#*Entry*"],
+    "ids": [8367, 10829]
+  },
+  {
+    "trait": "tob-entry",
+    "description": "Found in the entry mode Theatre of Blood, which has its own hitpoints scaling.",
+    "monsters": ["The Maiden of Sugadinti#*Entry*", "Pestilent Bloat#*Entry*", "Nylocas Athanatos#*Entry*", "Nylocas Hagios#*Entry*", "Nylocas Ischyros#*Entry*", "Nylocas Matomenos#*Entry*", "Nylocas Toxobolos#*Entry*", "Nylocas Vasilias#*Entry*", "Sotetseg#*Entry*", "Xarpus#*Entry*", "Verzik Vitur#*Entry*"],
+    "ids": [10821]
+  },
+  {
+    "trait": "verzik-p1",
+    "description": "First phase of Verzik Vitur. Her shield caps the damage of every weapon except the Dawnbringer.",
+    "monsters": ["Verzik Vitur#*Phase 1"]
+  },
+  {
+    "trait": "cox-tekton",
+    "description": "Tekton in the Chambers of Xeric. He has his own defence scaling and takes 80% less magic damage.",
+    "monsters": ["Tekton"]
+  },
+  {
+    "trait": "cox-guardian",
+    "description": "Guardian in the Chambers of Xeric. Only pickaxes damage it and its hitpoints scale with the party's Mining level.",
+    "monsters": ["Guardian (Chambers of Xeric)"]
+  },
+  {
+    "trait": "cox-olm-head",
+    "description": "Head of the Great Olm, which has its own scaling.",
+    "monsters": ["Great Olm#Head*"]
+  },
+  {
+    "trait": "cox-olm-melee-hand",
+    "description": "Left claw of the Great Olm (the melee hand).",
+    "monsters": ["Great Olm#Left claw*"]
+  },
+  {
+    "trait": "cox-olm-mage-hand",
+    "description": "Right claw of the Great Olm (the mage hand).",
+    "monsters": ["Great Olm#Right claw*"]
+  },
+  {
+    "trait": "cox-glowing-crystal",
+    "description": "Crystal that heals Vasa Nistirio. It has its own scaling and takes a third of the magic damage.",
+    "monsters": ["Glowing crystal"]
+  },
+  {
+    "trait": "cox-ice-demon",
+    "description": "Ice demon in the Chambers of Xeric. Damage to it is reduced by 67%, except from fire spells (which deal 250%) and demonbane.",
+    "monsters": ["Ice demon"]
+  },
+  {
+    "trait": "cox-magic-is-defensive",
+    "description": "Its Magic level scales as a defensive stat in the Chambers of Xeric because it does not attack with magic.",
+    "monsters": ["Deathly ranger", "Tekton", "Abyssal portal", "Vespula", "Vespine soldier", "Great Olm#Left claw*", "Great Olm#Right claw*"]
+  },
+  {
+    "trait": "cox-singles-scaling",
+    "description": "Always uses the solo scaling of the Chambers of Xeric, whatever the party size.",
+    "monsters": ["Scavenger beast", "Vespine soldier"]
+  },
+  {
+    "trait": "nightmare-totem",
+    "description": "Totem of The Nightmare that has to be charged. Magic damage to it is doubled.",
+    "ids": [9435, 9438, 9441, 9444]
+  },
+  {
+    "trait": "magic-defence-uses-defence",
+    "description": "Rolls its Defence level instead of its Magic level against magic attacks.",
+    "monsters": ["Ice demon", "Verzik Vitur", "Fragment of Seren", "Baboon Brawler", "Rabbit (Prifddinas)"]
+  },
+  {
+    "trait": "immune-melee",
+    "description": "Out of reach of melee weapons. Of these, only Zulrah can be hit with a halberd.",
+    "monsters": ["Kraken#Kraken", "Abyssal portal", "TzKal-Zuk", "Jal-MejJak", "The Leviathan", "Zulrah"]
+  },
+  {
+    "trait": "immune-melee-except-salamander",
+    "description": "Flies out of reach of melee weapons. Only salamanders and halberds reach it.",
+    "monsters": ["Aviansie", "Reanimated aviansie"]
+  },
+  {
+    "trait": "immune-ranged",
+    "description": "Takes no ranged damage.",
+    "monsters": ["Tekton", "Dusk", "Glowing crystal", "Cyclops"]
+  },
+  {
+    "trait": "immune-magic",
+    "description": "Takes no magic damage.",
+    "monsters": ["Dusk", "Cyclops"]
+  },
+  {
+    "trait": "vespula",
+    "description": "Vespula in the Chambers of Xeric. Melee only reaches her after she has been brought down.",
+    "monsters": ["Vespula"]
+  },
+  {
+    "trait": "zulrah",
+    "description": "Zulrah. Hits above 50 deal 45 to 50 damage instead.",
+    "monsters": ["Zulrah"]
+  },
+  {
+    "trait": "guaranteed-accuracy",
+    "description": "Player attacks always hit.",
+    "monsters": ["Spawn"]
+  },
+  {
+    "trait": "one-hit",
+    "description": "Dies to any hit.",
+    "monsters": ["Giant rat (Scurrius)", "Flower", "Flower (A Night at the Theatre)"]
+  },
+  {
+    "trait": "always-max-melee",
+    "description": "Melee attacks always deal their max hit.",
+    "monsters": ["Baboon Thrower", "Fremennik warband archer", "Void Flare", "Elidinis' Warden#Core-ejected", "Tumeken's Warden#Core-ejected"]
+  },
+  {
+    "trait": "always-max-ranged",
+    "description": "Ranged attacks always deal their max hit.",
+    "monsters": ["Baboon Mage", "Baboon Shaman", "Cursed Baboon", "Fremennik warband seer", "Void Flare"]
+  },
+  {
+    "trait": "always-max-magic",
+    "description": "Magic attacks always deal their max hit.",
+    "monsters": ["Baboon Brawler", "Fremennik warband berserker", "Fire elemental (Royal Titans)", "Ice elemental (Royal Titans)", "Void Flare"]
+  },
+  {
+    "trait": "titan-boss",
+    "description": "Royal Titan. Its huge ranged defence is offset by six times the ranged accuracy for players out of melee distance.",
+    "monsters": ["Branda the Fire Queen", "Eldric the Ice King"],
+    "phases": ["In Melee Range", "Out of Melee Range"]
+  },
+  {
+    "trait": "titan-elemental",
+    "description": "Elemental summoned by the Royal Titans. The hit chance of a spell is the magic attack bonus plus 30 percent, with a minimum of 30.",
+    "monsters": ["Fire elemental (Royal Titans)", "Ice elemental (Royal Titans)"]
+  },
+  {
+    "trait": "yama",
+    "description": "Yama. His magic defence depends on whether the tank uses magic.",
+    "monsters": ["Yama"],
+    "phases": ["Tank using magic", "Tank not using magic"]
+  },
+  {
+    "trait": "yama-void-flare",
+    "description": "Void flare in the Yama fight. Hits on it are guaranteed max hits.",
+    "monsters": ["Void Flare"]
+  },
+  {
+    "trait": "tormented-demon",
+    "description": "Tormented demon. Its fire shield reduces damage by 20%, except from demonbane and abyssal weapons. While it is defenceless attacks always hit.",
+    "monsters": ["Tormented Demon"],
+    "phases": ["Shielded", "Shielded (Defenceless)", "Unshielded"]
+  },
+  {
+    "trait": "araxxor",
+    "description": "Araxxor, who enrages at 25% of his hitpoints.",
+    "monsters": ["Araxxor"],
+    "phases": ["Standard", "Enraged"]
+  },
+  {
+    "trait": "hueycoatl-tail",
+    "description": "Tail of the Hueycoatl. Damage is capped at 9 if crush is the player's highest attack bonus and at 4 otherwise.",
+    "monsters": ["The Hueycoatl#Tail"]
+  },
+  {
+    "trait": "hueycoatl-pillar",
+    "description": "Part of the Hueycoatl that takes more damage while players control a pillar.",
+    "monsters": ["The Hueycoatl#Normal", "The Hueycoatl#Tail"],
+    "phases": ["Without Pillar", "With Pillar"]
+  },
+  {
+    "trait": "abyssal-sire-transition",
+    "description": "Abyssal Sire, who takes half the damage while moving between phases.",
+    "ids": [5886, 5889, 5891],
+    "phases": ["Standard", "Transition"]
+  },
+  {
+    "trait": "infinite-health",
+    "description": "Cannot be killed by damage. Its hitpoints in monsters.g.json are a stand-in.",
+    "monsters": ["Gemstone Crab"]
+  },
+  {
+    "trait": "eclipse-moon",
+    "description": "Eclipse Moon. Its Clones special attack has its own combat rules and lowers its flat armour from 6 to 4.",
+    "monsters": ["Eclipse Moon"]
+  },
+  {
+    "trait": "scurrius-rat",
+    "description": "Giant rat in the Scurrius fight. Rat bone weapons attack it every tick.",
+    "monsters": ["Giant rat (Scurrius)"]
+  }
+]
