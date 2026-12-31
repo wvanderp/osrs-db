@@ -4,7 +4,14 @@ This document explains how the osrs-db package is published to npm.
 
 ## Overview
 
-The package is automatically published to npm when a new GitHub release is created. The publishing process is handled by a GitHub Actions workflow.
+Publishing is automatic. Every time "Collect Data" succeeds on `main` (each Wednesday night, and on every push to `main`) it starts the "Publish to npm" workflow, which publishes the package if its version is not on npm yet.
+
+So a new version goes out when:
+
+- the OSRS cache number changed, or
+- you raised the code version in `package.json`
+
+Data or code changes without either of those are **not** published until the next cache update. Raise the code version to release them right away.
 
 ## Versioning
 
@@ -21,15 +28,15 @@ To increment the code version (the middle number), manually update the second nu
 - Change `1.0.2317` to `1.1.2317` for a minor feature update
 - The next publish will use the new code version with the latest cache number
 
-## Automatic Publishing
+## What the Workflow Does
 
-The publishing workflow is triggered automatically when a new GitHub release is published. It:
+1. Sets the version from the current cache number (`npm run update-version`)
+2. Stops if that version is already on npm
+3. Lints the data and builds the package
+4. Publishes `build/` to npm
+5. Pushes a git tag for the version (e.g., `v1.7.2807`)
 
-1. Checks out the latest code
-2. Runs `npm run update-version` (which executes `scripts/update-version.ts`) to update the version based on the current cache number
-3. Creates a git tag with the new version (e.g., `v1.0.2317`)
-4. Publishes the package to npm
-5. Pushes the git tag to the repository
+Publishing a GitHub release also starts the workflow.
 
 ## Manual Publishing
 
@@ -42,13 +49,15 @@ You can also manually trigger the publish workflow:
 
 ## Prerequisites
 
-For the workflow to succeed, you need:
+The workflow logs in with [npm trusted publishing](https://docs.npmjs.com/trusted-publishers), so there is no token to store or renew. Set it up once on npmjs.com, under the `osrs-db` package → Settings → Trusted Publisher → GitHub Actions:
 
-1. An npm account with publish permissions for the `osrs-db` package
-2. An npm access token stored as a GitHub secret named `NPM_TOKEN`
-   - Go to: Repository Settings → Secrets and variables → Actions → New repository secret
-   - Name: `NPM_TOKEN`
-   - Value: Your npm access token (from npmjs.com → Access Tokens)
+- Organization or user: `wvanderp`
+- Repository: `osrs-db`
+- Workflow filename: `publish.yaml`
+- Environment: leave empty
+- Allowed actions: enable `npm publish`
+
+npm removes a new configuration if nothing is published with it within 2 days, so run the workflow right after setting it up.
 
 ## What Gets Published
 
@@ -111,23 +120,15 @@ npm run update-version
 
 ## Troubleshooting
 
-### Publishing Fails with "403 Forbidden"
+### Publishing Fails with an Authentication, 403 or 404 Error
 
-- Check that the `NPM_TOKEN` secret is set correctly
-- Verify that the token has publish permissions
-- Ensure the npm account has access to publish the package
+- Check that the trusted publisher on npmjs.com matches the values above exactly; npm does not validate them when you save
+- Check that `npm publish` is an allowed action
+- Check that the configuration has not expired
 
-### Git Tag Already Exists
+### Nothing Was Published
 
-If a tag already exists for the current version, the workflow will fail. This can happen if:
-
-- The cache number hasn't changed since the last publish
-- A previous publish partially completed
-
-To resolve:
-
-1. Either wait for a new cache update
-2. Or manually delete the existing tag and re-run the workflow
+The version is already on npm. Wait for a cache update or raise the code version.
 
 ### Version Not Updating
 

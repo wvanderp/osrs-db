@@ -1,26 +1,28 @@
 name: Publish to npm
 
+# npm trusts this exact filename (see PUBLISHING.md), so renaming it breaks publishing.
 on:
+  # Started by "Collect Data" after every successful run on main, or by hand
   workflow_dispatch:
-  # Automatically publish when a new release is created
   release:
     types:
       - published
 
+# Never publish the same version twice at once
+concurrency:
+  group: publish
+
 jobs:
   publish:
+    if: github.event_name == 'release' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
-      contents: write
-      id-token: write
+      contents: write # push the version tag
+      id-token: write # log in to npm with trusted publishing
     steps:
       - name: ⬇️ Checkout repository
         uses: actions/checkout@v7.0.1
-        with:
-          # Fetch all history so we can create tags
-          fetch-depth: 0
-          # Use a PAT if needed for pushing tags
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: 🟢 Set up Node.js
         uses: actions/setup-node@v7.1.0
@@ -29,63 +31,48 @@ jobs:
           registry-url: "https://registry.npmjs.org"
 
       - name: 📦 Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: 🔢 Update version from cache number
         run: npm run update-version
 
-      - name: 🏗️ Build package
-        run: npm run build
-
-      - name: 📝 Get version for tagging
-        id: get_version
-        run: |
-          VERSION=$(node -p "require('./package.json').version")
-          echo "version=$VERSION" >> $GITHUB_OUTPUT
-          echo "Version: $VERSION"
-
       - name: 🔍 Check if version already published
         id: check_version
         run: |
-          PUBLISHED=$(npm view osrs-db@${{ steps.get_version.outputs.version }} version 2>/dev/null || echo "")
-          if [ -n "$PUBLISHED" ]; then
-            echo "skip=true" >> $GITHUB_OUTPUT
-            echo "Version ${{ steps.get_version.outputs.version }} already published to npm"
+          VERSION=$(node -p "require('./package.json').version")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          if [ -n "$(npm view "osrs-db@$VERSION" version 2>/dev/null)" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Version $VERSION is already on npm, nothing to publish" >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "skip=false" >> $GITHUB_OUTPUT
-            echo "Version ${{ steps.get_version.outputs.version }} not yet published"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: 🏷️ Create and push git tag
+      - name: 🔍 Lint data
         if: steps.check_version.outputs.skip != 'true'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          TAG_NAME="v${{ steps.get_version.outputs.version }}"
-          if git rev-parse "$TAG_NAME" >/dev/null 2>&1; then
-            echo "Tag $TAG_NAME already exists, skipping tag creation"
-          else
-            git tag -a "$TAG_NAME" -m "Release version ${{ steps.get_version.outputs.version }}"
-            git push origin "$TAG_NAME"
-            echo "Created and pushed tag $TAG_NAME"
-          fi
+        run: npm run lint:data
+
+      - name: 🏗️ Build package
+        if: steps.check_version.outputs.skip != 'true'
+        run: npm run build
 
       - name: 🚀 Publish to npm
         if: steps.check_version.outputs.skip != 'true'
-        run: |
-          cd build
-          npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        working-directory: build
+        run: npm publish --provenance --access public
 
-      - name: ✅ Publish complete
+      # Tag last, so a tag always points at something that is really on npm
+      - name: 🏷️ Create and push git tag
         if: steps.check_version.outputs.skip != 'true'
+        env:
+          VERSION: ${{ steps.check_version.outputs.version }}
         run: |
-          echo "Successfully published version ${{ steps.get_version.outputs.version }} to npm"
-          echo "Package: https://www.npmjs.com/package/osrs-db"
-
-      - name: ⏭️ Version already published
-        if: steps.check_version.outputs.skip == 'true'
-        run: |
-          echo "Version ${{ steps.get_version.outputs.version }} is already published to npm"
-          echo "Skipping publish step"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git ls-remote --tags origin "v$VERSION")" ]; then
+            echo "Tag v$VERSION already exists, skipping tag creation"
+          else
+            git tag -a "v$VERSION" -m "Release version $VERSION"
+            git push origin "v$VERSION"
+          fi
+          echo "Published [osrs-db@$VERSION](https://www.npmjs.com/package/osrs-db/v/$VERSION)" >> "$GITHUB_STEP_SUMMARY"

@@ -9,6 +9,12 @@ and this project adheres to a versioning scheme of `1.X.cacheNumber`.
 
 ### Added
 
+2026-12-31 — @claude — Added: Automatic publishing to npm after data collection. (#TBD)
+
+- "Collect Data" starts "Publish to npm" after each successful run on `main`; versions already on npm are skipped.
+- Publishing uses npm trusted publishing instead of the `NPM_TOKEN` secret.
+- The build compiles against stubbed data, so it no longer needs gigabytes of memory to type-check the JSON.
+
 2026-12-31 — @claude — Added: Tools for the data a combat calculator needs. (#8)
 
 - New tools: `Equipment`, `Monsters`, `Spells`, `CombatStyles`, `Prayers`, `Boosts`, `WeaponAmmo` and `MonsterTraits`. Each writes one file to `data/`.
