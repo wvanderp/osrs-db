@@ -63,6 +63,12 @@
       "standardRangedDefence": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
       "heavyRangedDefence": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
       "flatArmour": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+      "magicResistance": {
+        "type"       : "integer",
+        "minimum"    : -9007199254740991,
+        "maximum"    : 9007199254740991,
+        "description": "Reduces each magic hit, like flat armour does for other hits"
+      },
       "attributes": {
         "type"       : "array",
         "items"      : {"type": "string", "minLength": 1},
@@ -91,6 +97,13 @@
       "slayerCategories": {
         "type" : "array",
         "items": {"type": "string", "minLength": 1}
+      },
+      "slayerExperience": {
+        "anyOf": [
+          {"type": "number", "minimum": 0},
+          {"type": "null"                }
+        ],
+        "description": "Slayer experience on task. Null if slayer helmets do not work on it, 0 if they do but the amount is unknown"
       }
     },
     "required"            : [
@@ -101,8 +114,8 @@
       "strengthBonus",         "magicAttackBonus",      "magicDamageBonus",      "rangedAttackBonus",
       "rangedStrengthBonus",   "stabDefence",           "slashDefence",          "crushDefence",
       "magicDefence",          "lightRangedDefence",    "standardRangedDefence", "heavyRangedDefence",
-      "flatArmour",            "attributes",            "weakness",              "burnImmunity",
-      "slayerCategories"
+      "flatArmour",            "magicResistance",       "attributes",            "weakness",
+      "burnImmunity",          "slayerCategories",      "slayerExperience"
     ],
     "additionalProperties": false
   }

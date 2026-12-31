@@ -1,8 +1,8 @@
 [
   {
     "trait": "toa",
-    "description": "Found in the Tombs of Amascut. Its stats scale with the raid level and party size.",
-    "monsters": ["Akkha", "Akkha's Shadow", "Ba-Ba", "Kephri", "Soldier Scarab", "Spitting Scarab", "Arcane Scarab", "Zebak", "Obelisk (Tombs of Amascut)", "Elidinis' Warden", "Tumeken's Warden"]
+    "description": "Found in the Tombs of Amascut. Its stats scale with the raid level and, apart from toa-fixed-hitpoints, its hitpoints with the party size.",
+    "monsters": ["Akkha", "Akkha's Shadow", "Ba-Ba", "Kephri", "Soldier Scarab", "Spitting Scarab", "Arcane Scarab", "Zebak", "Obelisk (Tombs of Amascut)", "Elidinis' Warden", "Tumeken's Warden", "Baboon", "Baboon Brawler", "Baboon Mage", "Baboon Shaman", "Baboon Thrall", "Baboon Thrower", "Cursed Baboon", "Volatile Baboon"]
   },
   {
     "trait": "toa-path",
@@ -129,7 +129,7 @@
   {
     "trait": "guaranteed-accuracy",
     "description": "Player attacks always hit.",
-    "monsters": ["Spawn"]
+    "monsters": ["Spawn", "Judge of Yama"]
   },
   {
     "trait": "one-hit",
@@ -139,17 +139,17 @@
   {
     "trait": "always-max-melee",
     "description": "Melee attacks always deal their max hit.",
-    "monsters": ["Baboon Thrower", "Fremennik warband archer", "Void Flare", "Elidinis' Warden#Core-ejected", "Tumeken's Warden#Core-ejected"]
+    "monsters": ["Baboon Thrower", "Fremennik warband archer", "Void Flare", "Elidinis' Warden#Core-ejected", "Tumeken's Warden#Core-ejected", "Judge of Yama"]
   },
   {
     "trait": "always-max-ranged",
     "description": "Ranged attacks always deal their max hit.",
-    "monsters": ["Baboon Mage", "Baboon Shaman", "Cursed Baboon", "Fremennik warband seer", "Void Flare"]
+    "monsters": ["Baboon Mage", "Baboon Shaman", "Cursed Baboon", "Fremennik warband seer", "Void Flare", "Judge of Yama"]
   },
   {
     "trait": "always-max-magic",
     "description": "Magic attacks always deal their max hit.",
-    "monsters": ["Baboon Brawler", "Fremennik warband berserker", "Fire elemental (Royal Titans)", "Ice elemental (Royal Titans)", "Void Flare"]
+    "monsters": ["Baboon Brawler", "Fremennik warband berserker", "Fire elemental (Royal Titans)", "Ice elemental (Royal Titans)", "Void Flare", "Judge of Yama"]
   },
   {
     "trait": "titan-boss",
@@ -216,5 +216,65 @@
     "trait": "scurrius-rat",
     "description": "Giant rat in the Scurrius fight. Rat bone weapons attack it every tick.",
     "monsters": ["Giant rat (Scurrius)"]
+  },
+  {
+    "trait": "doom-of-mokhaiotl",
+    "description": "Doom of Mokhaiotl. Its shield and its burrowed form change how much damage it takes.",
+    "monsters": ["Doom of Mokhaiotl"],
+    "phases": ["Normal", "Shielded", "Burrowing"]
+  },
+  {
+    "trait": "maggot-king",
+    "description": "Maggot King. It can only be hit with melee at low hitpoints, and has a phase in which melee is rewarded.",
+    "monsters": ["Maggot King"],
+    "phases": ["Standard", "Melee Punish"]
+  },
+  {
+    "trait": "mad-angel",
+    "description": "Mad Angel. Attacking from the right side after a sword cleave, or a perfectly timed prayer against the lightning, guarantees a max hit.",
+    "monsters": ["Mad Angel"],
+    "phases": ["Standard", "Sword Cleave", "Perfect Lightning"]
+  },
+  {
+    "trait": "bork",
+    "description": "Bork in the Fractured Archive. His flat armour and magic resistance (0 to 6) depend on the hitpoints of the Smorks.",
+    "monsters": ["Bork"],
+    "phases": ["Smork HP 100% - 75%", "Smork HP 75% - 50%", "Smork HP 50% - 25%", "Smork HP 25% - 0%", "Stunned"]
+  },
+  {
+    "trait": "ocellus-phase-3",
+    "description": "Ocellus from his third phase on. His magic and ranged defence drop from 250 to 100 while he is airborne and enraged, and his Defence level cannot be reduced below 150.",
+    "monsters": ["Ocellus#Phase 3"],
+    "phases": ["Phase 3", "Phase 3 Untethered", "Phase 4 Standard", "Phase 4 Explosions - With Speed-Up", "Phase 4 Explosions - No Speed-Up"]
+  },
+  {
+    "trait": "toa-fixed-hitpoints",
+    "description": "Found in the challenge room before Ba-Ba. Its hitpoints do not scale.",
+    "monsters": ["Baboon", "Baboon Brawler", "Baboon Mage", "Baboon Shaman", "Baboon Thrall", "Baboon Thrower", "Cursed Baboon", "Volatile Baboon"]
+  },
+  {
+    "trait": "tanglefoot",
+    "description": "Can only be damaged with magic secateurs, whose max hit also depends on the Farming level.",
+    "monsters": ["Tanglefoot", "Tanglefoot (Nightmare Zone)", "Baby tanglefoot"]
+  },
+  {
+    "trait": "xarth-corpse",
+    "description": "Corpse that Xarth reanimates. Ice spells, water spells and Undead Grasp bind it.",
+    "monsters": ["Corpse (Xarth)#Normal"]
+  },
+  {
+    "trait": "dreadnoth-jelly",
+    "description": "Jelly spawned by Dreadnoth the Jellied.",
+    "monsters": ["Jelly (Dreadnoth)"]
+  },
+  {
+    "trait": "freeze-threshold-140",
+    "description": "Binding spells always succeed with a magic attack bonus of 140 or more. Below that the chance scales with the bonus.",
+    "monsters": ["Nylocas Matomenos#*Maiden", "Fremennik warband archer", "Fremennik warband seer", "Fremennik warband berserker"]
+  },
+  {
+    "trait": "freeze-threshold-75",
+    "description": "Binding spells always succeed with a magic attack bonus of 75 or more. Below that the chance scales with the bonus.",
+    "monsters": ["Corpse (Xarth)#Normal"]
   }
 ]

@@ -12,6 +12,9 @@ export const TRAITS = [
   "titan-boss", "titan-elemental", "yama", "yama-void-flare", "tormented-demon", "araxxor",
   "hueycoatl-tail", "hueycoatl-pillar", "abyssal-sire-transition",
   "infinite-health", "eclipse-moon", "scurrius-rat",
+  "doom-of-mokhaiotl", "maggot-king", "mad-angel", "bork", "ocellus-phase-3",
+  "toa-fixed-hitpoints", "tanglefoot", "xarth-corpse", "dreadnoth-jelly",
+  "freeze-threshold-140", "freeze-threshold-75",
 ] as const;
 
 export const MonsterTraitSchema = z

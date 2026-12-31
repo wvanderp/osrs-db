@@ -23,6 +23,7 @@ const NUMBER_FIELDS = {
   standardRangedDefence: "standard_range_defence_bonus",
   heavyRangedDefence: "heavy_range_defence_bonus",
   flatArmour: "flat_armour",
+  magicResistance: "magic_resistance",
 } as const;
 
 const QUERY = (() => {
@@ -37,6 +38,7 @@ const QUERY = (() => {
     "max_hit",
     "attribute",
     "slayer_category",
+    "slayer_experience",
     "elemental_weakness",
     "elemental_weakness_percent",
     "burn_immune",
@@ -89,10 +91,17 @@ function toMonster(row: BucketRow, ids: number[]): Monster {
     weakness: element ? { element, severity: number(row, "elemental_weakness_percent") } : null,
     burnImmunity: burn === "weak" ? "Weak" : burn === "normal" ? "Normal" : burn === "strong" ? "Strong" : null,
     slayerCategories: list(row, "slayer_category").filter((category) => !/^(none|no)$/i.test(category)),
+    slayerExperience: slayerExperienceOf(row),
   };
   const override = overrides.find((entry) => entry.name === name);
   return override ? { ...monster, ...override.values } : monster;
 }
+
+/**
+ * Awakened bosses give experience, but slayer helmets and black masks do not work on them.
+ */
+const slayerExperienceOf = (row: BucketRow): number | null =>
+  row.slayer_experience === undefined || /Awakened/.test(versionOf(row)) ? null : number(row, "slayer_experience");
 
 const versionOf = (row: BucketRow) => text(row, "page_name_sub").split("#").slice(1).join("#");
 

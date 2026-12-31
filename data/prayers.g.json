@@ -178,5 +178,15 @@
     "strengthPercent"   : 0,
     "magicDamagePercent": 4,
     "drainRate"         : 24
+  },
+  {
+    "name"              : "Zeal",
+    "level"             : 84,
+    "defenceLevel"      : 70,
+    "style"             : "melee",
+    "accuracyPercent"   : 25,
+    "strengthPercent"   : 28,
+    "magicDamagePercent": 0,
+    "drainRate"         : 24
   }
 ]

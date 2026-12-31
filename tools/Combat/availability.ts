@@ -37,7 +37,7 @@ export async function createAvailabilityResolver(
 
   // The order matters: an item of a past league is both a league item and discontinued.
   return ({ name, version, removed }) => {
-    if (beta.has(name)) return "beta";
+    if (beta.has(name) || matchesAny(name, rules.beta.pages)) return "beta";
     if (league.has(name) && !matchesAny(name, rules.league.rewardPages)) return "league";
     if (deadman.has(name) || version === "Deadman Mode") return "deadman";
     if (matchesAny(name, rules.bountyHunter.pages)) return "bountyHunter";

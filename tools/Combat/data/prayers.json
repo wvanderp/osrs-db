@@ -16,5 +16,6 @@
   {"name": "Mystic Vigour", "level": 63, "defenceLevel": 1, "style": "magic", "accuracyPercent": 18, "strengthPercent": 0, "magicDamagePercent": 3, "drainRate": 12},
   {"name": "Piety", "level": 70, "defenceLevel": 70, "style": "melee", "accuracyPercent": 20, "strengthPercent": 23, "magicDamagePercent": 0, "drainRate": 24},
   {"name": "Rigour", "level": 74, "defenceLevel": 70, "style": "ranged", "accuracyPercent": 20, "strengthPercent": 23, "magicDamagePercent": 0, "drainRate": 24},
-  {"name": "Augury", "level": 77, "defenceLevel": 70, "style": "magic", "accuracyPercent": 25, "strengthPercent": 0, "magicDamagePercent": 4, "drainRate": 24}
+  {"name": "Augury", "level": 77, "defenceLevel": 70, "style": "magic", "accuracyPercent": 25, "strengthPercent": 0, "magicDamagePercent": 4, "drainRate": 24},
+  {"name": "Zeal", "level": 84, "defenceLevel": 70, "style": "melee", "accuracyPercent": 25, "strengthPercent": 28, "magicDamagePercent": 0, "drainRate": 24}
 ]

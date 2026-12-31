@@ -1,5 +1,8 @@
 {
-  "beta": { "categories": ["Beta items", "Sailing beta content"] },
+  "beta": {
+    "categories": ["Beta items", "Sailing beta content"],
+    "pages": ["^Centurion cuirass$", "^Wristbands of the Arena( \\(i\\))?$"]
+  },
   "league": {
     "categories": [
       "Twisted League",
@@ -28,7 +31,7 @@
     ]
   },
   "deadman": { "categories": ["Deadman seasonal items"] },
-  "bountyHunter": { "pages": ["\\(bh\\)$"] },
+  "bountyHunter": { "pages": ["\\(bh\\)$", "^Vesta's blighted longsword$"] },
   "discontinued": { "categories": ["Discontinued content", "Unobtainable items", "Future content"] },
   "raid": { "pages": ["^Dawnbringer$"] },
   "gauntlet": {

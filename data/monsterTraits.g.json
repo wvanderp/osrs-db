@@ -1,10 +1,11 @@
 [
   {
-    "trait"      : "toa",
-    "description": "Found in the Tombs of Amascut. Its stats scale with the raid level and party size.",
-    "monsterIds" : [
-      11719, 11721, 11724, 11725, 11726, 11730, 11732, 11751, 11753, 11754, 11755, 11756, 11757, 11758, 11761, 11762,
-      11763, 11764, 11778, 11779, 11780, 11789, 11790, 11791, 11792, 11793, 11794, 11795, 11796, 11797, 11798, 11799
+    "trait": "toa",
+    "description": "Found in the Tombs of Amascut. Its stats scale with the raid level and, apart from toa-fixed-hitpoints, its hitpoints with the party size.",
+    "monsterIds": [
+      11709, 11710, 11711, 11712, 11713, 11714, 11715, 11716, 11717, 11718, 11719, 11721, 11724, 11725, 11726, 11730,
+      11732, 11751, 11753, 11754, 11755, 11756, 11757, 11758, 11761, 11762, 11763, 11764, 11778, 11779, 11780, 11781,
+      11789, 11790, 11791, 11792, 11793, 11794, 11795, 11796, 11797, 11798, 11799
     ]
   },
   {
@@ -152,7 +153,7 @@
   {
     "trait"      : "guaranteed-accuracy",
     "description": "Player attacks always hit.",
-    "monsterIds" : [5916, 5917]
+    "monsterIds" : [5916, 5917, 14180]
   },
   {
     "trait"      : "one-hit",
@@ -162,17 +163,17 @@
   {
     "trait"      : "always-max-melee",
     "description": "Melee attacks always deal their max hit.",
-    "monsterIds" : [11710, 11713, 11755, 11758, 12814, 14179]
+    "monsterIds" : [11710, 11713, 11755, 11758, 12814, 14179, 14180]
   },
   {
     "trait"      : "always-max-ranged",
     "description": "Ranged attacks always deal their max hit.",
-    "monsterIds" : [11711, 11714, 11715, 11717, 12815, 14179]
+    "monsterIds" : [11711, 11714, 11715, 11717, 12815, 14179, 14180]
   },
   {
     "trait"      : "always-max-magic",
     "description": "Magic attacks always deal their max hit.",
-    "monsterIds" : [11709, 11712, 12816, 14150, 14151, 14179]
+    "monsterIds" : [11709, 11712, 12816, 14150, 14151, 14179, 14180]
   },
   {
     "trait": "titan-boss",
@@ -239,5 +240,68 @@
     "trait"      : "scurrius-rat",
     "description": "Giant rat in the Scurrius fight. Rat bone weapons attack it every tick.",
     "monsterIds" : [7223]
+  },
+  {
+    "trait"      : "doom-of-mokhaiotl",
+    "description": "Doom of Mokhaiotl. Its shield and its burrowed form change how much damage it takes.",
+    "monsterIds" : [14707, 14708, 14709],
+    "phases"     : ["Normal", "Shielded", "Burrowing"]
+  },
+  {
+    "trait": "maggot-king",
+    "description": "Maggot King. It can only be hit with melee at low hitpoints, and has a phase in which melee is rewarded.",
+    "monsterIds": [15742],
+    "phases": ["Standard", "Melee Punish"]
+  },
+  {
+    "trait": "mad-angel",
+    "description": "Mad Angel. Attacking from the right side after a sword cleave, or a perfectly timed prayer against the lightning, guarantees a max hit.",
+    "monsterIds": [16305, 16307, 16309, 16311],
+    "phases": ["Standard", "Sword Cleave", "Perfect Lightning"]
+  },
+  {
+    "trait": "bork",
+    "description": "Bork in the Fractured Archive. His flat armour and magic resistance (0 to 6) depend on the hitpoints of the Smorks.",
+    "monsterIds": [16640],
+    "phases": ["Smork HP 100% - 75%", "Smork HP 75% - 50%", "Smork HP 50% - 25%", "Smork HP 25% - 0%", "Stunned"]
+  },
+  {
+    "trait": "ocellus-phase-3",
+    "description": "Ocellus from his third phase on. His magic and ranged defence drop from 250 to 100 while he is airborne and enraged, and his Defence level cannot be reduced below 150.",
+    "monsterIds": [16677],
+    "phases": [
+      "Phase 3",                            "Phase 3 Untethered",                 "Phase 4 Standard",
+      "Phase 4 Explosions - With Speed-Up", "Phase 4 Explosions - No Speed-Up"
+    ]
+  },
+  {
+    "trait"      : "toa-fixed-hitpoints",
+    "description": "Found in the challenge room before Ba-Ba. Its hitpoints do not scale.",
+    "monsterIds" : [11709, 11710, 11711, 11712, 11713, 11714, 11715, 11716, 11717, 11718, 11781]
+  },
+  {
+    "trait"      : "tanglefoot",
+    "description": "Can only be damaged with magic secateurs, whose max hit also depends on the Farming level.",
+    "monsterIds" : [5848, 5853, 5854, 6291, 6353]
+  },
+  {
+    "trait"      : "xarth-corpse",
+    "description": "Corpse that Xarth reanimates. Ice spells, water spells and Undead Grasp bind it.",
+    "monsterIds" : [16687]
+  },
+  {
+    "trait"      : "dreadnoth-jelly",
+    "description": "Jelly spawned by Dreadnoth the Jellied.",
+    "monsterIds" : [16666]
+  },
+  {
+    "trait": "freeze-threshold-140",
+    "description": "Binding spells always succeed with a magic attack bonus of 140 or more. Below that the chance scales with the bonus.",
+    "monsterIds": [8366, 10820, 10828, 12814, 12815, 12816]
+  },
+  {
+    "trait": "freeze-threshold-75",
+    "description": "Binding spells always succeed with a magic attack bonus of 75 or more. Below that the chance scales with the bonus.",
+    "monsterIds": [16687]
   }
 ]

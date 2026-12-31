@@ -31,6 +31,7 @@ export const MonsterSchema = z
     standardRangedDefence: z.number().int(),
     heavyRangedDefence: z.number().int(),
     flatArmour: z.number().int(),
+    magicResistance: z.number().int().describe("Reduces each magic hit, like flat armour does for other hits"),
     attributes: z.array(z.string().min(1)).describe('Monster attributes, e.g. "demon"'),
     weakness: z
       .object({
@@ -41,6 +42,11 @@ export const MonsterSchema = z
       .nullable(),
     burnImmunity: z.enum(["Weak", "Normal", "Strong"]).nullable(),
     slayerCategories: z.array(z.string().min(1)),
+    slayerExperience: z
+      .number()
+      .nonnegative()
+      .nullable()
+      .describe("Slayer experience on task. Null if slayer helmets do not work on it, 0 if they do but the amount is unknown"),
   })
   .strict();
 

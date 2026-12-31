@@ -90922,7 +90922,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "bountyHunter"
   },
   {
     "id"            : 24619,
@@ -90947,7 +90947,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "bountyHunter"
   },
   {
     "id"            : 24664,
@@ -100997,7 +100997,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26696,
@@ -101022,7 +101022,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26697,
@@ -101047,7 +101047,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26698,
@@ -101397,7 +101397,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26722,
@@ -101422,7 +101422,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : 26721,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26723,
@@ -101447,7 +101447,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26724,
@@ -101472,7 +101472,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : 26723,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26725,
@@ -101497,7 +101497,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26726,
@@ -101522,7 +101522,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : 26725,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26727,
@@ -101547,7 +101547,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26728,
@@ -101572,7 +101572,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : 26727,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26729,
@@ -101597,7 +101597,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : null,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26730,
@@ -101622,7 +101622,7 @@
     "prayerBonus"   : 0,
     "members"       : true,
     "variantOf"     : 26729,
-    "availability"  : "standard"
+    "availability"  : "beta"
   },
   {
     "id"            : 26731,
