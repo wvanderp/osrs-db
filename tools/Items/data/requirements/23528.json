@@ -1,0 +1,7 @@
+{
+  "id"          : 23528,
+  "name"        : "Sarachnis cudgel",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 65}
+  ]
+}

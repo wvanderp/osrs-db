@@ -1,0 +1,7 @@
+{
+  "id"          : 5714,
+  "name"        : "Rune spear#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40}
+  ]
+}

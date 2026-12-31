@@ -1,0 +1,7 @@
+{
+  "id"          : 11227,
+  "name"        : "Dragon arrow#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 60}
+  ]
+}

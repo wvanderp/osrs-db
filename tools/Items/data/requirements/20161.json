@@ -1,0 +1,8 @@
+{
+  "id"          : 20161,
+  "name"        : "Gilded hasta",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40                                                           },
+    {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+  ]
+}

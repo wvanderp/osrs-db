@@ -1,0 +1,7 @@
+{
+  "id"          : 30070,
+  "name"        : "Dragon hunter wand",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 65}
+  ]
+}

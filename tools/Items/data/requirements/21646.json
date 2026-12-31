@@ -1,0 +1,8 @@
+{
+  "id"          : 21646,
+  "name"        : "Granite longsword",
+  "requirements": [
+    {"type": "skill", "skill": "Attack",   "level": 50},
+    {"type": "skill", "skill": "Strength", "level": 50}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 9299,
+  "name"        : "Silver bolts#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 26}
+  ]
+}

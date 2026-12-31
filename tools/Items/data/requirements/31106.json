@@ -1,0 +1,7 @@
+{
+  "id"          : 31106,
+  "name"        : "Confliction gauntlets",
+  "requirements": [
+    {"type": "skill", "skill": "Hitpoints", "level": 90}
+  ]
+}

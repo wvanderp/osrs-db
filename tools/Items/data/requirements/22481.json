@@ -1,0 +1,7 @@
+{
+  "id"          : 22481,
+  "name"        : "Sanguinesti staff#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 82}
+  ]
+}

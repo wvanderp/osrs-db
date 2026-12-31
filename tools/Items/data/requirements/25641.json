@@ -1,0 +1,7 @@
+{
+  "id"          : 25641,
+  "name"        : "Barronite mace#Normal",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40}
+  ]
+}

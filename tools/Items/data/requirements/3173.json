@@ -1,0 +1,7 @@
+{
+  "id"          : 3173,
+  "name"        : "Mithril spear#Karambwan poison",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 20}
+  ]
+}

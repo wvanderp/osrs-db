@@ -1,0 +1,7 @@
+{
+  "id"          : 34681,
+  "name"        : "Ascension crossbows",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 80}
+  ]
+}

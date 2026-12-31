@@ -1,0 +1,7 @@
+{
+  "id"          : 21905,
+  "name"        : "Dragon bolts#Unpoisoned",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 64}
+  ]
+}

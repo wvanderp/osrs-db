@@ -1,0 +1,7 @@
+{
+  "id"          : 28307,
+  "name"        : "Ultor ring",
+  "requirements": [
+    {"type": "quest", "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE", "note": "Vardorvis must have been killed once"}
+  ]
+}

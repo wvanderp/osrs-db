@@ -1,0 +1,7 @@
+{
+  "id"          : 21009,
+  "name"        : "Dragon shortsword",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 29889,
+  "name"        : "Glacial temotli",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 55}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id"          : 20733,
+  "name"        : "Mystic mist staff",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40},
+    {"type": "skill", "skill": "Magic",  "level": 40}
+  ]
+}

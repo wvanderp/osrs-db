@@ -1,0 +1,7 @@
+{
+  "id"          : 21967,
+  "name"        : "Ruby dragon bolts",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 64}
+  ]
+}

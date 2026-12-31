@@ -1,0 +1,10 @@
+{
+  "id"          : 31096,
+  "name"        : "Avernic treads (pe)(et)",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",   "level": 80},
+    {"type": "skill", "skill": "Defence",  "level": 80},
+    {"type": "skill", "skill": "Strength", "level": 80},
+    {"type": "skill", "skill": "Magic",    "level": 80}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 28226,
+  "name"        : "3rd Age felling axe",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 65}
+  ]
+}

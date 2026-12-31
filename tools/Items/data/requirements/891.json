@@ -1,0 +1,7 @@
+{
+  "id"          : 891,
+  "name"        : "Adamant arrow#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 30}
+  ]
+}

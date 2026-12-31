@@ -1,0 +1,7 @@
+{
+  "id"          : 13381,
+  "name"        : "Shayzien body (5)",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 20}
+  ]
+}

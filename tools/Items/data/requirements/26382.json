@@ -1,0 +1,7 @@
+{
+  "id"          : 26382,
+  "name"        : "Torva full helm#Restored",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 80}
+  ]
+}

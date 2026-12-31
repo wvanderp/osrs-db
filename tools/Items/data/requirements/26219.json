@@ -1,0 +1,7 @@
+{
+  "id"          : 26219,
+  "name"        : "Osmumten's fang",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 82}
+  ]
+}

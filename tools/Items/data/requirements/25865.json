@@ -1,0 +1,8 @@
+{
+  "id"          : 25865,
+  "name"        : "Bow of Faerdhinen#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",  "level": 80},
+    {"type": "skill", "skill": "Agility", "level": 70}
+  ]
+}

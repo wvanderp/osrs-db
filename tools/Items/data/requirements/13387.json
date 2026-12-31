@@ -1,0 +1,8 @@
+{
+  "id"          : 13387,
+  "name"        : "Xerician top",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",   "level": 20},
+    {"type": "skill", "skill": "Defence", "level": 10}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 20158,
+  "name"        : "Gilded spear",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40}
+  ]
+}

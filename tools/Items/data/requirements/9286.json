@@ -1,0 +1,7 @@
+{
+  "id"          : 9286,
+  "name"        : "Blurite bolts#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 16}
+  ]
+}

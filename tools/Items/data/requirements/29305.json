@@ -1,0 +1,8 @@
+{
+  "id"          : 29305,
+  "name"        : "Hunter's spear",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",   "level": 55},
+    {"type": "skill", "skill": "Strength", "level": 30}
+  ]
+}

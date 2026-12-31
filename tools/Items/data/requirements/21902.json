@@ -1,0 +1,7 @@
+{
+  "id"          : 21902,
+  "name"        : "Dragon crossbow",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 64}
+  ]
+}

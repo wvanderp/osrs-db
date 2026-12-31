@@ -1,0 +1,12 @@
+{
+  "id"          : 22978,
+  "name"        : "Dragon hunter lance",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 78},
+    {
+      "type" : "quest",
+      "quest": "BARBARIAN_TRAINING",
+      "note" : "Firemaking (without the pyre step), Fishing and Smithing sections"
+    }
+  ]
+}

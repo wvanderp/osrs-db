@@ -1,0 +1,7 @@
+{
+  "id"          : 5618,
+  "name"        : "Steel arrow#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 5}
+  ]
+}

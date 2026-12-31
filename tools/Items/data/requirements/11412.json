@@ -1,0 +1,8 @@
+{
+  "id"          : 11412,
+  "name"        : "Adamant hasta#Poison++",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 30},
+    {"type": "quest", "quest": "BARBARIAN_TRAINING", "note": "Specifically the Smithing portion of Barbarian Training."}
+  ]
+}

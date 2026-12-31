@@ -1,0 +1,7 @@
+{
+  "id"          : 20483,
+  "name"        : "Decorative sword (gold)#Broken",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 30}
+  ]
+}

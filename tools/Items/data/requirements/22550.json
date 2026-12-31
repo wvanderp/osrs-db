@@ -1,0 +1,7 @@
+{
+  "id"          : 22550,
+  "name"        : "Craw's bow#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 60}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 9296,
+  "name"        : "Mithril bolts#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 36}
+  ]
+}

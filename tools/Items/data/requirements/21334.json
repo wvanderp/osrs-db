@@ -1,0 +1,7 @@
+{
+  "id"          : 21334,
+  "name"        : "Amethyst arrow#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 50}
+  ]
+}

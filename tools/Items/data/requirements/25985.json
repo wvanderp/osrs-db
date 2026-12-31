@@ -1,0 +1,9 @@
+{
+  "id"          : 25985,
+  "name"        : "Elidinis' ward",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",   "level": 80},
+    {"type": "skill", "skill": "Defence", "level": 80},
+    {"type": "skill", "skill": "Prayer",  "level": 80}
+  ]
+}

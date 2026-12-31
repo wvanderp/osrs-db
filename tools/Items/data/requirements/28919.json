@@ -1,0 +1,7 @@
+{
+  "id"          : 28919,
+  "name"        : "Tonalztics of Ralos#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 75}
+  ]
+}

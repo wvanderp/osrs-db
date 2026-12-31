@@ -1,0 +1,7 @@
+{
+  "id"          : 33716,
+  "name"        : "Blisterwood stake",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 50}
+  ]
+}

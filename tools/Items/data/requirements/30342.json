@@ -2,7 +2,6 @@
   "id"          : 30342,
   "name"        : "Infernal harpoon (or) (Trailblazer Reloaded)",
   "requirements": [
-    {"type": "skill", "skill": "Fishing", "level": 75},
-    {"type": "skill", "skill": "Cooking", "level": 85}
+    {"type": "skill", "skill": "Attack", "level": 60}
   ]
 }

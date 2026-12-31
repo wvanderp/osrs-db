@@ -1,0 +1,7 @@
+{
+  "id"          : 9295,
+  "name"        : "Steel bolts#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 31}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 29796,
+  "name"        : "Noxious halberd",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 80}
+  ]
+}

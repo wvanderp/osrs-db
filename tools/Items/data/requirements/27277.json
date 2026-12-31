@@ -1,0 +1,7 @@
+{
+  "id"          : 27277,
+  "name"        : "Tumeken's shadow#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 85}
+  ]
+}

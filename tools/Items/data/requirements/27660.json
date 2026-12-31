@@ -1,0 +1,7 @@
+{
+  "id"          : 27660,
+  "name"        : "Ursine chainmace#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 70}
+  ]
+}

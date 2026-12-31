@@ -1,0 +1,7 @@
+{
+  "id"          : 5637,
+  "name"        : "Steel dart#Poison++",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 5}
+  ]
+}

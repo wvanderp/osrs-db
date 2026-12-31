@@ -1,0 +1,8 @@
+{
+  "id"          : 27229,
+  "name"        : "Masori body",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",  "level": 80},
+    {"type": "skill", "skill": "Defence", "level": 30}
+  ]
+}

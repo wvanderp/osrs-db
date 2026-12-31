@@ -1,1 +1,7 @@
-{"id": 880, "name": "Pearl Bolts", "requirements": []}
+{
+  "id"          : 880,
+  "name"        : "Pearl Bolts",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 26}
+  ]
+}

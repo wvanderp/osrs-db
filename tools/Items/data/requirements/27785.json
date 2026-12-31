@@ -1,0 +1,7 @@
+{
+  "id"          : 27785,
+  "name"        : "Thammaron's sceptre (a)#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 60}
+  ]
+}

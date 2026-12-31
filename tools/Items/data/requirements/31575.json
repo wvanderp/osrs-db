@@ -1,0 +1,7 @@
+{
+  "id"          : 31575,
+  "name"        : "Camphor blowpipe#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 45}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 5678,
+  "name"        : "Rune dagger#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40}
+  ]
+}

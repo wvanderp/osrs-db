@@ -1,0 +1,7 @@
+{
+  "id"          : 4582,
+  "name"        : "Black spear#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 10}
+  ]
+}

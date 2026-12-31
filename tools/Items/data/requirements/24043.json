@@ -1,0 +1,7 @@
+{
+  "id"          : 24043,
+  "name"        : "Dragonstone boots",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 40}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 34419,
+  "name"        : "Amulet of earth",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 59}
+  ]
+}

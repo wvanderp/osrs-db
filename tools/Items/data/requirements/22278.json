@@ -1,0 +1,8 @@
+{
+  "id"          : 22278,
+  "name"        : "Blue d'hide shield",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",  "level": 50},
+    {"type": "skill", "skill": "Defence", "level": 40}
+  ]
+}

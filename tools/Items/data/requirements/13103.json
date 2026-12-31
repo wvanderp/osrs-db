@@ -1,0 +1,7 @@
+{
+  "id"          : 13103,
+  "name"        : "Karamja gloves 4",
+  "requirements": [
+    {"type": "diary", "diary": "KARAMJA_ELITE"}
+  ]
+}

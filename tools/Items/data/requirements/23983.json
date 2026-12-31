@@ -1,0 +1,9 @@
+{
+  "id"          : 23983,
+  "name"        : "Crystal bow#Active",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged",  "level": 70                         },
+    {"type": "skill", "skill": "Agility", "level": 50                         },
+    {"type": "quest",                                  "quest": "ROVING_ELVES"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id"          : 20736,
+  "name"        : "Dust battlestaff",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 30},
+    {"type": "skill", "skill": "Magic",  "level": 30}
+  ]
+}

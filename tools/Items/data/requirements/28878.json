@@ -1,0 +1,7 @@
+{
+  "id"          : 28878,
+  "name"        : "Moonlight antler bolts",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 66}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id"          : 20730,
+  "name"        : "Mist battlestaff",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 30},
+    {"type": "skill", "skill": "Magic",  "level": 30}
+  ]
+}

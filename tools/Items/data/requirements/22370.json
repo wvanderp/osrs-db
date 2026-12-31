@@ -1,0 +1,8 @@
+{
+  "id"          : 22370,
+  "name"        : "Bryophyta's staff#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 30},
+    {"type": "skill", "skill": "Magic",  "level": 30}
+  ]
+}

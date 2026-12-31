@@ -1,0 +1,8 @@
+{
+  "id"          : 22743,
+  "name"        : "Dragon hasta#Karambwan poison",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60                                                           },
+    {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+  ]
+}

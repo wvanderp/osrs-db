@@ -1,0 +1,8 @@
+{
+  "id"          : 25410,
+  "name"        : "Bloodbark boots",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",   "level": 60},
+    {"type": "skill", "skill": "Defence", "level": 60}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 29570,
+  "name"        : "Dark squall robe bottom",
+  "requirements": [
+    {"type": "quest", "quest": "WHILE_GUTHIX_SLEEPS"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 5660,
+  "name"        : "Rune knife#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 40}
+  ]
+}

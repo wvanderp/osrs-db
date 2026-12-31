@@ -1,0 +1,7 @@
+{
+  "id"          : 28794,
+  "name"        : "Bone shortbow",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 50}
+  ]
+}

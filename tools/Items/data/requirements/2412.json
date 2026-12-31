@@ -2,6 +2,7 @@
   "id"          : 2412,
   "name"        : "Saradomin cape",
   "requirements": [
-    {"type": "quest", "quest": "MAGE_ARENA_I"}
+    {"type": "skill", "skill": "Magic", "level": 60                         },
+    {"type": "quest",                                "quest": "MAGE_ARENA_I"}
   ]
 }

@@ -1,0 +1,7 @@
+{
+  "id"          : 29589,
+  "name"        : "Emberlight",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 77}
+  ]
+}

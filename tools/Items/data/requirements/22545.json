@@ -1,0 +1,7 @@
+{
+  "id"          : 22545,
+  "name"        : "Viggora's chainmace#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 30753,
+  "name"        : "Oathplate chest",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 78}
+  ]
+}

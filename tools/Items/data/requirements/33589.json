@@ -1,0 +1,7 @@
+{
+  "id"          : 33589,
+  "name"        : "Seeking amethyst arrow",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 50}
+  ]
+}

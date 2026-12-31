@@ -1,0 +1,7 @@
+{
+  "id"          : 2535,
+  "name"        : "Steel fire arrow#Lit",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 5}
+  ]
+}

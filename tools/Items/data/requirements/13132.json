@@ -1,0 +1,7 @@
+{
+  "id"          : 13132,
+  "name"        : "Fremennik sea boots 4",
+  "requirements": [
+    {"type": "diary", "diary": "FREMENNIK_ELITE"}
+  ]
+}

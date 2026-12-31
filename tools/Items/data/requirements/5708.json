@@ -1,0 +1,7 @@
+{
+  "id"          : 5708,
+  "name"        : "Steel spear#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 5}
+  ]
+}

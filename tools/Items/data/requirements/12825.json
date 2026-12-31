@@ -1,0 +1,9 @@
+{
+  "id"          : 12825,
+  "name"        : "Arcane spirit shield",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 75},
+    {"type": "skill", "skill": "Prayer",  "level": 70},
+    {"type": "skill", "skill": "Magic",   "level": 65}
+  ]
+}

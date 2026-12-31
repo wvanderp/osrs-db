@@ -1,0 +1,7 @@
+{
+  "id"          : 13197,
+  "name"        : "Tanzanite helm#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 75}
+  ]
+}

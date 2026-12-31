@@ -1,0 +1,8 @@
+{
+  "id"          : 24421,
+  "name"        : "Inquisitor's plateskirt",
+  "requirements": [
+    {"type": "skill", "skill": "Defence",  "level": 30},
+    {"type": "skill", "skill": "Strength", "level": 70}
+  ]
+}

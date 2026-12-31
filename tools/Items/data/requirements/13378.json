@@ -1,0 +1,7 @@
+{
+  "id"          : 13378,
+  "name"        : "Shayzien boots (5)",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 20}
+  ]
+}

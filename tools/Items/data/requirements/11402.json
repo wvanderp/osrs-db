@@ -1,0 +1,8 @@
+{
+  "id"          : 11402,
+  "name"        : "Mithril hasta#Karambwan poison",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 20                                                           },
+    {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+  ]
+}

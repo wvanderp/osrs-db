@@ -1,0 +1,8 @@
+{
+  "id"          : 29025,
+  "name"        : "Blood Moon tassets#New",
+  "requirements": [
+    {"type": "skill", "skill": "Defence",  "level": 50},
+    {"type": "skill", "skill": "Strength", "level": 75}
+  ]
+}

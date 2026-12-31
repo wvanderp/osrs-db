@@ -1,0 +1,8 @@
+{
+  "id"          : 4160,
+  "name"        : "Broad arrows",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 50},
+    {"type": "skill", "skill": "Slayer", "level": 55}
+  ]
+}

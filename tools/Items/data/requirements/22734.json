@@ -1,0 +1,8 @@
+{
+  "id"          : 22734,
+  "name"        : "Dragon hasta#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60                                                           },
+    {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+  ]
+}

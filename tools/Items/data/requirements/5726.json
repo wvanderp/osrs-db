@@ -1,0 +1,7 @@
+{
+  "id"          : 5726,
+  "name"        : "Adamant spear#Poison++",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 30}
+  ]
+}

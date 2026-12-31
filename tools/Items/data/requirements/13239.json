@@ -1,0 +1,8 @@
+{
+  "id"          : 13239,
+  "name"        : "Primordial boots",
+  "requirements": [
+    {"type": "skill", "skill": "Strength", "level": 75},
+    {"type": "skill", "skill": "Defence",  "level": 75}
+  ]
+}

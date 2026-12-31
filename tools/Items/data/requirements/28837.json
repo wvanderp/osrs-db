@@ -1,0 +1,10 @@
+{
+  "id"          : 28837,
+  "name"        : "Irit tar",
+  "requirements": [
+    { "type": "equipment", "equipment": [28834]                                 },
+    { "type": "skill",                           "skill": "Attack", "level": 80 },
+    { "type": "skill",                           "skill": "Ranged", "level": 80 },
+    { "type": "skill",                           "skill": "Magic",  "level": 80 }
+  ]
+}

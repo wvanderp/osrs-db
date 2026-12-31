@@ -1,0 +1,7 @@
+{
+  "id"          : 12612,
+  "name"        : "Book of Darkness",
+  "requirements": [
+    {"type": "quest", "quest": "HORROR_FROM_THE_DEEP"}
+  ]
+}

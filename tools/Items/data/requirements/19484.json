@@ -1,0 +1,7 @@
+{
+  "id"          : 19484,
+  "name"        : "Dragon javelin#Unpoisoned",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 65}
+  ]
+}

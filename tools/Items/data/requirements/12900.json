@@ -1,0 +1,7 @@
+{
+  "id"          : 12900,
+  "name"        : "Trident of the Swamp#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 78}
+  ]
+}

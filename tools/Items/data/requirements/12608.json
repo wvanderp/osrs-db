@@ -1,0 +1,7 @@
+{
+  "id"          : 12608,
+  "name"        : "Book of War",
+  "requirements": [
+    {"type": "quest", "quest": "HORROR_FROM_THE_DEEP"}
+  ]
+}

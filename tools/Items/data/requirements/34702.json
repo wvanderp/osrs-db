@@ -1,0 +1,7 @@
+{
+  "id"          : 34702,
+  "name"        : "Onyx ascension bolts",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 80}
+  ]
+}

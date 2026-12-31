@@ -1,0 +1,8 @@
+{
+  "id"          : 26245,
+  "name"        : "Virtus robe bottom",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",   "level": 78},
+    {"type": "skill", "skill": "Defence", "level": 75}
+  ]
+}

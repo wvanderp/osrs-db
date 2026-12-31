@@ -1,0 +1,9 @@
+{
+  "id"          : 28834,
+  "name"        : "Tecu salamander",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 80},
+    {"type": "skill", "skill": "Magic",  "level": 80},
+    {"type": "skill", "skill": "Ranged", "level": 80}
+  ]
+}

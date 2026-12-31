@@ -1,0 +1,7 @@
+{
+  "id"          : 34725,
+  "name"        : "Zorya's tome#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 85}
+  ]
+}

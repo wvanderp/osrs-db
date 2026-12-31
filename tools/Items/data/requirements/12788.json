@@ -1,0 +1,7 @@
+{
+  "id"          : 12788,
+  "name"        : "Magic shortbow (i)",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 50}
+  ]
+}

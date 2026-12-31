@@ -1,0 +1,7 @@
+{
+  "id"          : 22324,
+  "name"        : "Ghrazi rapier",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 80}
+  ]
+}

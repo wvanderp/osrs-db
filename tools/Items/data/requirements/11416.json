@@ -1,0 +1,8 @@
+{
+  "id"          : 11416,
+  "name"        : "Rune hasta#Karambwan poison",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40                                                           },
+    {"type": "quest",                                 "quest": "BARBARIAN_TRAINING", "note": "Smithing section"}
+  ]
+}

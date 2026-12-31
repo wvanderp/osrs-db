@@ -1,0 +1,7 @@
+{
+  "id"          : 5627,
+  "name"        : "Rune arrow#Poison++",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 40}
+  ]
+}

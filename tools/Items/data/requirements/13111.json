@@ -1,0 +1,7 @@
+{
+  "id"          : 13111,
+  "name"        : "Wilderness sword 4",
+  "requirements": [
+    {"type": "diary", "diary": "WILDERNESS_ELITE"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 24240,
+  "name"        : "Imbued Guthix cape#Broken",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 75}
+  ]
+}

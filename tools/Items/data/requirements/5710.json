@@ -1,0 +1,7 @@
+{
+  "id"          : 5710,
+  "name"        : "Mithril spear#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 20}
+  ]
+}

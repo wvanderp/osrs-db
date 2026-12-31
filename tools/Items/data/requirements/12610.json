@@ -1,0 +1,7 @@
+{
+  "id"          : 12610,
+  "name"        : "Book of Law",
+  "requirements": [
+    {"type": "quest", "quest": "HORROR_FROM_THE_DEEP"}
+  ]
+}

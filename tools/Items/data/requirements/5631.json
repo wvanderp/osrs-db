@@ -1,0 +1,7 @@
+{
+  "id"          : 5631,
+  "name"        : "Black dart#Poison+",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 10}
+  ]
+}

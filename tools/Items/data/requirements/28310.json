@@ -1,0 +1,11 @@
+{
+  "id"          : 28310,
+  "name"        : "Venator ring",
+  "requirements": [
+    {
+      "type" : "quest",
+      "quest": "DESERT_TREASURE_II__THE_FALLEN_EMPIRE",
+      "note" : "The Leviathan must have been killed once"
+    }
+  ]
+}

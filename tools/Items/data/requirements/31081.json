@@ -1,0 +1,7 @@
+{
+  "id"          : 31081,
+  "name"        : "Antler guard",
+  "requirements": [
+    {"type": "skill", "skill": "Prayer", "level": 50}
+  ]
+}

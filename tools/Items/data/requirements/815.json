@@ -1,0 +1,7 @@
+{
+  "id"          : 815,
+  "name"        : "Mithril dart#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 20}
+  ]
+}

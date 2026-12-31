@@ -1,0 +1,8 @@
+{
+  "id"          : 33718,
+  "name"        : "Hallowed flail",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 50                                 },
+    {"type": "quest",                                 "quest": "THE_BLOOD_MOON_RISES"}
+  ]
+}

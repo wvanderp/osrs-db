@@ -1,1 +1,7 @@
-{"id": 2540, "name": "Rune fire arrow#Unlit", "requirements": []}
+{
+  "id"          : 2540,
+  "name"        : "Rune fire arrow#Unlit",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 40}
+  ]
+}

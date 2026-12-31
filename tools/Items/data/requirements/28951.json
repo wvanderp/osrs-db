@@ -1,0 +1,7 @@
+{
+  "id"          : 28951,
+  "name"        : "Dizana's quiver#Charged",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 75}
+  ]
+}

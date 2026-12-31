@@ -2,6 +2,6 @@
   "id"          : 9243,
   "name"        : "Diamond bolts (e)",
   "requirements": [
-    {"type": "skill", "skill": "Magic", "level": 57}
+    {"type": "skill", "skill": "Ranged", "level": 46}
   ]
 }

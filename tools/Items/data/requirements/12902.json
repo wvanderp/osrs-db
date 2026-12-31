@@ -1,0 +1,8 @@
+{
+  "id"          : 12902,
+  "name"        : "Toxic Staff of the Dead#Uncharged",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 75},
+    {"type": "skill", "skill": "Magic",  "level": 75}
+  ]
+}

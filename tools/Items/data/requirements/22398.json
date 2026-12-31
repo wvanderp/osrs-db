@@ -1,0 +1,7 @@
+{
+  "id"          : 22398,
+  "name"        : "Ivandis flail",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 40}
+  ]
+}

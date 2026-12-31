@@ -1,0 +1,7 @@
+{
+  "id"          : 25818,
+  "name"        : "Book of the Dead",
+  "requirements": [
+    {"type": "quest", "quest": "A_KINGDOM_DIVIDED"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 9291,
+  "name"        : "Runite bolts#Poison",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 61}
+  ]
+}

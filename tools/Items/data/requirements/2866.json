@@ -2,6 +2,7 @@
   "id"          : 2866,
   "name"        : "Ogre arrow",
   "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 30},
     {
       "type"     : "equipment",
       "equipment": [2883, 4827],

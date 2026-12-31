@@ -1,0 +1,7 @@
+{
+  "id"          : 20849,
+  "name"        : "Dragon thrownaxe",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 61}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id"          : 12658,
+  "name"        : "Iban's staff (u)",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",  "level": 50                             },
+    {"type": "skill", "skill": "Attack", "level": 50                             },
+    {"type": "quest",                                 "quest": "UNDERGROUND_PASS"}
+  ]
+}

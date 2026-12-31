@@ -1,0 +1,7 @@
+{
+  "id"          : 26374,
+  "name"        : "Zaryte crossbow",
+  "requirements": [
+    {"type": "skill", "skill": "Ranged", "level": 80}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 23345,
+  "name"        : "3rd Age druidic cloak",
+  "requirements": [
+    {"type": "skill", "skill": "Prayer", "level": 65}
+  ]
+}

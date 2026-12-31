@@ -1,0 +1,7 @@
+{
+  "id"          : 30305,
+  "name"        : "Arclight#Inactive",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 75}
+  ]
+}

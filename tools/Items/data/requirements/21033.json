@@ -1,0 +1,7 @@
+{
+  "id"          : 21033,
+  "name"        : "Infernal harpoon (uncharged)",
+  "requirements": [
+    {"type": "skill", "skill": "Attack", "level": 60}
+  ]
+}

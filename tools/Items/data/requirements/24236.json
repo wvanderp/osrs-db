@@ -1,0 +1,7 @@
+{
+  "id"          : 24236,
+  "name"        : "Imbued Saradomin cape#Broken",
+  "requirements": [
+    {"type": "skill", "skill": "Magic", "level": 75}
+  ]
+}

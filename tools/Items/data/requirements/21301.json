@@ -1,0 +1,7 @@
+{
+  "id"          : 21301,
+  "name"        : "Obsidian platebody",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 60}
+  ]
+}

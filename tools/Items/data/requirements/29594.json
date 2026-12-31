@@ -1,0 +1,8 @@
+{
+  "id"          : 29594,
+  "name"        : "Purging staff",
+  "requirements": [
+    {"type": "skill", "skill": "Magic",  "level": 77},
+    {"type": "skill", "skill": "Attack", "level": 50}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id"          : 13367,
+  "name"        : "Shayzien gloves (3)",
+  "requirements": [
+    {"type": "skill", "skill": "Defence", "level": 20}
+  ]
+}
