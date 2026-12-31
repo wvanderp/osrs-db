@@ -57,8 +57,6 @@ Left out are monsters without hitpoints or a live ID, discontinued monsters, sta
 
 `drainRate` is the drain effect that is added to the drain counter each tick. The wiki lists points per minute without prayer bonus, which is the drain effect divided by 0.6.
 
-Zeal also needs 75 Attack and 75 Strength, which has no field.
-
 ### Boosts
 
 A boost is `base + level * percent / 100`, rounded towards zero. In `conditions`, the highest met tier per skill applies. Divine potions and barbarian mixes boost the same as the normal potion and are not listed.
