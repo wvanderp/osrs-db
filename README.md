@@ -35,6 +35,12 @@ All files in the `data/` directory can be imported using the pattern `osrs-db/[f
 - `osrs-db/objects.g.json` - All game objects data
 - `osrs-db/quests.g.json` - All quests data
 - `osrs-db/slotStats.g.json` - Item slot statistics
+- `osrs-db/equipment.g.json` - Equipment bonuses, weapon categories, variants and availability
+- `osrs-db/monsters.g.json` - Monster combat stats
+- `osrs-db/spells.g.json`, `osrs-db/prayers.g.json`, `osrs-db/boosts.g.json` - Combat spells, prayers and stat boosts
+- `osrs-db/combatStyles.g.json` - Combat styles per weapon category
+- `osrs-db/weaponAmmo.g.json` - Ammo each ranged weapon can fire
+- `osrs-db/monsterTraits.g.json` - Special combat rules per monster
 - `osrs-db/cache-number.json` - Current cache version information
 
 ### TypeScript Support

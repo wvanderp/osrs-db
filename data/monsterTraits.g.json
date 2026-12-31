@@ -1,0 +1,307 @@
+[
+  {
+    "trait": "toa",
+    "description": "Found in the Tombs of Amascut. Its stats scale with the raid level and, apart from toa-fixed-hitpoints, its hitpoints with the party size.",
+    "monsterIds": [
+      11709, 11710, 11711, 11712, 11713, 11714, 11715, 11716, 11717, 11718, 11719, 11721, 11724, 11725, 11726, 11730,
+      11732, 11751, 11753, 11754, 11755, 11756, 11757, 11758, 11761, 11762, 11763, 11764, 11778, 11779, 11780, 11781,
+      11789, 11790, 11791, 11792, 11793, 11794, 11795, 11796, 11797, 11798, 11799
+    ]
+  },
+  {
+    "trait"      : "toa-path",
+    "description": "Boss or summon of a path in the Tombs of Amascut. It also scales with the level of that path.",
+    "monsterIds" : [
+      11719, 11721, 11724, 11725, 11726, 11730, 11732, 11778, 11779, 11780, 11789, 11790, 11791, 11792, 11793, 11794,
+      11795, 11796, 11797, 11798, 11799
+    ]
+  },
+  {
+    "trait"      : "toa-warden-core",
+    "description": "Ejected core of a warden. Every melee hit is a guaranteed max hit.",
+    "monsterIds" : [11755, 11758]
+  },
+  {
+    "trait"      : "toa-warden-p2",
+    "description": "Warden in the second phase, which takes reduced damage and has its own accuracy and damage rules.",
+    "monsterIds" : [11753, 11754, 11756, 11757]
+  },
+  {
+    "trait"      : "toa-kephri-overlord",
+    "description": "Overlord scarab that Kephri summons.",
+    "monsterIds" : [11724, 11725, 11726]
+  },
+  {
+    "trait"      : "tob",
+    "description": "Found in the normal or hard mode Theatre of Blood. Its hitpoints scale with the party size.",
+    "monsterIds" : [
+       8340,  8342,  8343,  8344,  8345,  8346,  8347,  8348,  8349,  8350,  8351,  8352,  8353,  8354,  8355,  8356,
+       8357,  8359,  8360,  8361,  8362,  8363,  8366,  8367,  8369,  8370,  8371,  8372,  8373,  8374,  8375,  8381,
+       8382,  8383,  8384,  8385,  8387,  8388, 10772, 10791, 10792, 10793, 10794, 10795, 10796, 10797, 10798, 10799,
+      10800, 10801, 10802, 10803, 10804, 10805, 10806, 10807, 10808, 10809, 10810, 10813, 10822, 10828, 10829, 10847,
+      10848, 10849, 10850, 10851, 10852, 10853, 10858, 10859, 10860, 10862, 10867, 10868
+    ]
+  },
+  {
+    "trait"      : "tob-entry",
+    "description": "Found in the entry mode Theatre of Blood, which has its own hitpoints scaling.",
+    "monsterIds" : [
+      10768, 10774, 10775, 10776, 10777, 10778, 10779, 10780, 10781, 10782, 10783, 10784, 10785, 10786, 10787, 10788,
+      10789, 10812, 10814, 10820, 10821, 10830, 10831, 10832, 10833, 10834, 10835, 10836, 10841, 10842, 10843, 10844,
+      10864, 10865
+    ]
+  },
+  {
+    "trait"      : "verzik-p1",
+    "description": "First phase of Verzik Vitur. Her shield caps the damage of every weapon except the Dawnbringer.",
+    "monsterIds" : [8369, 8370, 8371, 10830, 10831, 10832, 10847, 10848, 10849]
+  },
+  {
+    "trait"      : "cox-tekton",
+    "description": "Tekton in the Chambers of Xeric. He has his own defence scaling and takes 80% less magic damage.",
+    "monsterIds" : [7540, 7541, 7542, 7543]
+  },
+  {
+    "trait": "cox-guardian",
+    "description": "Guardian in the Chambers of Xeric. Only pickaxes damage it and its hitpoints scale with the party's Mining level.",
+    "monsterIds": [7569, 7571]
+  },
+  {
+    "trait"      : "cox-olm-head",
+    "description": "Head of the Great Olm, which has its own scaling.",
+    "monsterIds" : [7551, 7554]
+  },
+  {
+    "trait"      : "cox-olm-melee-hand",
+    "description": "Left claw of the Great Olm (the melee hand).",
+    "monsterIds" : [7552, 7555]
+  },
+  {
+    "trait"      : "cox-olm-mage-hand",
+    "description": "Right claw of the Great Olm (the mage hand).",
+    "monsterIds" : [7550, 7553]
+  },
+  {
+    "trait"      : "cox-glowing-crystal",
+    "description": "Crystal that heals Vasa Nistirio. It has its own scaling and takes a third of the magic damage.",
+    "monsterIds" : [7568]
+  },
+  {
+    "trait": "cox-ice-demon",
+    "description": "Ice demon in the Chambers of Xeric. Damage to it is reduced by 67%, except from fire spells (which deal 250%) and demonbane.",
+    "monsterIds": [7584]
+  },
+  {
+    "trait": "cox-magic-is-defensive",
+    "description": "Its Magic level scales as a defensive stat in the Chambers of Xeric because it does not attack with magic.",
+    "monsterIds": [7530, 7531, 7532, 7533, 7538, 7539, 7540, 7541, 7542, 7543, 7550, 7552, 7553, 7555, 7559]
+  },
+  {
+    "trait"      : "cox-singles-scaling",
+    "description": "Always uses the solo scaling of the Chambers of Xeric, whatever the party size.",
+    "monsterIds" : [7538, 7539, 7548]
+  },
+  {
+    "trait"      : "nightmare-totem",
+    "description": "Totem of The Nightmare that has to be charged. Magic damage to it is doubled.",
+    "monsterIds" : [9435, 9438, 9441, 9444]
+  },
+  {
+    "trait"      : "magic-defence-uses-defence",
+    "description": "Rolls its Defence level instead of its Magic level against magic attacks.",
+    "monsterIds" : [
+       7584,  8369,  8370,  8371,  8372,  8373,  8374,  8375,  8917,  8918,  8919,  8920,  9118, 10830, 10831, 10832,
+      10833, 10834, 10835, 10836, 10847, 10848, 10849, 10850, 10851, 10852, 10853, 11709, 11712
+    ]
+  },
+  {
+    "trait"      : "immune-melee",
+    "description": "Out of reach of melee weapons. Of these, only Zulrah can be hit with a halberd.",
+    "monsterIds" : [494, 2042, 2043, 2044, 7533, 7706, 7708, 12214, 12215, 12219]
+  },
+  {
+    "trait"      : "immune-melee-except-salamander",
+    "description": "Flies out of reach of melee weapons. Only salamanders and halberds reach it.",
+    "monsterIds" : [3169, 3170, 3171, 3172, 3173, 3174, 3175, 3176, 3177, 3178, 3179, 3180, 3181, 3182, 3183, 7037]
+  },
+  {
+    "trait"      : "immune-ranged",
+    "description": "Takes no ranged damage.",
+    "monsterIds" : [
+      2137, 2138, 2139, 2140, 2141, 2142, 2463, 2464, 2465, 2466, 2467, 2468, 7540, 7541, 7542, 7543, 7568, 7851, 7854,
+      7855, 7882, 7883, 7886, 7887, 7888, 7889
+    ]
+  },
+  {
+    "trait"      : "immune-magic",
+    "description": "Takes no magic damage.",
+    "monsterIds" : [
+      2137, 2138, 2139, 2140, 2141, 2142, 2463, 2464, 2465, 2466, 2467, 2468, 7851, 7854, 7855, 7882, 7883, 7886, 7887,
+      7888, 7889
+    ]
+  },
+  {
+    "trait"      : "vespula",
+    "description": "Vespula in the Chambers of Xeric. Melee only reaches her after she has been brought down.",
+    "monsterIds" : [7530, 7531, 7532]
+  },
+  {
+    "trait"      : "zulrah",
+    "description": "Zulrah. Hits above 50 deal 45 to 50 damage instead.",
+    "monsterIds" : [2042, 2043, 2044]
+  },
+  {
+    "trait"      : "guaranteed-accuracy",
+    "description": "Player attacks always hit.",
+    "monsterIds" : [5916, 5917, 14180]
+  },
+  {
+    "trait"      : "one-hit",
+    "description": "Dies to any hit.",
+    "monsterIds" : [7223, 8584, 11193]
+  },
+  {
+    "trait"      : "always-max-melee",
+    "description": "Melee attacks always deal their max hit.",
+    "monsterIds" : [11710, 11713, 11755, 11758, 12814, 14179, 14180]
+  },
+  {
+    "trait"      : "always-max-ranged",
+    "description": "Ranged attacks always deal their max hit.",
+    "monsterIds" : [11711, 11714, 11715, 11717, 12815, 14179, 14180]
+  },
+  {
+    "trait"      : "always-max-magic",
+    "description": "Magic attacks always deal their max hit.",
+    "monsterIds" : [11709, 11712, 12816, 14150, 14151, 14179, 14180]
+  },
+  {
+    "trait": "titan-boss",
+    "description": "Royal Titan. Its huge ranged defence is offset by six times the ranged accuracy for players out of melee distance.",
+    "monsterIds": [12596, 14147],
+    "phases": ["In Melee Range", "Out of Melee Range"]
+  },
+  {
+    "trait": "titan-elemental",
+    "description": "Elemental summoned by the Royal Titans. The hit chance of a spell is the magic attack bonus plus 30 percent, with a minimum of 30.",
+    "monsterIds": [14150, 14151]
+  },
+  {
+    "trait"      : "yama",
+    "description": "Yama. His magic defence depends on whether the tank uses magic.",
+    "monsterIds" : [14176],
+    "phases"     : ["Tank using magic", "Tank not using magic"]
+  },
+  {
+    "trait"      : "yama-void-flare",
+    "description": "Void flare in the Yama fight. Hits on it are guaranteed max hits.",
+    "monsterIds" : [14179]
+  },
+  {
+    "trait": "tormented-demon",
+    "description": "Tormented demon. Its fire shield reduces damage by 20%, except from demonbane and abyssal weapons. While it is defenceless attacks always hit.",
+    "monsterIds": [13599, 13600, 13601, 13602],
+    "phases": ["Shielded", "Shielded (Defenceless)", "Unshielded"]
+  },
+  {
+    "trait"      : "araxxor",
+    "description": "Araxxor, who enrages at 25% of his hitpoints.",
+    "monsterIds" : [13668],
+    "phases"     : ["Standard", "Enraged"]
+  },
+  {
+    "trait": "hueycoatl-tail",
+    "description": "Tail of the Hueycoatl. Damage is capped at 9 if crush is the player's highest attack bonus and at 4 otherwise.",
+    "monsterIds": [14014]
+  },
+  {
+    "trait"      : "hueycoatl-pillar",
+    "description": "Part of the Hueycoatl that takes more damage while players control a pillar.",
+    "monsterIds" : [14009, 14010, 14013, 14014],
+    "phases"     : ["Without Pillar", "With Pillar"]
+  },
+  {
+    "trait"      : "abyssal-sire-transition",
+    "description": "Abyssal Sire, who takes half the damage while moving between phases.",
+    "monsterIds" : [5886, 5889, 5891],
+    "phases"     : ["Standard", "Transition"]
+  },
+  {
+    "trait"      : "infinite-health",
+    "description": "Cannot be killed by damage. Its hitpoints in monsters.g.json are a stand-in.",
+    "monsterIds" : [14779]
+  },
+  {
+    "trait": "eclipse-moon",
+    "description": "Eclipse Moon. Its Clones special attack has its own combat rules and lowers its flat armour from 6 to 4.",
+    "monsterIds": [13012]
+  },
+  {
+    "trait"      : "scurrius-rat",
+    "description": "Giant rat in the Scurrius fight. Rat bone weapons attack it every tick.",
+    "monsterIds" : [7223]
+  },
+  {
+    "trait"      : "doom-of-mokhaiotl",
+    "description": "Doom of Mokhaiotl. Its shield and its burrowed form change how much damage it takes.",
+    "monsterIds" : [14707, 14708, 14709],
+    "phases"     : ["Normal", "Shielded", "Burrowing"]
+  },
+  {
+    "trait": "maggot-king",
+    "description": "Maggot King. It can only be hit with melee at low hitpoints, and has a phase in which melee is rewarded.",
+    "monsterIds": [15742],
+    "phases": ["Standard", "Melee Punish"]
+  },
+  {
+    "trait": "mad-angel",
+    "description": "Mad Angel. Attacking from the right side after a sword cleave, or a perfectly timed prayer against the lightning, guarantees a max hit.",
+    "monsterIds": [16305, 16307, 16309, 16311],
+    "phases": ["Standard", "Sword Cleave", "Perfect Lightning"]
+  },
+  {
+    "trait": "bork",
+    "description": "Bork in the Fractured Archive. His flat armour and magic resistance (0 to 6) depend on the hitpoints of the Smorks.",
+    "monsterIds": [16640],
+    "phases": ["Smork HP 100% - 75%", "Smork HP 75% - 50%", "Smork HP 50% - 25%", "Smork HP 25% - 0%", "Stunned"]
+  },
+  {
+    "trait": "ocellus-phase-3",
+    "description": "Ocellus from his third phase on. His magic and ranged defence drop from 250 to 100 while he is airborne and enraged, and his Defence level cannot be reduced below 150.",
+    "monsterIds": [16677],
+    "phases": [
+      "Phase 3",                            "Phase 3 Untethered",                 "Phase 4 Standard",
+      "Phase 4 Explosions - With Speed-Up", "Phase 4 Explosions - No Speed-Up"
+    ]
+  },
+  {
+    "trait"      : "toa-fixed-hitpoints",
+    "description": "Found in the challenge room before Ba-Ba. Its hitpoints do not scale.",
+    "monsterIds" : [11709, 11710, 11711, 11712, 11713, 11714, 11715, 11716, 11717, 11718, 11781]
+  },
+  {
+    "trait"      : "tanglefoot",
+    "description": "Can only be damaged with magic secateurs, whose max hit also depends on the Farming level.",
+    "monsterIds" : [5848, 5853, 5854, 6291, 6353]
+  },
+  {
+    "trait"      : "xarth-corpse",
+    "description": "Corpse that Xarth reanimates. Ice spells, water spells and Undead Grasp bind it.",
+    "monsterIds" : [16687]
+  },
+  {
+    "trait"      : "dreadnoth-jelly",
+    "description": "Jelly spawned by Dreadnoth the Jellied.",
+    "monsterIds" : [16666]
+  },
+  {
+    "trait": "freeze-threshold-140",
+    "description": "Binding spells always succeed with a magic attack bonus of 140 or more. Below that the chance scales with the bonus.",
+    "monsterIds": [8366, 10820, 10828, 12814, 12815, 12816]
+  },
+  {
+    "trait": "freeze-threshold-75",
+    "description": "Binding spells always succeed with a magic attack bonus of 75 or more. Below that the chance scales with the bonus.",
+    "monsterIds": [16687]
+  }
+]

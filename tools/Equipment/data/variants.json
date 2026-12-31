@@ -1,0 +1,50 @@
+{
+  "teleportJewellery": [
+    "Amulet of glory",
+    "Amulet of glory (t)",
+    "Combat bracelet",
+    "Skills necklace",
+    "Ring of wealth",
+    "Ring of wealth (i)",
+    "Digsite pendant",
+    "Necklace of passage",
+    "Burning amulet"
+  ],
+  "recolours": [
+    ["^Masori assembler max cape$", "Assembler max cape"],
+    ["^Masori assembler$", "Ava's assembler"],
+    ["^Amulet of eternal glory$", "Amulet of glory"],
+    ["^Amulet of rancour \\(s\\)$", "Amulet of rancour"],
+    ["^Obsidian cape \\(r\\)$", "Obsidian cape"],
+    ["^Elidinis' ward \\(or\\)$", "Elidinis' ward (f)"],
+    ["^Dragon hunter crossbow \\([bt]\\)$", "Dragon hunter crossbow"],
+    ["^Blazing blowpipe$", "Toxic blowpipe"],
+    ["^Dinh's blazing bulwark$", "Dinh's bulwark"],
+    ["^(Volcanic|Frozen) abyssal whip$", "Abyssal whip"],
+    ["^(Holy|Sanguine) scythe of vitur$", "Scythe of vitur"],
+    ["^Holy (ghrazi rapier|sanguinesti staff)$", "$1"],
+    ["^Sanguine torva ", "Torva "],
+    ["^Radiant (oathplate .*)$", "$1"],
+    ["^(Dark|Light) (infinity .*)$", "$2"],
+    ["^Twisted (ancestral .*)$", "$1"],
+    ["^Echo (ahrim's|venator|virtus) ", "$1 "],
+    ["^\\S+ slayer helmet( \\(i\\))?$", "Slayer helmet$1"],
+    ["^(.+) (?:helm|heraldic helm) \\([^)]+\\)$", "$1 full helm"],
+    ["^(.+) shield \\(h\\d\\)$", "$1 kiteshield"],
+    ["^Granite maul \\(ornate handle\\)$", "Granite maul"],
+    [" \\((or|o)\\) \\(Trailblazer( Reloaded)?\\)$", ""],
+    [" ?\\((g|t|or|o|cr|h\\d|upgraded|deadman|light|dark|dusk)\\)$", ""],
+    [
+      " \\((Amlodd|Cadarn|Crwys|Hefin|Iorwerth|Ithell|Meilyr|Trahaearn)\\)$",
+      ""
+    ],
+    [
+      " \\((Arrav|Asgarnia|Dorgeshuun|Dragon|Fairy|Guthix|HAM|Horse|Jogre|Kandarin|Misthalin|Money|Saradomin|Skull|Varrock|Zamorak)\\)$",
+      ""
+    ],
+    [
+      " \\((Adventurer|Agility Arena|Arceuus|Hallowed|Hosidius|Kourend|Lovakengj|Piscarilius|Shayzien|Trailblazer|Varlamore)\\)$",
+      ""
+    ]
+  ]
+}

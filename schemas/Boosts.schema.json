@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type"   : "array",
+  "items"  : {
+    "type"                : "object",
+    "properties"          : {
+      "name"      : {"type": "string", "minLength": 1},
+      "boosts"    : {
+        "type"       : "array",
+        "items"      : {
+          "type"                : "object",
+          "properties"          : {
+            "skill"  : {
+              "type": "string",
+              "enum": [
+                "Agility",      "Attack",       "Construction", "Cooking",      "Crafting",     "Defence",
+                "Farming",      "Firemaking",   "Fishing",      "Fletching",    "Herblore",     "Hitpoints",
+                "Hunter",       "Magic",        "Mining",       "Prayer",       "Ranged",       "Runecrafting",
+                "Sailing",      "Slayer",       "Smithing",     "Strength",     "Thieving",     "Woodcutting",
+                "Combat"
+              ]
+            },
+            "base"   : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+            "percent": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991}
+          },
+          "required"            : ["skill", "base", "percent"],
+          "additionalProperties": false
+        },
+        "description": "base + level * percent / 100, rounded towards zero"
+      },
+      "conditions": {
+        "description": "Boosts that need a level in another skill. Per boosted skill the highest met tier applies",
+        "minItems"   : 1,
+        "type"       : "array",
+        "items"      : {
+          "type"                : "object",
+          "properties"          : {
+            "skill" : {
+              "type": "string",
+              "enum": [
+                "Agility",      "Attack",       "Construction", "Cooking",      "Crafting",     "Defence",
+                "Farming",      "Firemaking",   "Fishing",      "Fletching",    "Herblore",     "Hitpoints",
+                "Hunter",       "Magic",        "Mining",       "Prayer",       "Ranged",       "Runecrafting",
+                "Sailing",      "Slayer",       "Smithing",     "Strength",     "Thieving",     "Woodcutting",
+                "Combat"
+              ]
+            },
+            "level" : {"type": "integer", "minimum": 1, "maximum": 99},
+            "boosts": {
+              "minItems": 1,
+              "type"    : "array",
+              "items"   : {
+                "type"                : "object",
+                "properties"          : {
+                  "skill"  : {
+                    "type": "string",
+                    "enum": [
+                      "Agility",      "Attack",       "Construction", "Cooking",      "Crafting",     "Defence",
+                      "Farming",      "Firemaking",   "Fishing",      "Fletching",    "Herblore",     "Hitpoints",
+                      "Hunter",       "Magic",        "Mining",       "Prayer",       "Ranged",       "Runecrafting",
+                      "Sailing",      "Slayer",       "Smithing",     "Strength",     "Thieving",     "Woodcutting",
+                      "Combat"
+                    ]
+                  },
+                  "base"   : {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991},
+                  "percent": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991}
+                },
+                "required"            : ["skill", "base", "percent"],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required"            : ["skill", "level", "boosts"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required"            : ["name", "boosts"],
+    "additionalProperties": false
+  }
+}

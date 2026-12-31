@@ -1,5 +1,13 @@
 import { AmenitiesTool } from "../tools/Amenities/AmenitiesTool";
 import { CollisionMapTool } from "../tools/CollisionMap/CollisionMapTool";
+import { CombatStylesTool } from "../tools/CombatStyles/CombatStylesTool";
+import { EquipmentTool } from "../tools/Equipment/EquipmentTool";
+import { WeaponAmmoTool } from "../tools/WeaponAmmo/WeaponAmmoTool";
+import { MonstersTool } from "../tools/Monsters/MonstersTool";
+import { MonsterTraitsTool } from "../tools/MonsterTraits/MonsterTraitsTool";
+import { SpellsTool } from "../tools/Spells/SpellsTool";
+import { PrayersTool } from "../tools/Prayers/PrayersTool";
+import { BoostsTool } from "../tools/Boosts/BoostsTool";
 import { DiariesTool } from "../tools/Diaries/DiariesTool";
 import { ItemsTool } from "../tools/Items/ItemsTool";
 import { NpcsTool } from "../tools/Npcs/NpcsTool";
@@ -31,6 +39,14 @@ export const tools: Tool[] = [
   ObjectLocationsTool,
   AmenitiesTool,
   ItemsTool,
+  CombatStylesTool,
+  EquipmentTool,
+  WeaponAmmoTool,
+  MonstersTool,
+  MonsterTraitsTool,
+  SpellsTool,
+  PrayersTool,
+  BoostsTool,
   QuestsTool,
   CollisionMapTool,
   DiariesTool,

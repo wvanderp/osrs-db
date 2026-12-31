@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type"   : "array",
+  "items"  : {
+    "type"                : "object",
+    "properties"          : {
+      "weaponId": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+      "ammoIds" : {
+        "type"       : "array",
+        "items"      : {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "description": "Ammo slot items the weapon can fire, empty if it uses no ammo slot item"
+      }
+    },
+    "required"            : ["weaponId", "ammoIds"],
+    "additionalProperties": false
+  }
+}

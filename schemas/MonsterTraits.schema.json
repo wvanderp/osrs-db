@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type"   : "array",
+  "items"  : {
+    "type"                : "object",
+    "properties"          : {
+      "trait"      : {
+        "type": "string",
+        "enum": [
+          "toa",                            "toa-path",                       "toa-warden-core",
+          "toa-warden-p2",                  "toa-kephri-overlord",            "tob",
+          "tob-entry",                      "verzik-p1",                      "cox-tekton",
+          "cox-guardian",                   "cox-olm-head",                   "cox-olm-melee-hand",
+          "cox-olm-mage-hand",              "cox-glowing-crystal",            "cox-ice-demon",
+          "cox-magic-is-defensive",         "cox-singles-scaling",            "nightmare-totem",
+          "magic-defence-uses-defence",     "immune-melee",                   "immune-melee-except-salamander",
+          "immune-ranged",                  "immune-magic",                   "vespula",
+          "zulrah",                         "guaranteed-accuracy",            "one-hit",
+          "always-max-melee",               "always-max-ranged",              "always-max-magic",
+          "titan-boss",                     "titan-elemental",                "yama",
+          "yama-void-flare",                "tormented-demon",                "araxxor",
+          "hueycoatl-tail",                 "hueycoatl-pillar",               "abyssal-sire-transition",
+          "infinite-health",                "eclipse-moon",                   "scurrius-rat",
+          "doom-of-mokhaiotl",              "maggot-king",                    "mad-angel",
+          "bork",                           "ocellus-phase-3",                "toa-fixed-hitpoints",
+          "tanglefoot",                     "xarth-corpse",                   "dreadnoth-jelly",
+          "freeze-threshold-140",           "freeze-threshold-75"
+        ]
+      },
+      "description": {"type": "string", "minLength": 1},
+      "monsterIds" : {
+        "minItems": 1,
+        "type"    : "array",
+        "items"   : {"type": "integer", "minimum": 0, "maximum": 9007199254740991}
+      },
+      "phases"     : {
+        "description": "Selectable phases of the fight",
+        "minItems"   : 2,
+        "type"       : "array",
+        "items"      : {"type": "string", "minLength": 1}
+      }
+    },
+    "required"            : ["trait", "description", "monsterIds"],
+    "additionalProperties": false
+  }
+}

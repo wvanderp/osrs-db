@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type"   : "array",
+  "items"  : {
+    "type"                : "object",
+    "properties"          : {
+      "category": {"type": "string", "minLength": 1, "description": "Weapon category, as used by equipment.g.json"},
+      "styles"  : {
+        "type" : "array",
+        "items": {
+          "type"                : "object",
+          "properties"          : {
+            "name"  : {"type": "string", "minLength": 1},
+            "type"  : {
+              "anyOf": [
+                { "type": "string", "enum": ["stab", "slash", "crush", "ranged", "magic"] },
+                { "type": "null"                                                          }
+              ]
+            },
+            "stance": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "Accurate",           "Aggressive",         "Controlled",         "Defensive",
+                    "Rapid",              "Longrange",          "Autocast",           "Defensive Autocast"
+                  ]
+                },
+                {"type": "null"}
+              ]
+            }
+          },
+          "required"            : ["name", "type", "stance"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required"            : ["category", "styles"],
+    "additionalProperties": false
+  }
+}
